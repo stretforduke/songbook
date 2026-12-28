@@ -10,7 +10,8 @@
 .page .flow{flex:1;min-height:0;column-count:2;column-gap:12mm;column-fill:auto}
 .page .chords-end{display:flex;margin-top:1em}
 .page footer{display:flex;justify-content:center;align-items:center;position:relative;height:9mm;font:900 15px var(--head)}
-.page footer img{position:absolute;right:0;width:9mm;height:9mm}
+.page footer a{position:absolute;right:0;display:block;width:9mm;height:9mm}
+.page footer img{display:block;width:100%;height:100%}
 .cover{align-items:center;justify-content:center;text-align:center}
 .cover img{width:95mm;height:auto}
 .cover h1{border:0;margin:0;font-size:30px}
@@ -34,12 +35,13 @@
     <tr><th><strong class="chord">(C//)</strong></th><td>Two slashes: play the chord for 3 beats</td></tr>
     <tr><th><strong class="chord"><u>(C)</u></strong></th><td>Underlined: a single strum</td></tr>
   </table>
-  <p>Song numbers match the website.</p>
+  <p>Song numbers match the website. Tap the logo at the foot of a song to go back to the contents.</p>
+  <footer style="margin-top:auto"><a href="#contents-0"><img src="{{ '/assets/brand/favicon-64.png' | relative_url }}" alt="Contents"></a></footer>
 </section>
 {% assign rows = 102 %}
 {% for s in sorted %}
   {% assign r = forloop.index0 | modulo: rows %}
-  {% if r == 0 %}<section class="page"><h1>Contents</h1><div class="contents">{% endif %}
+  {% if r == 0 %}<section class="page" id="contents-{{ forloop.index0 | divided_by: rows }}"><h1>Contents</h1><div class="contents">{% endif %}
   <a href="#song-{{ s.number }}"><b>{{ s.number }}</b><span>{{ s.title }} – {{ s.artist }}</span></a>
   {% assign last = rows | minus: 1 %}
   {% if r == last or forloop.last %}</div></section>{% endif %}
@@ -51,7 +53,7 @@
     <div class="song">{{ s.content }}</div>
     <div class="chords-end">{% for c in s.chords %}{% assign f = c | replace: "#", "sharp" | replace: "*", "star" | replace: "+", "plus" %}<img src="{{ '/assets/chords/' | append: f | append: '.svg' | relative_url }}" alt="" width="64" height="92">{% endfor %}</div>
   </div>
-  <footer>{{ s.number }}<img src="{{ '/assets/brand/favicon-64.png' | relative_url }}" alt=""></footer>
+  <footer>{{ s.number }}<a href="#contents-{{ forloop.index0 | divided_by: rows }}" title="Back to contents"><img src="{{ '/assets/brand/favicon-64.png' | relative_url }}" alt="Back to contents"></a></footer>
 </section>
 {% endfor %}
 <script>
