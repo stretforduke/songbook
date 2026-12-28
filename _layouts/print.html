@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="en">
 {% include head.html %}
-<body class="pdf">
+<body class="pdf {{ page.orientation }}">
 <style>
-@page{size:A4 landscape;margin:0}
+@page{size:A4 {{ page.orientation }};margin:0}
 .pdf{margin:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .page{width:297mm;height:209.5mm;padding:9mm 12mm 6mm;display:flex;flex-direction:column;overflow:hidden;break-after:page}
 .page h1{margin:0 0 4mm;padding-bottom:1.5mm;border-bottom:1.5px solid #000;font-size:17px;line-height:1.3}
@@ -20,12 +20,22 @@
 .contents b{width:7mm;text-align:right;flex:none}
 .contents span{overflow:hidden;text-overflow:ellipsis}
 .key td,.key th{font-size:15px}
+/* portrait, like the portrait book: chord boxes down the right-hand side */
+.portrait .page{width:210mm;height:296.5mm;padding:9mm 10mm 6mm}
+.portrait .contents{columns:2}
+.body{flex:1;min-height:0;display:flex;gap:5mm}
+.body .flow{min-width:0}
+.portrait .flow{column-count:1;column-gap:7mm}
+.side{display:grid;grid-template-columns:15mm;gap:2mm;align-content:start}
+.side.many{grid-template-columns:15mm 15mm}
+.side img{width:15mm;height:auto}
 </style>
 {% assign sorted = site.songs | sort: "number" %}
 <section class="page cover">
   <img src="{{ '/assets/brand/logo.png' | relative_url }}" alt="Stretford Uke">
   <h1>Songbook</h1>
   <p>{{ sorted.size }} songs · free weekly ukulele jam · stretforduke.wordpress.com</p>
+  <p id="edition"></p>
 </section>
 <section class="page">
   <h1>Instructions</h1>
@@ -38,7 +48,7 @@
   <p>Song numbers match the website. Tap the logo at the foot of a song to go back to the contents.</p>
   <footer style="margin-top:auto"><a href="#contents-0"><img src="{{ '/assets/brand/favicon-64.png' | relative_url }}" alt="Contents"></a></footer>
 </section>
-{% assign rows = 102 %}
+{% if page.orientation == "portrait" %}{% assign rows = 100 %}{% else %}{% assign rows = 102 %}{% endif %}
 {% for s in sorted %}
   {% assign r = forloop.index0 | modulo: rows %}
   {% if r == 0 %}<section class="page" id="contents-{{ forloop.index0 | divided_by: rows }}"><h1>Contents</h1><div class="contents">{% endif %}
@@ -49,9 +59,13 @@
 {% for s in sorted %}
 <section class="page song-sheet" id="song-{{ s.number }}">
   <h1>{{ s.title }} – {{ s.artist }} ({{ s.difficulty }})</h1>
-  <div class="flow">
-    <div class="song">{{ s.content }}</div>
-    <div class="chords-end">{% for c in s.chords %}{% assign f = c | replace: "#", "sharp" | replace: "*", "star" | replace: "+", "plus" %}<img src="{{ '/assets/chords/' | append: f | append: '.svg' | relative_url }}" alt="" width="64" height="92">{% endfor %}</div>
+  {% capture boxes %}{% for c in s.chords %}{% assign f = c | replace: "#", "sharp" | replace: "*", "star" | replace: "+", "plus" %}<img src="{{ '/assets/chords/' | append: f | append: '.svg' | relative_url }}" alt="" width="64" height="92">{% endfor %}{% endcapture %}
+  <div class="body">
+    <div class="flow" style="flex:1">
+      <div class="song">{{ s.content }}</div>
+      {% if page.orientation != "portrait" %}<div class="chords-end">{{ boxes }}</div>{% endif %}
+    </div>
+    {% if page.orientation == "portrait" %}<div class="side{% if s.chords.size > 11 %} many{% endif %}">{{ boxes }}</div>{% endif %}
   </div>
   <footer>{{ s.number }}<a href="#contents-{{ forloop.index0 | divided_by: rows }}" title="Back to contents"><img src="{{ '/assets/brand/favicon-64.png' | relative_url }}" alt="Back to contents"></a></footer>
 </section>
@@ -59,13 +73,22 @@
 <script>
 // Give each song the largest text that keeps it on its one page.
 window.addEventListener('load',function(){
+  var edition=new URLSearchParams(location.search).get('edition');
+  if(edition)document.getElementById('edition').textContent='Edition of '+edition;
   document.fonts.load('900 17px Rubik').then(function(){
     var small=[];
     document.querySelectorAll('.song-sheet .flow').forEach(function(flow){
-      var lo=6,hi=18;
       function fits(px){flow.style.fontSize=px+'px';
         return flow.scrollWidth<=flow.clientWidth+1&&flow.scrollHeight<=flow.clientHeight+1;}
-      while(hi-lo>0.25){var mid=(lo+hi)/2;if(fits(mid))lo=mid;else hi=mid;}
+      function largest(){var lo=6,hi=18;
+        while(hi-lo>0.25){var mid=(lo+hi)/2;if(fits(mid))lo=mid;else hi=mid;}
+        return lo;}
+      var lo=largest();
+      // a long song on a portrait page may read better in two columns
+      if(document.body.classList.contains('portrait')&&lo<13){
+        flow.style.columnCount=2;var two=largest();
+        if(two>lo+1)lo=two;else flow.style.columnCount='';
+      }
       var ok=fits(lo);
       if(!ok||lo<11)small.push(flow.parentNode.id+'='+(ok?lo.toFixed(1):'CUT'));
     });
