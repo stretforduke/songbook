@@ -1,7 +1,7 @@
 title: Stretford Uke Songbook
 description: Free weekly ukulele jam – songbook
 # For GitHub Pages project sites set baseurl to "/<repo-name>"
-baseurl: ""
+baseurl: "/songbook"
 url: ""
 collections:
   songs:
