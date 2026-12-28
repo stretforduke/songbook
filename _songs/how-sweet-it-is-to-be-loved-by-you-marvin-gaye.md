@@ -45,33 +45,6 @@ I want to **(G)** stop (Stop!)  and thank you **(C7)** baby
 **(<u>G</u>)**  
 
 <span class="em">Shuffle –</span> shuffle between <span class="em">G</span> and <span class="em">Gsus4</span>, down up on each.  
-<div class="chorus" markdown="1">
-<span class="em">Beat</span>  
-<span class="em">1</span>  
-<span class="em">&</span>  
-<span class="em">2</span>  
-<span class="em">&</span>  
-<span class="em">3</span>  
-<span class="em">&</span>  
-<span class="em">4</span>  
-<span class="em">&</span>  
-<span class="em">Strum</span>  
-Dn  
-Up  
-Dn  
-Up  
-Dn  
-Up  
-Dn  
-Up  
-<span class="em">Chord</span>  
-**(G/)**  
-**(G/)**  
-**(Gsus4/)**  
-**(Gsus4/)**  
-**(G/)**  
-**(G/)**  
-**(Gsus4/)**  
-**(Gsus4/)**  
-</div>
+
+<table class="riff"><tr><th>Beat</th><td>1</td><td>&amp;</td><td>2</td><td>&amp;</td><td>3</td><td>&amp;</td><td>4</td><td>&amp;</td></tr><tr><th>Strum</th><td>Dn</td><td>Up</td><td>Dn</td><td>Up</td><td>Dn</td><td>Up</td><td>Dn</td><td>Up</td></tr><tr><th>Chord</th><td><strong>(G/)</strong></td><td><strong>(G/)</strong></td><td><strong>(Gsus4/)</strong></td><td><strong>(Gsus4/)</strong></td><td><strong>(G/)</strong></td><td><strong>(G/)</strong></td><td><strong>(Gsus4/)</strong></td><td><strong>(Gsus4/)</strong></td></tr></table>
 

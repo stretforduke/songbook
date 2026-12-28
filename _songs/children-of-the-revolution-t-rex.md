@@ -39,96 +39,10 @@ No **(A)** <span class="label">[riff]</span> way
 **(A)** <span class="label">[riff]</span> Wow! **(A~~~~~~)**    
 
 <span class="em">Riff</span> - If this is too challenging, just play **(A)**  
-<div class="chorus" markdown="1">
-<span class="em">Beat</span>  
-1: 1  
-&  
-2  
-&  
-3  
-&  
-4  
-&  
-2:1  
-&  
-2  
-&  
-3  
-&  
-4  
-&  
-<span class="em">Strum</span>  
-D  
 
-D  
-
-D  
-U  
-
-U  
-D  
-
-<span class="em">Chord</span>  
-**(A)**  
-
-**(A)**  
-
-**(A7)**  
-**(A)**  
-
-**(A7)**  
-**(A)**  
-</div>
+<table class="riff"><tr><th>Beat</th><td>1: 1</td><td>&amp;</td><td>2</td><td>&amp;</td><td>3</td><td>&amp;</td><td>4</td><td>&amp;</td><td>2:1</td><td>&amp;</td><td>2</td><td>&amp;</td><td>3</td><td>&amp;</td><td>4</td><td>&amp;</td></tr><tr><th>Strum</th><td>D</td><td></td><td></td><td></td><td>D</td><td></td><td></td><td></td><td>D</td><td>U</td><td></td><td>U</td><td>D</td><td></td><td></td><td></td></tr><tr><th>Chord</th><td><strong>(A)</strong></td><td></td><td></td><td></td><td><strong>(A)</strong></td><td></td><td></td><td></td><td><strong>(A7)</strong></td><td><strong>(A)</strong></td><td></td><td><strong>(A7)</strong></td><td><strong>(A)</strong></td><td></td><td></td><td></td></tr></table>
 
 
-<div class="chorus" markdown="1">
-<span class="em">Beat</span>  
-3: 1  
-&  
-2  
-&  
-3  
-&  
-4  
-&  
-4:1  
-&  
-2  
-&  
-3  
-&  
-4  
-&  
-<span class="em">Strum</span>  
-D  
-U  
 
-U  
-D  
-
-U  
-D  
-U  
-D  
-
-D  
-
-D  
-
-<span class="em">Chord</span>  
-**(A7)**  
-**(A)**  
-
-**(A7)**  
-**(A)**  
-
-**(A7)**  
-**(A)**  
-**(A7)**  
-**(A)**  
-
-**(A#9)**  
-
-**(A)**  
-</div>
+<table class="riff"><tr><th>Beat</th><td>3: 1</td><td>&amp;</td><td>2</td><td>&amp;</td><td>3</td><td>&amp;</td><td>4</td><td>&amp;</td><td>4:1</td><td>&amp;</td><td>2</td><td>&amp;</td><td>3</td><td>&amp;</td><td>4</td><td>&amp;</td></tr><tr><th>Strum</th><td>D</td><td>U</td><td></td><td>U</td><td>D</td><td></td><td></td><td>U</td><td>D</td><td>U</td><td>D</td><td></td><td>D</td><td></td><td>D</td><td></td></tr><tr><th>Chord</th><td><strong>(A7)</strong></td><td><strong>(A)</strong></td><td></td><td><strong>(A7)</strong></td><td><strong>(A)</strong></td><td></td><td></td><td><strong>(A7)</strong></td><td><strong>(A)</strong></td><td><strong>(A7)</strong></td><td><strong>(A)</strong></td><td></td><td><strong>(A#9)</strong></td><td></td><td><strong>(A)</strong></td><td></td></tr></table>
 

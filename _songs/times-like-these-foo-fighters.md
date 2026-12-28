@@ -50,56 +50,6 @@ It's **(<u>C</u>)** times like these **(<u>Em</u>)** time and time again
 **(<u>Dadd4</u>)**<span class="em">-</span>**(<u>D</u>)** **(<u>Dadd4</u>)**<span class="em">-</span>**(<u>D</u>)**  
 
 <span class="em">Riff</span> - If this is too challenging, just play **(D)**  
-<div class="chorus" markdown="1">
-<span class="em">Beat</span>  
-1: 1  
-&  
-2  
-&  
-3  
-&  
-4  
-&  
-2:1  
-&  
-2  
-&  
-3  
-&  
-4  
-&  
-<span class="em">Strum</span>  
-D  
-U  
-D  
-U  
-D  
 
-D  
-U  
-
-U  
-D  
-
-D  
-U  
-D  
-
-<span class="em">Chord</span>  
-**(D+4)**  
-**(D)**  
-**(D)**  
-**(D+4)**  
-**(D)**  
-
-**(D+4)**  
-**(D)**  
-
-**(D+4)**  
-**(D)**  
-
-**(D+4)**  
-**(D)**  
-**(D)**  
-</div>
+<table class="riff"><tr><th>Beat</th><td>1: 1</td><td>&amp;</td><td>2</td><td>&amp;</td><td>3</td><td>&amp;</td><td>4</td><td>&amp;</td><td>2:1</td><td>&amp;</td><td>2</td><td>&amp;</td><td>3</td><td>&amp;</td><td>4</td><td>&amp;</td></tr><tr><th>Strum</th><td>D</td><td>U</td><td>D</td><td>U</td><td>D</td><td></td><td>D</td><td>U</td><td></td><td>U</td><td>D</td><td></td><td>D</td><td>U</td><td>D</td><td></td></tr><tr><th>Chord</th><td><strong>(D+4)</strong></td><td><strong>(D)</strong></td><td><strong>(D)</strong></td><td><strong>(D+4)</strong></td><td><strong>(D)</strong></td><td></td><td><strong>(D+4)</strong></td><td><strong>(D)</strong></td><td></td><td><strong>(D+4)</strong></td><td><strong>(D)</strong></td><td></td><td><strong>(D+4)</strong></td><td><strong>(D)</strong></td><td><strong>(D)</strong></td><td></td></tr></table>
 

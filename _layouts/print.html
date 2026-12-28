@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+{% include head.html %}
+<body class="pdf">
+<style>
+@page{size:A4 landscape;margin:0}
+.pdf{margin:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:297mm;height:209.5mm;padding:9mm 12mm 6mm;display:flex;flex-direction:column;overflow:hidden;break-after:page}
+.page h1{margin:0 0 4mm;padding-bottom:1.5mm;border-bottom:1.5px solid #000;font-size:17px;line-height:1.3}
+.page .flow{flex:1;min-height:0;column-count:2;column-gap:12mm;column-fill:auto}
+.page .chords-end{display:flex;margin-top:1em}
+.page footer{display:flex;justify-content:center;align-items:center;position:relative;height:9mm;font:900 15px var(--head)}
+.page footer img{position:absolute;right:0;width:9mm;height:9mm}
+.cover{align-items:center;justify-content:center;text-align:center}
+.cover img{width:95mm;height:auto}
+.cover h1{border:0;margin:0;font-size:30px}
+.contents{columns:3;column-gap:8mm;column-fill:auto;flex:1;min-height:0;font-size:11.5px;line-height:5mm}
+.contents a{display:flex;gap:2mm;color:#000;text-decoration:none;white-space:nowrap}
+.contents b{width:7mm;text-align:right;flex:none}
+.contents span{overflow:hidden;text-overflow:ellipsis}
+.key td,.key th{font-size:15px}
+</style>
+{% assign sorted = site.songs | sort: "number" %}
+<section class="page cover">
+  <img src="{{ '/assets/brand/logo.png' | relative_url }}" alt="Stretford Uke">
+  <h1>Songbook</h1>
+  <p>{{ sorted.size }} songs · free weekly ukulele jam · stretforduke.wordpress.com</p>
+</section>
+<section class="page">
+  <h1>Instructions</h1>
+  <p>Chords appear in <strong class="chord">bold red brackets</strong> just before the word they land on.</p>
+  <table class="key">
+    <tr><th><strong class="chord">(C/)</strong></th><td>One slash: play the chord for 2 beats</td></tr>
+    <tr><th><strong class="chord">(C//)</strong></th><td>Two slashes: play the chord for 3 beats</td></tr>
+    <tr><th><strong class="chord"><u>(C)</u></strong></th><td>Underlined: a single strum</td></tr>
+  </table>
+  <p>Song numbers match the website.</p>
+</section>
+{% assign rows = 102 %}
+{% for s in sorted %}
+  {% assign r = forloop.index0 | modulo: rows %}
+  {% if r == 0 %}<section class="page"><h1>Contents</h1><div class="contents">{% endif %}
+  <a href="#song-{{ s.number }}"><b>{{ s.number }}</b><span>{{ s.title }} – {{ s.artist }}</span></a>
+  {% assign last = rows | minus: 1 %}
+  {% if r == last or forloop.last %}</div></section>{% endif %}
+{% endfor %}
+{% for s in sorted %}
+<section class="page song-sheet" id="song-{{ s.number }}">
+  <h1>{{ s.title }} – {{ s.artist }} ({{ s.difficulty }})</h1>
+  <div class="flow">
+    <div class="song">{{ s.content }}</div>
+    <div class="chords-end">{% for c in s.chords %}{% assign f = c | replace: "#", "sharp" | replace: "*", "star" | replace: "+", "plus" %}<img src="{{ '/assets/chords/' | append: f | append: '.svg' | relative_url }}" alt="" width="64" height="92">{% endfor %}</div>
+  </div>
+  <footer>{{ s.number }}<img src="{{ '/assets/brand/favicon-64.png' | relative_url }}" alt=""></footer>
+</section>
+{% endfor %}
+<script>
+// Give each song the largest text that keeps it on its one page.
+window.addEventListener('load',function(){
+  document.fonts.load('900 17px Rubik').then(function(){
+    var small=[];
+    document.querySelectorAll('.song-sheet .flow').forEach(function(flow){
+      var lo=6,hi=18;
+      function fits(px){flow.style.fontSize=px+'px';
+        return flow.scrollWidth<=flow.clientWidth+1&&flow.scrollHeight<=flow.clientHeight+1;}
+      while(hi-lo>0.25){var mid=(lo+hi)/2;if(fits(mid))lo=mid;else hi=mid;}
+      var ok=fits(lo);
+      if(!ok||lo<11)small.push(flow.parentNode.id+'='+(ok?lo.toFixed(1):'CUT'));
+    });
+    var toc=[].filter.call(document.querySelectorAll('.contents'),function(c){return c.scrollWidth>c.clientWidth+1;}).length;
+    var broken=[].filter.call(document.images,function(i){return !i.naturalWidth;}).length;
+    document.body.dataset.report='small:'+small.join(',')+';contents-overflow:'+toc+';broken-images:'+broken;
+  });
+});
+</script>
+</body>
+</html>
