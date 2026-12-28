@@ -3,7 +3,6 @@ number: 279
 title: "Shotgun"
 artist: "George Ezra"
 difficulty: Medium
-chords: ["Bb", "C", "Dm", "F"]
 ---
 <span class="label">Intro:</span> **(F)** **(Bb)** **(Dm)** **(C)**  
 

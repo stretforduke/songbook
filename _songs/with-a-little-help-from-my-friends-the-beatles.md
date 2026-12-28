@@ -3,7 +3,6 @@ number: 352
 title: "With a Little Help from My Friends"
 artist: "The Beatles"
 difficulty: Easy
-chords: ["A", "Am", "C", "D", "D7", "Eb", "Em", "F", "G"]
 ---
 <span class="label">Intro:</span> **(G)** **(G)**  
 

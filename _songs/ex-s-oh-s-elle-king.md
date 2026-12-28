@@ -3,7 +3,6 @@ number: 88
 title: "Ex's & Oh's"
 artist: "Elle King"
 difficulty: Hard
-chords: ["A", "B", "C", "D", "Em", "G"]
 ---
 <span class="label">Intro:</span>  
 Well, **(Em/)** I had me a **(B/)** boy, turned him **(Em/)** into a **(B/)** man  

@@ -3,7 +3,6 @@ number: 129
 title: "House of the Rising Sun"
 artist: "The Animals"
 difficulty: Medium
-chords: ["A", "B7", "C", "Dm", "Em", "G"]
 ---
 <span class="label">Intro:</span> **(Em)** **(G)** **(A)** **(C)**<span class="em">,</span> **(Em)** **(B7)** **(Em)** **(B7)**  
 

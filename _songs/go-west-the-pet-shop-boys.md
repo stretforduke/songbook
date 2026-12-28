@@ -3,7 +3,6 @@ number: 107
 title: "Go West"
 artist: "The Pet Shop Boys"
 difficulty: Medium
-chords: ["A", "Am", "Bm", "C", "D", "Dm7", "Em", "Em7", "F", "F#m", "G"]
 ---
 <span class="label">Intro:</span> **(C)** **(G)** **(Am)** **(Em)**<span class="em">,</span> **(F)** **(C)** **(Dm7)** **(G)** <span class="label">[x2]</span>  
 

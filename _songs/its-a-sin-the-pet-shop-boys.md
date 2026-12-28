@@ -3,7 +3,6 @@ number: 163
 title: "It’s a Sin"
 artist: "The Pet Shop Boys"
 difficulty: Medium
-chords: ["Am", "C", "Cm", "Dm", "E7", "Em", "F", "G"]
 ---
 <span class="label">Intro:</span> **(Am)** **(Dm)** **(G)** **(C)** **(F)** **(Dm)** **(E7)** **(E7)**  
 **(Am)** When I look **(Dm)** back upon my **(G)** life  

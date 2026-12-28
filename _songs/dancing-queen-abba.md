@@ -3,7 +3,6 @@ number: 58
 title: "Dancing Queen"
 artist: "Abba"
 difficulty: Medium
-chords: ["Am", "C", "D7", "Dm", "E7", "F", "G"]
 ---
 <span class="label">Intro:</span> **(C)** **(F)** **(C)** **(F)** <span class="label">[x2]</span>  
 

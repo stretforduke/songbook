@@ -3,7 +3,6 @@ number: 251
 title: "Pink Pony Club"
 artist: "Chappell Roan"
 difficulty: Medium
-chords: ["A", "Bm", "D", "Em", "F#m", "G"]
 ---
 **(<u>A</u>)** **(<u>A</u>)** **(<u>A</u>)** **(<u>A</u>)**  
 **(<u>D</u>)** I know you **(<u>Em</u>)** wanted me to stay   

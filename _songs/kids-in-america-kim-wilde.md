@@ -3,7 +3,6 @@ number: 176
 title: "Kids in America"
 artist: "Kim Wilde"
 difficulty: Medium
-chords: ["A", "B", "D", "E", "F#", "G"]
 ---
 <span class="label">Intro:</span> **(B)**  
 

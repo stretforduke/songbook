@@ -3,7 +3,6 @@ number: 265
 title: "Rescue Me"
 artist: "Fontella Bass"
 difficulty: Medium
-chords: ["A", "Bm", "D", "E7", "Em", "G"]
 ---
 <span class="label">Intro:</span> **(A)** **(A)** **(A)** **(A)**, **(A)** **(A)** **(Bm)** **(E7)**  
 

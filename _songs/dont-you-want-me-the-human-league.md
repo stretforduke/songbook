@@ -3,7 +3,6 @@ number: 76
 title: "Don’t You Want Me"
 artist: "The Human League"
 difficulty: Medium
-chords: ["A", "Am", "Bm", "C", "Dm", "E", "Em", "F", "G"]
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 **(Am)** **(F/)** **(Am/)** <span class="label">[x2]</span>  

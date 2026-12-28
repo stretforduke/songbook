@@ -3,7 +3,6 @@ number: 34
 title: "Brimful of Asha"
 artist: "Cornershop"
 difficulty: Medium
-chords: ["A", "D", "E"]
 ---
 <span class="label">Intro:</span> **(A)** **(E/)** **(D/)** <span class="label">[x4]</span>  
 

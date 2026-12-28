@@ -3,7 +3,6 @@ number: 141
 title: "I Like Bananas (Because They Have No Bones)"
 artist: "Hoosier Hot Shots"
 difficulty: Medium
-chords: ["A7", "Am", "C", "C6", "C7", "C7*", "Caug", "D7", "F", "G", "G7", "G7sus4", "Gaug", "Gm"]
 ---
 <span class="label">Intro: [moderate]</span>    
 **(C)** **(G)** **(C)** **(G7)**  

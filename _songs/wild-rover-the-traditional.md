@@ -3,7 +3,6 @@ number: 351
 title: "Wild Rover, The"
 artist: "Traditional"
 difficulty: Easy
-chords: ["C", "D7", "G"]
 ---
 <span class="label">Intro:</span> <span class="label">[1-2-3, 2-2-3]</span>  
 **(G)** **(G)** **(G)** **(C)** **(C)**  

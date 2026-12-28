@@ -3,7 +3,6 @@ number: 35
 title: "Brown-Eyed Girl"
 artist: "Van Morrison"
 difficulty: Medium
-chords: ["C", "D", "D7", "Em", "G"]
 ---
 <span class="label">[Join in on kazoo]</span>  
 <span class="label">Intro:</span> **(G)** **(C)** **(G)** **(D)** <span class="label">[x2]</span>  

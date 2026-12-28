@@ -3,7 +3,6 @@ number: 235
 title: "Octopus’s Garden"
 artist: "The Beatles"
 difficulty: Easy
-chords: ["Am", "C", "F", "G"]
 ---
 <span class="label">Intro:</span>  
 **(C)** I'd like to be **(Am)** under the sea  

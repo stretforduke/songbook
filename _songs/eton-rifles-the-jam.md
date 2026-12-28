@@ -3,7 +3,6 @@ number: 82
 title: "Eton Rifles"
 artist: "The Jam"
 difficulty: Medium
-chords: ["Am", "C", "Dm", "Em", "F", "G"]
 ---
 <span class="label">Intro:</span> **(F)** **(G)**  
 

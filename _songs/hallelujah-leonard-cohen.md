@@ -3,7 +3,6 @@ number: 110
 title: "Hallelujah"
 artist: "Leonard Cohen"
 difficulty: Easy
-chords: ["Am", "C", "E7", "F", "G"]
 ---
 <span class="label">Intro:</span> **(C)** **(Am)** **(C)** **(Am)**  
 

@@ -3,7 +3,6 @@ number: 66
 title: "Disco 2000"
 artist: "Pulp"
 difficulty: Medium
-chords: ["Am", "Bm", "D", "Em", "G"]
 ---
 <span class="label">Intro:</span> **(D)** **(D)** **(D)** **(D)**<span class="em">,</span> **(D)** **(D)** **(D)** **(D)**<span class="em">,</span> **(G)** **(G)** **(G)** **(G)**  
 

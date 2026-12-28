@@ -3,7 +3,6 @@ number: 316
 title: "There She Goes"
 artist: "The La’s"
 difficulty: Medium
-chords: ["Am", "C", "D", "Em", "G"]
 ---
 <span class="label">Intro:</span>  
 **(G/)** **(D/)** **(C)** <span class="label">[x3]</span>  

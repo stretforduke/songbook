@@ -3,7 +3,6 @@ number: 98
 title: "Get Back"
 artist: "The Beatles"
 difficulty: Medium
-chords: ["A", "A7", "D", "G"]
 ---
 <span class="label">Intro:</span> **(A)** **(A)**<span class="em">,</span> **(A)** **(A/)** **(<u>G</u>)** **(<u>D</u>)**  
 

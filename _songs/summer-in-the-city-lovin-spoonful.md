@@ -3,7 +3,6 @@ number: 299
 title: "Summer In the City"
 artist: "Lovin’ Spoonful"
 difficulty: Hard
-chords: ["A", "A7", "Bb", "Bbm7", "C", "D", "Dm", "Em", "F", "G"]
 ---
 <span class="label">Intro:</span> **(Dm/)** **(F/)** **(G/)** **(<u>Bb</u>)** **(<u>A</u>)** <span class="label">[x2]</span>  
 

@@ -3,7 +3,6 @@ number: 267
 title: "Riptide"
 artist: "Vance Joy"
 difficulty: Easy
-chords: ["Am", "C", "F", "G"]
 ---
 Intro: **(Am)** **(G)** **(C)** [x2]  
 

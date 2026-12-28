@@ -3,7 +3,6 @@ number: 148
 title: "I’ll Tell Me Ma"
 artist: "The Chieftains"
 difficulty: Easy
-chords: ["C", "D", "G"]
 ---
 <span class="label">Intro:</span>  
 **(G)** **(D)** **(D)** **(G)** <span class="label">[x2]</span>  

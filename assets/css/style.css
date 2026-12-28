@@ -39,7 +39,7 @@ h1,h2{font-family:var(--head)}
 .turn{display:flex;gap:.3rem}
 .turn a{display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:1.6rem}
 .flow{line-height:1.4}
-.song p{margin:0 0 .9em}
+.song p{margin:0 0 .9em;white-space:pre-line}
 .song strong{color:var(--accent)}
 .song .label{font-weight:700;color:#555;font-style:italic}
 .song .em{font-weight:700}

@@ -3,7 +3,6 @@ number: 5
 title: "Ain’t That a Shame"
 artist: "Fats Domino"
 difficulty: Easy
-chords: ["C", "C7", "F", "G7"]
 ---
 You made, **(<u>C</u>)** **(<u>C</u>)** me cry **(<u>C</u>)** **(<u>C</u>)**  
 When you, said **(<u>C</u>)** **(<u>C</u>)** goodbye  

@@ -3,7 +3,6 @@ number: 193
 title: "Losing My Religion"
 artist: "R.E.M."
 difficulty: Medium
-chords: ["Am", "Am9", "C", "Dm", "Em", "F", "G"]
 ---
 <span class="label">Intro:</span> **(F)** **(F)** **(Am)** **(Am)**<span class="em">,</span> **(F)** **(F)** **(Am)** **(G)**  
 

@@ -3,7 +3,6 @@ number: 199
 title: "Love Will Tear Us Apart Again"
 artist: "Joy Division"
 difficulty: Medium
-chords: ["Am", "D", "D7", "Em", "G"]
 ---
 <span class="label">Intro:</span> **(D7)** **(D7)** **(D7)** **(D7)**  
 

@@ -3,7 +3,6 @@ number: 355
 title: "YMCA"
 artist: "The Village People"
 difficulty: Medium
-chords: ["Am", "C", "Dm", "F", "G", "G7"]
 ---
 **(C)** Young man, there’s no need to feel down, I said  
 **(Am)** Young man, pick yourself off the ground, I said  

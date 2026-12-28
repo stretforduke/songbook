@@ -3,7 +3,6 @@ number: 123
 title: "Hi Ho Silver Lining"
 artist: "Jeff Beck"
 difficulty: Easy
-chords: ["A", "A7", "D", "E7", "G"]
 ---
 <span class="label">Intro:</span> **(A)** **(A)** **(A)** **(A)**  
 

@@ -3,7 +3,6 @@ number: 217
 title: "Moon River"
 artist: "Audrey Hepburn"
 difficulty: Medium
-chords: ["Am", "Am7", "B7", "C", "C#dim~moon-river", "D7", "Em6", "Em7", "F", "G", "G7", "Gmaj7"]
 ---
 <span class="label">Intro:</span> **(G)** **(C)** **(G)** **(C)**  
 

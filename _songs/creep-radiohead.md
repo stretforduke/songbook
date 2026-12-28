@@ -3,7 +3,6 @@ number: 52
 title: "Creep"
 artist: "Radiohead"
 difficulty: Medium
-chords: ["B", "C", "Cm", "G"]
 ---
 <span class="label">Intro:</span>  
 **(G)** **(G)** **(B)** **(B)** **(C)** **(C)** **(Cm)** **(Cm)**  

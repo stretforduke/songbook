@@ -3,7 +3,6 @@ number: 114
 title: "He Ain’t Heavy"
 artist: "The Hollies"
 difficulty: Medium
-chords: ["A7", "Am7", "B7", "Bm", "C", "Cmaj7", "D", "D7", "Dm", "Eb", "Em", "F", "G", "G7"]
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 **(G)** **(G)** **(D)** **(D)** **(Em)** **(Em)** **(<u>D</u>)**  

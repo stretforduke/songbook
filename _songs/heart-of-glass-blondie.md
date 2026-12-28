@@ -3,7 +3,6 @@ number: 115
 title: "Heart of Glass"
 artist: "Blondie"
 difficulty: Medium
-chords: ["A", "C", "D", "E", "Em", "G"]
 ---
 <span class="label">Intro:</span> **(G)** **(G)** **(G)** **(G)**  
 

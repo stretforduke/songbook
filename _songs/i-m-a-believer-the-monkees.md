@@ -3,7 +3,6 @@ number: 154
 title: "I'm a Believer"
 artist: "The Monkees"
 difficulty: Easy
-chords: ["C", "D", "F", "G", "G7"]
 ---
 
 <span class="label">Intro:</span> **(G7/)**<span class="em">\*</span> **(C/)** **(D)** **(D)**  

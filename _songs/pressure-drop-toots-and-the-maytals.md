@@ -3,7 +3,6 @@ number: 255
 title: "Pressure Drop"
 artist: "Toots and the Maytals"
 difficulty: Easy
-chords: ["C", "D", "G"]
 ---
 <span class="label">Intro:</span> **(G)** **(G)** **(C)** **(C)**<span class="em">,</span> **(G)** **(G)** **(C)** **(C)**  
 

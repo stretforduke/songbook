@@ -3,7 +3,6 @@ number: 210
 title: "Meet Me On The Corner"
 artist: "Lindisfarne"
 difficulty: Hard
-chords: ["A7", "Am", "Am7", "Bm7", "C", "D", "D6", "D7", "Em", "G", "Gmaj7"]
 ---
 <span class="label">Intro:</span>  
 **(G)** Hey Mister **(D)** Dream-Seller, **(Em)** where have you **(D)** been  

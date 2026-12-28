@@ -3,7 +3,6 @@ number: 326
 title: "Transmission"
 artist: "Joy Division"
 difficulty: Easy
-chords: ["C", "D"]
 ---
 <span class="em">Bass intro: [ukuleles play Z chord]</span>  
 **(Z)** **(Z)** **(Z)** **(Z)** <span class="label">[x2]</span>  

@@ -3,7 +3,6 @@ number: 238
 title: "Only One I Know, The"
 artist: "The Charlatans"
 difficulty: Medium
-chords: ["Bb", "C", "Eb", "F", "G"]
 ---
 <span class="label">Intro:</span> **(C)** **(C)** **(C)** **(C)**  
 

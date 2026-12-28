@@ -3,7 +3,6 @@ number: 54
 title: "Cruel To Be Kind"
 artist: "Nick Lowe"
 difficulty: Medium
-chords: ["A7", "Am", "C", "Dm", "Em", "F", "G", "G7", "G7sus4"]
 ---
 <span class="label">Intro:</span>  
 **(C)** **(G)** **(F)** **(G)**   

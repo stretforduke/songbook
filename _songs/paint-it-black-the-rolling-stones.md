@@ -3,7 +3,6 @@ number: 245
 title: "Paint it Black"
 artist: "The Rolling Stones"
 difficulty: Medium
-chords: ["A", "C", "Dm", "F", "G"]
 ---
 <span class="label">Intro:</span> **(Dm)** **(Dm)** **(Dm)** **(Dm)**  
 

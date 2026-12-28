@@ -3,7 +3,6 @@ number: 174
 title: "Karma Chameleon"
 artist: "Culture Club"
 difficulty: Medium
-chords: ["Am", "Bm", "C", "D", "Em", "G"]
 ---
 <span class="label">Intro:</span> **(G)** **(D)** **(G)** **(G)** <span class="label">[x2]</span>  
 

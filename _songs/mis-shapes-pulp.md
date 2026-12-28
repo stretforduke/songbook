@@ -3,7 +3,6 @@ number: 214
 title: "Mis-Shapes"
 artist: "Pulp"
 difficulty: Hard
-chords: ["A", "C", "C7", "Cmaj7", "D", "D7", "E", "Em", "Em6", "Em7", "F#m", "G", "G7", "Gaug", "Gmaj7"]
 ---
 **(<u>A</u>)** Mis-shapes, Mistakes, Misfits, **(<u>E</u>)** raised on a diet of broken biscuits, oh  
 **(F#m)** We don't look look the **(F#m)** same as you  

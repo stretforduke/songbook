@@ -3,7 +3,6 @@ number: 270
 title: "Roll Away the Stone"
 artist: "Mott the Hoople"
 difficulty: Hard
-chords: ["Ab", "Am", "Am7", "C", "E7", "Eb", "F", "G"]
 ---
 <span class="label">Intro:</span> **(Am)** **(Am7)** **(F)** **(E7)** <span class="label">[x2]</span>  
 

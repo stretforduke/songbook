@@ -3,7 +3,6 @@ number: 346
 title: "Where Do You Go to My Lovely"
 artist: "Peter Sarstedt"
 difficulty: Hard
-chords: ["C", "Dm", "Em", "F", "G", "G6", "G7"]
 ---
 <span class="label">Intro: [join in on kazoo]</span> **(C)** **(Em)**<span class="em">,</span> **(F)** **(G/)** **(G7/)** **(G6/)** **(G/)**<span class="em">,</span> **(C)** **(C)**  
 

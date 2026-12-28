@@ -3,7 +3,6 @@ number: 183
 title: "Left To My Own Devices"
 artist: "The Pet Shop Boys"
 difficulty: Medium
-chords: ["A", "Am", "Bm7", "C6", "Dm", "E", "E7", "F", "F#m", "Fmaj9", "G"]
 ---
 <span class="label">Intro:</span> **(Am)** **(Am)** **(Am)** **(Am)**<span class="em">,</span> **(Dm)** **(Dm)** **(Dm)** **(Dm)** <span class="label">[x2]</span>  
 

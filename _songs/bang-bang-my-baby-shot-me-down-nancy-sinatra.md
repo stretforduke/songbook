@@ -3,7 +3,6 @@ number: 20
 title: "Bang Bang (My Baby Shot Me Down)"
 artist: "Nancy Sinatra"
 difficulty: Medium
-chords: ["Am", "Am7", "B7", "C7", "D", "D7", "Em"]
 ---
 <span class="label">Intro:</span> **(Em)** **(Am)** **(B7)** **(Em)** **(Em)**  
 

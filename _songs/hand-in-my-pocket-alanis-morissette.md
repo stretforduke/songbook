@@ -3,7 +3,6 @@ number: 111
 title: "Hand In My Pocket"
 artist: "Alanis Morissette"
 difficulty: Easy
-chords: ["C", "D", "F", "G"]
 ---
 <span class="label">Intro:</span> **(G)**  
 

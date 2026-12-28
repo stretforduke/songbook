@@ -3,7 +3,6 @@ number: 106
 title: "Go Your Own Way"
 artist: "Fleetwood Mac"
 difficulty: Medium
-chords: ["Bb", "C", "Dm", "F"]
 ---
 <span class="label">Intro:</span> **(F)** **(F)**  
 

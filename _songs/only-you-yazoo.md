@@ -3,7 +3,6 @@ number: 241
 title: "Only You"
 artist: "Yazoo"
 difficulty: Easy
-chords: ["C", "D", "Em", "G"]
 ---
 <span class="label">Intro:</span> **(G)** **(G)**  
 

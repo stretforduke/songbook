@@ -3,7 +3,6 @@ number: 95
 title: "From Me to You"
 artist: "The Beatles"
 difficulty: Medium
-chords: ["Am", "C", "C7", "Caug", "D7", "F", "F7", "G", "G7", "Gaug", "Gm"]
 ---
 <span class="label">Intro: 1-2-3-4-1-2-3</span>  
 Da da **(C)** da da da dum dum **(Am)** da  

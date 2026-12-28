@@ -3,7 +3,6 @@ number: 272
 title: "Satellite of Love"
 artist: "Lou Reed"
 difficulty: Medium
-chords: ["Bb", "C", "Dm", "Eb", "F", "G7", "Gm"]
 ---
 **(F)** Satellite's **(G7)** gone, up to the **(Bb)** skies **(C)**  
 **(F)** Things like that **(G7)** drive me, out of my **(Bb)** mind **(C)**  

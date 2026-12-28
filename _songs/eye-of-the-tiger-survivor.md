@@ -3,7 +3,6 @@ number: 89
 title: "Eye of the Tiger"
 artist: "Survivor"
 difficulty: Hard
-chords: ["Am", "C", "Dm", "F", "G"]
 ---
 <span class="label">Intro: [some play Z chord over the top]</span>  
 **(<u>Am</u>)**<span class="em">,</span> **(<u>Am</u>)** **(<u>G</u>)** **(<u>Am</u>)**<span class="em">,</span> **(<u>Am</u>)** **(<u>G</u>)** **(<u>Am</u>)**<span class="em">,</span> **(<u>Am</u>)** **(<u>G</u>)** **(F)** <span class="label">[x2]</span>  

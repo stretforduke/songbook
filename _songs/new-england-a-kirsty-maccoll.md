@@ -3,7 +3,6 @@ number: 228
 title: "New England, A"
 artist: "Kirsty MacColl"
 difficulty: Medium
-chords: ["A", "B", "C", "C#", "D", "E", "Em", "F", "F#m", "G"]
 ---
 <span class="label">Intro:</span> **(G)** **(G)** **(G)** **(G)**  
 

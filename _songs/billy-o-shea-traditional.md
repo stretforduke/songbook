@@ -3,7 +3,6 @@ number: 26
 title: "Billy O'Shea"
 artist: "Traditional"
 difficulty: Medium
-chords: ["A", "D", "G"]
 ---
 <span class="label">Intro:</span>  
 **(D)** **(G)** **(D)** **(A)** <span class="em">,</span> **(D)** **(G)** **(D/)** **(A/)** **(D)**  

@@ -3,7 +3,6 @@ number: 91
 title: "Fiesta"
 artist: "The Pogues"
 difficulty: Easy
-chords: ["C", "D7", "G"]
 ---
 <span class="label">Intro: [slow, join in on kazoo]</span>  
 Da-da, da-da, **(G)** da… **(G)** da-da, **(D7)** da…  

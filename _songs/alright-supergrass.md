@@ -3,7 +3,6 @@ number: 8
 title: "Alright"
 artist: "Supergrass"
 difficulty: Medium
-chords: ["A", "D", "Em", "Em7", "F", "F#m"]
 ---
 <span class="label">Intro:</span> **(D)** **(D)** **(D)** **(D)**  
 

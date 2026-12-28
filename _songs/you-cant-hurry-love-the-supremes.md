@@ -3,7 +3,6 @@ number: 359
 title: "You Can’t Hurry Love"
 artist: "The Supremes"
 difficulty: Medium
-chords: ["Am", "Bm", "C", "D", "D7", "Em", "G"]
 ---
 <span class="label">Intro:</span> **(Z)** **(Z)** **(Z)** **(Z)**<span class="em">,</span> **(<u>G</u>-Z)** **(Z)**  
 

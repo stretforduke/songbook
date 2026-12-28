@@ -3,7 +3,6 @@ number: 72
 title: "Don’t Leave Me This Way"
 artist: "The Communards feat. Sarah Jane Morris"
 difficulty: Medium
-chords: ["A", "Am", "Am7", "B", "C", "D", "D7", "E", "Em", "G"]
 ---
 **(Em)** Mmmm **(Em)** mm mmm mm mmm **(C)** mm mmmm **(C)**  
 Mmmm **(G/)** mmm **(D/)** mmm **(Em)** mmm, mm **(Am7)** mmmm mmmm **(D7)**  

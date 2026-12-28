@@ -3,7 +3,6 @@ number: 216
 title: "Monkey Man"
 artist: "Toots and the Maytals"
 difficulty: Easy
-chords: ["C", "D", "G"]
 ---
 <span class="label">Intro:</span>  
 **(<u>G</u>)** **(<u>G</u>)**<span class="em">,</span> **(<u>G</u>)** **(<u>G</u>)** **(<u>G</u>)**<span class="em">,</span> **(<u>C</u>)** **(<u>D</u>)**<span class="em">,</span> **(<u>G</u>)** **(<u>G</u>)** **(<u>G</u>)**  

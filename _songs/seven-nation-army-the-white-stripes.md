@@ -3,7 +3,6 @@ number: 276
 title: "Seven Nation Army"
 artist: "The White Stripes"
 difficulty: Medium
-chords: ["Am", "C", "D", "E7", "F"]
 ---
 <span class="label">[bass only]</span> **(Am)** **(F/)** **(E7/)**, **(Am)** **(F/)** **(E7/)**  
 <span class="label">[all]</span> **(Am)** **(F/)** **(E7/)**, **(Am)** **(F/)** **(E7/)**  

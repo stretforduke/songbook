@@ -3,7 +3,6 @@ number: 128
 title: "Hound Dog"
 artist: "Elvis Presley"
 difficulty: Easy
-chords: ["A", "A7", "D7", "E7"]
 ---
 <span class="label">Intro: [aggressive]</span> **(A)**  **(<u>A</u>)**  
 

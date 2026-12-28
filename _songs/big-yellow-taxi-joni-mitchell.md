@@ -3,7 +3,6 @@ number: 25
 title: "Big Yellow Taxi"
 artist: "Joni Mitchell"
 difficulty: Medium
-chords: ["Bm", "C", "D", "G"]
 ---
 <span class="label">Intro:</span> **(C)** **(C)**<span class="em">,</span> **(D)** **(D)**<span class="em">,</span>   
 **(G)** **(G)** **(G)** **(G)**  

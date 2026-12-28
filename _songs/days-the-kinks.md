@@ -3,7 +3,6 @@ number: 61
 title: "Days"
 artist: "The Kinks"
 difficulty: Hard
-chords: ["A", "A7", "Ab", "Bb", "C", "C7", "D", "Dm", "E", "Eb", "F", "F#", "G"]
 ---
 <span class="label">Intro:</span> **(D)** **(D)**  
 

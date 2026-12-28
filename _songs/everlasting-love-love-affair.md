@@ -3,7 +3,6 @@ number: 84
 title: "Everlasting Love"
 artist: "Love Affair"
 difficulty: Medium
-chords: ["A", "Am", "Am7", "Asus4", "Bb", "Cm6", "D", "Em", "G"]
 ---
 <span class="label">Intro:</span>  
 **(D)** **(A)** **(G)**<span class="em">,</span> **(Em/)** **(<u>G</u>)** **(<u>A</u>)** <span class="label">[x2]</span>  

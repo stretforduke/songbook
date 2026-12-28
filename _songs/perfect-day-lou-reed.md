@@ -3,7 +3,6 @@ number: 250
 title: "Perfect Day"
 artist: "Lou Reed"
 difficulty: Hard
-chords: ["Ab", "Am", "Bb", "C", "Cm", "Eb", "Em", "F", "Fm", "G"]
 ---
 <span class="label">Intro:</span> **(G)** **(Cm)** <span class="label">[x2]</span>  
 

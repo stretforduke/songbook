@@ -3,7 +3,6 @@ number: 60
 title: "Daydream Believer"
 artist: "The Monkees"
 difficulty: Hard
-chords: ["A7", "Am", "Bm", "C", "D", "D7", "D7sus4", "Em", "Em7", "G", "Gsus4"]
 ---
 <span class="label">Intro:</span> **(G)** **(Gsus4)** **(G)** **(<u>Gsus4</u>)**  
 

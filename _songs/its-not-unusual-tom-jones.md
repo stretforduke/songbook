@@ -3,7 +3,6 @@ number: 164
 title: "It’s Not Unusual"
 artist: "Tom Jones"
 difficulty: Easy
-chords: ["C", "Dm", "Em", "G"]
 ---
 <span class="label">Intro:</span> **(C)** **(C)** **(Dm)** **(Dm)** <span class="label">[x2]</span>  
 

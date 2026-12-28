@@ -3,7 +3,6 @@ number: 295
 title: "Starman"
 artist: "David Bowie"
 difficulty: Hard
-chords: ["A", "A7", "B7", "Bm", "D", "Dmaj7", "E", "Em", "F", "F#", "F#m", "G", "Gm"]
 ---
 <span class="label">Intro:</span>  
 **(G)** **(Dmaj7)**<span class="em">,</span> **(G)** Hey now, now **(Dmaj7)** Oh, oh, oh  

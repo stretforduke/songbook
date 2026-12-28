@@ -3,7 +3,6 @@ number: 218
 title: "Mr Blue Sky"
 artist: "ELO"
 difficulty: Hard
-chords: ["A", "Bb", "C", "C#", "C7sus4", "Dm", "Eb", "Em", "Em7", "F", "G", "Gm"]
 ---
 
 <span class="label">Intro:</span> **(F)** **(F)** **(F)** **(F)**  

@@ -3,7 +3,6 @@ number: 39
 title: "Bye Bye Love"
 artist: "The Everly Brothers"
 difficulty: Easy
-chords: ["A", "A7", "C", "D", "E7"]
 ---
 <span class="label">Intro:</span>  
 **(A)** **(C/)** **(D/)**  

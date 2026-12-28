@@ -3,7 +3,6 @@ number: 92
 title: "Fly Me to the Moon"
 artist: "Frank Sinatra"
 difficulty: Hard
-chords: ["A7", "Am", "Am7", "C", "C7", "Cmaj7", "Dm", "Dm7", "E7", "Em", "F", "Fm", "G7", "Gm7"]
 ---
 **(Am7)** Fly me to the **(Dm7)** moon  
 Let me **(G7)** play among the **(Cmaj7/)** stars **(C7/)**  

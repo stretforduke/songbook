@@ -3,7 +3,6 @@ number: 181
 title: "Laid"
 artist: "James"
 difficulty: Easy
-chords: ["C", "Csus4", "F", "G"]
 ---
 <span class="label">Intro:</span>  
 **(C/)** **(<u>Csus4</u>)** **(<u>C</u>)** **(G)** <span class="label">[x3]</span>  

@@ -3,7 +3,6 @@ number: 100
 title: "Get Ready"
 artist: "The Temptations"
 difficulty: Hard
-chords: ["A", "Bb", "C", "D", "F", "G", "Gm"]
 ---
 <span class="label">Intro:</span> **(D)** **(D)**<span class="em">,</span> **(D)** **(D/)** **(<u>G</u>)** **(<u>F</u>)**  
 **(D)** **(D/)** **(<u>G</u>)** **(<u>F</u>)**  

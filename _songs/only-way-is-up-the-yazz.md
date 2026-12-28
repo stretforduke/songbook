@@ -3,7 +3,6 @@ number: 240
 title: "Only Way Is Up, The"
 artist: "Yazz"
 difficulty: Medium
-chords: ["Am", "C", "E", "F", "Fm", "G"]
 ---
 <span class="label">Intro:</span>  
 **(C)** **(C)** **(F)** **(F)** <span class="label">[x2]</span>  

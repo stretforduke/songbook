@@ -3,7 +3,6 @@ number: 227
 title: "Never Let Her Slip Away"
 artist: "Andrew Gold"
 difficulty: Medium
-chords: ["Am", "Bb", "Bbmaj7", "C", "C7", "D7", "Eb", "F", "F6", "Gm", "Gm7"]
 ---
 <span class="label">Intro:</span> **(F6/)** **(F/)**<span class="em">,</span> **(F6/)** **(F/)**<span class="em">,</span> **(BbM7/)** **(Bb/)**<span class="em">,</span> **(BbM7/)** **(Bb/)** <span class="label">[x2]</span>  
 

@@ -3,7 +3,6 @@ number: 325
 title: "Town Called Malice"
 artist: "The Jam"
 difficulty: Hard
-chords: ["A", "Bm", "C#m", "D", "Dsus4", "Em", "F#m", "G"]
 ---
 <span class="label">Intro:</span> **(D)** **(D/)** **(Dsus4/)** <span class="label">[x4]</span>  
 

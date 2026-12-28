@@ -3,7 +3,6 @@ number: 253
 title: "Please Mr. Postman"
 artist: "The Beatles"
 difficulty: Medium
-chords: ["C", "D", "Em", "G"]
 ---
 **(G)** Wait, oh yes, wait a minute, Mister Postman  
 **(Em)** Wait, wait, hey, hey, hey, Mister Postman  

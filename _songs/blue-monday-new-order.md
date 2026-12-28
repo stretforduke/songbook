@@ -3,7 +3,6 @@ number: 29
 title: "Blue Monday"
 artist: "New Order"
 difficulty: Medium
-chords: ["A", "D", "Em", "G"]
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 **(G)** **(D)** **(Em)**<span class="em">,</span> **(G)** **(D)** **(Em)**<span class="em">,</span> **(G)** **(D)** **(Em)**<span class="em">,</span> **(A)** **(D)** **(Em)**  

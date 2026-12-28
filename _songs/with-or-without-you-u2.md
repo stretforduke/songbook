@@ -3,7 +3,6 @@ number: 353
 title: "With or Without You"
 artist: "U2"
 difficulty: Easy
-chords: ["A", "Bm", "D", "G"]
 ---
 <span class="label">Intro:</span> **(D)** **(A)** **(Bm)** **(G)** <span class="label">[x2]</span>  
 

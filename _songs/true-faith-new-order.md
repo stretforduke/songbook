@@ -3,7 +3,6 @@ number: 327
 title: "True Faith"
 artist: "New Order"
 difficulty: Medium
-chords: ["A", "Am", "Bb", "C", "Dm", "F", "G"]
 ---
 <span class="label">Intro:</span> **(Dm)** **(F)** **(C)** **(G)**<span class="em">,</span> **(Dm)** **(F)** **(C)** **(G)**<span class="em">,</span> **(Dm)** **(F)** **(C)** **(Bb)** **(Bb)**  
 

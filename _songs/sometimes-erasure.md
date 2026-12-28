@@ -3,7 +3,6 @@ number: 287
 title: "Sometimes"
 artist: "Erasure"
 difficulty: Medium
-chords: ["Ab", "Am", "Bb", "C", "D", "F", "G"]
 ---
 <span class="label">Intro:</span>   
 **(<u>Ab</u>)** Woah-oh-oh-oh **(<u>Bb</u>)** ohh, ohh  

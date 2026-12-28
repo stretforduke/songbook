@@ -3,7 +3,6 @@ number: 71
 title: "Don’t Bring Me Down"
 artist: "ELO"
 difficulty: Hard
-chords: ["A", "C", "D", "E7", "F#m", "G"]
 ---
 <span class="label">[2-3-4, 1-2-3]</span>  
 

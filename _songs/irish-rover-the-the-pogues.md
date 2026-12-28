@@ -3,7 +3,6 @@ number: 160
 title: "Irish Rover, The"
 artist: "The Pogues"
 difficulty: Easy
-chords: ["C", "D", "Em", "G"]
 ---
 <span class="label">Intro: [join in on kazoo]</span> **(G)** **(C)** **(G/)** **(D/)** **(G)**  
 

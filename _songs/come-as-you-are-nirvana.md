@@ -3,7 +3,6 @@ number: 46
 title: "Come As You Are"
 artist: "Nirvana"
 difficulty: Medium
-chords: ["Am", "C", "D", "Em", "G"]
 ---
 <span class="label">Intro:</span> **(Em)** **(D)** <span class="label">[x4]</span>  
 

@@ -3,7 +3,6 @@ number: 256
 title: "Pretty Flamingo"
 artist: "Manfred Mann"
 difficulty: Easy
-chords: ["C", "D", "G"]
 ---
 <span class="label">Intro:</span> **(G/)** **(C/)** <span class="label">[x4]</span>  
 

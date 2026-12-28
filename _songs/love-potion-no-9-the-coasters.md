@@ -3,7 +3,6 @@ number: 196
 title: "Love Potion No 9"
 artist: "The Coasters"
 difficulty: Medium
-chords: ["Am", "B7", "C", "D7", "Dm", "E7"]
 ---
 <span class="label">Intro:</span> **(Am)** **(D7)** **(Am)** **(D7)** <span class="label">[x2]</span>  
 

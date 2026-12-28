@@ -3,7 +3,6 @@ number: 283
 title: "Sloop John B"
 artist: "The Beach Boys"
 difficulty: Medium
-chords: ["Am", "C", "D", "Dsus4", "G", "G7"]
 ---
 <span class="label">Intro:</span> **(G)** **(G)** **(G)** **(G)**  
 

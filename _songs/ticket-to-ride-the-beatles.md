@@ -3,7 +3,6 @@ number: 323
 title: "Ticket to Ride"
 artist: "The Beatles"
 difficulty: Medium
-chords: ["A", "Asus4", "Bm", "D", "D7", "E", "F#m", "G"]
 ---
 <span class="label">Intro:</span> **(A)**  
 

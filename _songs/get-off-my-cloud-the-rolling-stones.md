@@ -3,7 +3,6 @@ number: 99
 title: "Get Off My Cloud"
 artist: "The Rolling Stones"
 difficulty: Medium
-chords: ["A", "C", "D", "G"]
 ---
 <span class="label">Intro:</span> **(D)** **(G)** **(A)** **(G)** <span class="label">[x2]</span>  
 

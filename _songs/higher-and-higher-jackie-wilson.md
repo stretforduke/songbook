@@ -3,7 +3,6 @@ number: 124
 title: "Higher and Higher"
 artist: "Jackie Wilson"
 difficulty: Easy
-chords: ["Am7", "C", "G"]
 ---
 <span class="label">Intro:</span> **(G)** **(C)** **(Am7)** **(G)**  
 

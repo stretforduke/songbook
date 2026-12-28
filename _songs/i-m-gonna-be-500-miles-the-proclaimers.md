@@ -3,7 +3,6 @@ number: 155
 title: "I'm Gonna Be (500 Miles)"
 artist: "The Proclaimers"
 difficulty: Easy
-chords: ["A", "Bm", "D", "G"]
 ---
 <span class="label">Intro:</span> **(D)** **(D)** **(D)** **(D)**  
 

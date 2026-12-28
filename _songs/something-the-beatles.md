@@ -3,7 +3,6 @@ number: 286
 title: "Something"
 artist: "The Beatles"
 difficulty: Hard
-chords: ["A", "Am", "B", "Bb", "C", "C#m7", "C7", "Caug", "Cmaj7", "D", "D7", "Eb", "F", "F#m", "Fmaj7", "G"]
 ---
 <span class="label">Intro:</span> **(F)** **(<u>Eb</u>)** **(<u>G</u>)**  
 

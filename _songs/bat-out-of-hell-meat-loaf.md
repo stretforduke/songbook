@@ -3,7 +3,6 @@ number: 21
 title: "Bat Out of Hell"
 artist: "Meat Loaf"
 difficulty: Medium
-chords: ["Am", "Am7", "C", "Dm", "Em", "Em7", "F", "G"]
 ---
 <span class="label">Intro:</span> **(C)** **(F)** **(C)** **(F)**  
 

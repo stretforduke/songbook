@@ -3,7 +3,6 @@ number: 288
 title: "Somewhere in My Heart"
 artist: "Aztech Camera"
 difficulty: Medium
-chords: ["A", "Ab", "Am7", "C", "C6", "Cmaj7", "E7", "F", "Fm", "G"]
 ---
 <span class="label">Intro:</span> **(<u>A</u>)** **(<u>A</u>)** **(<u>G</u>)** <span class="label">[2 3 4],</span> **(<u>G</u>)** **(<u>G</u>)** **(<u>F</u>)** <span class="label">[2 3 4]</span>  
 

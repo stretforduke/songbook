@@ -3,7 +3,6 @@ number: 224
 title: "My Guy"
 artist: "Mary Wells"
 difficulty: Medium
-chords: ["A7", "Am", "B7", "Bm", "D", "D7", "Em", "G", "G6", "Gmaj7"]
 ---
 <span class="label">Intro:</span> **(G)** **(G)** **(G)** **(<u>G</u>)** **(<u>Am</u>)** **(Bm/)**  
 

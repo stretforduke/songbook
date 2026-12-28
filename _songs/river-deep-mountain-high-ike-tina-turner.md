@@ -3,7 +3,6 @@ number: 268
 title: "River Deep Mountain High"
 artist: "Ike & Tina Turner"
 difficulty: Easy
-chords: ["A", "D", "E7", "G"]
 ---
 Intro: **(<u>A</u>)** [bass run] **(<u>A</u>)** **(<u>A</u>)** **(<u>A</u>)**  
 

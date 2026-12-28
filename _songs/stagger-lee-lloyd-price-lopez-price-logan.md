@@ -3,7 +3,6 @@ number: 292
 title: "Stagger Lee"
 artist: "Lloyd Price (Lopez. Price & Logan)"
 difficulty: Easy
-chords: ["C", "C7", "Dm7", "Em", "F", "F7", "G7"]
 ---
 <span class="label">Intro: [slow]</span>  
 The **(<u>C</u>)** night was **(<u>Em</u>)** clear and the **(<u>F</u>)** moon was **(<u>C</u>)** yellow  

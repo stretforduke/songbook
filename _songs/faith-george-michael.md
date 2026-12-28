@@ -3,7 +3,6 @@ number: 90
 title: "Faith"
 artist: "George Michael"
 difficulty: Medium
-chords: ["Am", "C", "Dm", "Em", "F", "G"]
 ---
 <span class="label">Intro:</span> **(C)** **(C)**  
 

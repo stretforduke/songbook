@@ -3,7 +3,6 @@ number: 281
 title: "Sit Down"
 artist: "James"
 difficulty: Medium
-chords: ["Am", "Bb", "C", "F"]
 ---
 <span class="label">Intro</span> **(F)** **(F)** **(Bb)** **(C)** <span class="label">[x2]</span>  
 break  

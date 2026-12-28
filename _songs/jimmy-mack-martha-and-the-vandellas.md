@@ -3,7 +3,6 @@ number: 167
 title: "Jimmy Mack"
 artist: "Martha and the Vandellas"
 difficulty: Medium
-chords: ["C", "Cmaj7", "Dm7", "F", "F*", "G7"]
 ---
 **(Dm7)** Jimmy Mack, **(F\*)** Jimmy, oh, **(CM7)** Jimmy Mack  
 When are you **(F\*)** coming back?  

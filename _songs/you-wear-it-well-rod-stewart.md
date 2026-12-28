@@ -3,7 +3,6 @@ number: 367
 title: "You Wear it Well"
 artist: "Rod Stewart"
 difficulty: Hard
-chords: ["C", "Dm", "Em", "Em7", "F", "G"]
 ---
 <span class="label">Intro</span>  
 **(C)** **(C/)** **(Dm)** **(Dm)** **(Dm/)** **(Em7/)** **(F/)** **(G)** **(G)**   

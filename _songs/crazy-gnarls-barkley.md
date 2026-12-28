@@ -3,7 +3,6 @@ number: 51
 title: "Crazy"
 artist: "Gnarls Barkley"
 difficulty: Medium
-chords: ["A", "Asus4", "Bb", "D", "Dm", "Fmaj7"]
 ---
 <span class="label">Intro:</span> **(<u>Dm</u>)** **(<u>Dm</u>)** **(<u>Dm</u>)** **(<u>Dm</u>)**  
 

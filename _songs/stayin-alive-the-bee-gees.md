@@ -3,7 +3,6 @@ number: 296
 title: "Stayin’ Alive"
 artist: "The Bee Gees"
 difficulty: Hard
-chords: ["A", "Bm", "D", "Em"]
 ---
 <span class="label">Intro:</span> **(Em)**  
 

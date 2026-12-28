@@ -3,7 +3,6 @@ number: 166
 title: "Jailhouse Rock"
 artist: "Elvis Presley"
 difficulty: Medium
-chords: ["A7", "D", "Db", "G7"]
 ---
 <span class="label">Intro:</span> **(<u>Db</u>)**<span class="em">-</span>**(<u>D</u>)** **(<u>Z</u>)** **(<u>Z</u>)**<span class="em">,</span> **(<u>Db</u>)**<span class="em">-</span>**(<u>D</u>)** **(<u>Z</u>)** **(<u>Z</u>)**  
 

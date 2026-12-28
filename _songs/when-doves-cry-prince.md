@@ -3,7 +3,6 @@ number: 343
 title: "When Doves Cry"
 artist: "Prince"
 difficulty: Medium
-chords: ["Am", "Em", "F", "G"]
 ---
 <span class="label">Intro:</span> **(<u>F</u>)** **(Am/)** **(<u>G</u>)**<span class="em">,</span> **(F/)** **(<u>Am</u>)** **(<u>G</u>)** <span class="label">[x4]</span>  
 

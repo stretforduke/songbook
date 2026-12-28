@@ -3,7 +3,6 @@ number: 1
 title: "Ace of Spades"
 artist: "Motorhead"
 difficulty: Medium
-chords: ["A", "A7*", "C", "F", "F#m", "G"]
 ---
 **(A)** **(A7\*/)** **(F#m/)** **(A)** **(A7\*/)** **(F#m/)**  
 **(A)** **(A7\*/)** **(F#m/)** **(A)** **(A)**  

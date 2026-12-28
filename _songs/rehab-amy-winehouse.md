@@ -3,7 +3,6 @@ number: 264
 title: "Rehab"
 artist: "Amy Winehouse"
 difficulty: Medium
-chords: ["Ab", "Am", "C7", "Em", "F", "F7", "Fm", "G7"]
 ---
 <span class="label">Intro:</span> **(C7)**  
 

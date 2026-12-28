@@ -3,7 +3,6 @@ number: 239
 title: "Only the Lonely"
 artist: "Roy Orbison"
 difficulty: Medium
-chords: ["Bb", "C7", "F", "F7", "G7", "Gm"]
 ---
 (Dum-dum-dum-**(F)**-dumdy-doo-wah  
 **(F)** Ooh-yay-yay-yay-**(Gm)**-yeah  

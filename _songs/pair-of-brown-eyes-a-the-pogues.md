@@ -3,7 +3,6 @@ number: 246
 title: "Pair of Brown Eyes, A"
 artist: "The Pogues"
 difficulty: Easy
-chords: ["Am", "C", "D", "G"]
 ---
 <span class="label">Intro:</span> **(C)** **(C)**  
 

@@ -3,7 +3,6 @@ number: 247
 title: "Panic"
 artist: "The Smiths"
 difficulty: Medium
-chords: ["Bb", "Bm", "C", "D", "Em", "F", "G"]
 ---
 <span class="label">Intro:</span> **(C)** **(D/)** **(<u>Bb</u>)** **(<u>F</u>)**  
 

@@ -3,7 +3,6 @@ number: 204
 title: "Mamma Mia"
 artist: "ABBA"
 difficulty: Medium
-chords: ["Am", "Bb", "C", "Caug", "Dm", "Em", "F", "G", "G7"]
 ---
 <span class="label">Intro:</span> **(C)** **(Caug)** **(C)** **(Caug)**  
 

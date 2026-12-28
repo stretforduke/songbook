@@ -3,7 +3,6 @@ number: 362
 title: "You Spin Me Round (Like A Record)"
 artist: "Dead or Alive"
 difficulty: Medium
-chords: ["Bb", "C", "Cm", "D", "Dm", "Eb", "F", "Gm"]
 ---
 <span class="label">Intro:</span> **(Gm)** **(Gm)** **(C)** **(C)**  
 

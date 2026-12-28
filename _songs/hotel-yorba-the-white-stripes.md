@@ -3,7 +3,6 @@ number: 127
 title: "Hotel Yorba"
 artist: "The White Stripes"
 difficulty: Easy
-chords: ["C", "D", "F", "G"]
 ---
 <span class="label">Intro:</span> **(G)**  
 

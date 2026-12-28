@@ -3,7 +3,6 @@ number: 142
 title: "I Predict A Riot"
 artist: "Kaiser Chiefs"
 difficulty: Hard
-chords: ["A", "Am", "B", "Bb", "C", "D", "E7", "F", "G"]
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 **(Am)** **(C/)** **(B/)**<span class="em">,</span> **(Am)** **(C/)** **(B/)**<span class="em">,</span> **(F)** **(E7)** **(D)** **(C/)** **(B/)** <span class="label">[x2]</span>  

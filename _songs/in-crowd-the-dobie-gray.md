@@ -3,7 +3,6 @@ number: 157
 title: "‘In’ Crowd, The"
 artist: "Dobie Gray"
 difficulty: Medium
-chords: ["A7", "B7", "C", "D7", "E7", "F", "F7", "G"]
 ---
 <span class="label">Intro:</span> **(G)** **(F)** **(G)** **(F)**  
 

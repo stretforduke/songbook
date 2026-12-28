@@ -3,7 +3,6 @@ number: 65
 title: "Dirty Old Town"
 artist: "The Pogues"
 difficulty: Easy
-chords: ["Am", "C", "Em", "G"]
 ---
 <span class="label">Intro: [Join in on kazoo]</span>  
 **(N/C)** I found my **(G)** love, by the **(C/)** gas works **(G)** croft  

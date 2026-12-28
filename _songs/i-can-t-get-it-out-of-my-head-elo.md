@@ -3,7 +3,6 @@ number: 135
 title: "I Can't Get It Out of My Head"
 artist: "ELO"
 difficulty: Medium
-chords: ["Ab", "Am", "Bb", "C", "C7", "Cmaj7", "Dm", "F", "G"]
 ---
 <span class="label">Intro:</span> **(C/)** **(G/)** **(F/)** **(G/)** <span class="label">[x2]</span>  
 

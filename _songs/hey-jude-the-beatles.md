@@ -3,7 +3,6 @@ number: 122
 title: "Hey Jude"
 artist: "The Beatles"
 difficulty: Medium
-chords: ["Am", "C", "D", "D7", "Em", "F", "G", "G7"]
 ---
 <span class="label">Intro:</span> **(<u>G</u>)**  
 

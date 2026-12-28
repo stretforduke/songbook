@@ -3,7 +3,6 @@ number: 132
 title: "How Sweet It Is (To Be Loved By You)"
 artist: "Marvin Gaye"
 difficulty: Medium
-chords: ["Am", "C", "C7", "D7", "Em", "G", "Gsus4"]
 ---
 <span class="label">Intro:</span> **(G)** <span class="label">[shuffle x2]</span>  
 

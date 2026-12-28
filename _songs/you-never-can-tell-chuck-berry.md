@@ -3,7 +3,6 @@ number: 360
 title: "You Never Can Tell"
 artist: "Chuck Berry"
 difficulty: Easy
-chords: ["C", "G", "G7"]
 ---
 <span class="label">Intro:</span> **(C)** **(C)**  
 

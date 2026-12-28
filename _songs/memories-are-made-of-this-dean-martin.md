@@ -3,7 +3,6 @@ number: 211
 title: "Memories Are Made of This"
 artist: "Dean Martin"
 difficulty: Medium
-chords: ["A", "A7", "B7", "D", "E7"]
 ---
 **(A)** (Sweet sweet, **(E7)** the memories you gave-a me)  
 **(A)** (You can’t beat, **(E7)** the memories you've gave-a me)  

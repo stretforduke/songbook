@@ -3,7 +3,6 @@ number: 274
 title: "Saturn 5"
 artist: "Inspiral Carpets"
 difficulty: Medium
-chords: ["C", "Csus4", "Dm", "Em", "F", "G"]
 ---
 **(G)** **(C/)** **(<u>Csus4</u>)** **(<u>C</u>)** <span class="label">[x4]</span>  
 

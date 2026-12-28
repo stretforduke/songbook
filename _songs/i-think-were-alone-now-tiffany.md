@@ -3,7 +3,6 @@ number: 144
 title: "I Think We’re Alone Now"
 artist: "Tiffany"
 difficulty: Medium
-chords: ["Bm", "C", "D", "Em", "F", "G"]
 ---
 <span class="label">Intro:</span> **(G)** **(D)** **(C)** **(D)** <span class="label">[x2]</span>  
 

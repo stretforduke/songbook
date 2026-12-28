@@ -3,7 +3,6 @@ number: 259
 title: "Psycho Killer"
 artist: "Talking Heads"
 difficulty: Medium
-chords: ["A", "A7", "Am", "Bm", "C", "F", "G"]
 ---
 <span class="label">Intro:</span> **(A7)** **(A7/)** **(G/)** <span class="label">[x4]</span>  
 

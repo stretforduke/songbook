@@ -3,7 +3,6 @@ number: 2
 title: "Addicted to Love"
 artist: "Robert Palmer"
 difficulty: Medium
-chords: ["A", "D", "F#m", "G"]
 ---
 <span class="label">Intro: 2-3-4-1-2</span>  
 **(<u>A</u>)** The **(<u>A</u>)** lights are **(A)** on, but you’re not **(A)** home  

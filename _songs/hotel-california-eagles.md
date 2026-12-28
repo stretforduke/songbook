@@ -3,7 +3,6 @@ number: 126
 title: "Hotel California"
 artist: "Eagles"
 difficulty: Medium
-chords: ["Am", "C", "D", "Dm", "E7", "F", "G"]
 ---
 <span class="label">Intro:</span>  
 **(Am)** On a dark desert highway, **(E7)** cool wind in my hair  

@@ -3,7 +3,6 @@ number: 221
 title: "Mrs Robinson"
 artist: "Simon and Garfunkel"
 difficulty: Medium
-chords: ["A7", "Am", "Am7", "C", "D", "D7", "E7", "Em", "G"]
 ---
 <span class="label">Intro:</span>  
 We'd **(E7)** like to know a little bit about you for our files  

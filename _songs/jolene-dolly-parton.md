@@ -3,7 +3,6 @@ number: 169
 title: "Jolene"
 artist: "Dolly Parton"
 difficulty: Easy
-chords: ["C", "Dm", "F"]
 ---
 <span class="label">Intro:</span> **(Dm)** **(Dm)**  
 

@@ -3,7 +3,6 @@ number: 179
 title: "La Bamba"
 artist: "Richie Valens"
 difficulty: Easy
-chords: ["C", "F", "G"]
 ---
 <span class="label">Intro:</span> **(C/)** **(F/)** **(G/)** **(F/)**<span class="em">,</span> **(C/)** **(F/)** **(<u>G</u>)**  
 

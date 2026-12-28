@@ -3,7 +3,6 @@ number: 329
 title: "20th Century Boy"
 artist: "T.Rex"
 difficulty: Easy
-chords: ["A", "C", "D", "F", "G"]
 ---
 <span class="label">Intro: [join in kazoo]</span>  
 **(D)** **(D)** **(D)** **(D)**  

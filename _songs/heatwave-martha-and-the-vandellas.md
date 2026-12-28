@@ -3,7 +3,6 @@ number: 117
 title: "Heatwave"
 artist: "Martha and the Vandellas"
 difficulty: Medium
-chords: ["Am", "Bm", "C", "D", "Em", "G"]
 ---
 <span class="label">Intro:</span>  
 **(D)** **(D)** **(D)** **(D)**  

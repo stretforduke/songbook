@@ -3,7 +3,6 @@ number: 305
 title: "Sweet Caroline"
 artist: "Neil Diamond"
 difficulty: Medium
-chords: ["Am", "C", "Dm", "Em", "Em7", "F", "G", "G7"]
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 **(G7)** Doodle-oo doodle **(G7)** doodle-oo doodle-oo <span class="label">[x2]</span>  

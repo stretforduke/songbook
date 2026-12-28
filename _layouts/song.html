@@ -18,10 +18,10 @@
     {% if next_i < sorted.size %}{% assign n = sorted[next_i] %}<a href="{{ n.url | relative_url }}" aria-label="Next: {{ n.title }}">›</a>{% endif %}
   </nav>
 </header>
-{% capture boxes %}{% for c in page.chords %}{% assign f = c | replace: "#", "sharp" | replace: "*", "star" | replace: "+", "plus" %}<img src="{{ '/assets/chords/' | append: f | append: '.svg' | relative_url }}" alt="{{ c | split: "~" | first }}" width="64" height="92">{% endfor %}{% endcapture %}
+{% capture boxes %}{% for c in site.data.songchords[page.slug] %}{% assign f = c | replace: "#", "sharp" | replace: "*", "star" | replace: "+", "plus" %}<img src="{{ '/assets/chords/' | append: f | append: '.svg' | relative_url }}" alt="{{ c | split: "~" | first }}" width="64" height="92">{% endfor %}{% endcapture %}
 <main class="sheet">
   <div class="flow" id="flow">
-    <div class="song">{{ content }}</div>
+    <div class="song">{{ content | replace: "<br />", "" }}</div>
     <div class="chords-end" aria-label="Chords used in this song">{{ boxes }}</div>
   </div>
   <aside class="chords-side" aria-label="Chords used in this song">{{ boxes }}</aside>

@@ -3,7 +3,6 @@ number: 229
 title: "Nine to Five"
 artist: "Dolly Parton"
 difficulty: Easy
-chords: ["C", "D", "F", "G"]
 ---
 <span class="label">Intro:</span> **(C)** **(C)** **(C)** **(C)**  
 

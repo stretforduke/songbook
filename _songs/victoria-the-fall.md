@@ -3,7 +3,6 @@ number: 332
 title: "Victoria"
 artist: "The Fall"
 difficulty: Medium
-chords: ["Bm", "C", "D", "Em", "G"]
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 **(G/)** **(Em/)** **(D/)** **(C/)**<span class="em">,</span> **(G/)** **(Z/)** **(G/)** **(Z/)**  

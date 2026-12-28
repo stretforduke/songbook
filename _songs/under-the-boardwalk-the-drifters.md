@@ -3,7 +3,6 @@ number: 330
 title: "Under the Boardwalk"
 artist: "The Drifters"
 difficulty: Medium
-chords: ["C", "D", "D7", "Em", "G", "G7"]
 ---
 <span class="label">Intro:</span>  
 On a **(G)** blanket with my ba-**(D)**-by is where I'll **(G)** be  

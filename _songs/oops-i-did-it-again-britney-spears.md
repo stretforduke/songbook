@@ -3,7 +3,6 @@ number: 243
 title: "Oops!…I Did It Again"
 artist: "Britney Spears"
 difficulty: Medium
-chords: ["B", "C", "D", "Em", "G"]
 ---
 <span class="label">Intro:</span>  
 **(Em)** Yeah yeah yeah yeah yeah <span class="label">[x2]</span>  

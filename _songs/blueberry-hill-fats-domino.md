@@ -3,7 +3,6 @@ number: 30
 title: "Blueberry Hill"
 artist: "Fats Domino"
 difficulty: Medium
-chords: ["A", "A7", "C#7", "D", "D#7", "D7", "F#m", "G", "Gm"]
 ---
 <span class="label">Intro: Bass Run</span>  
 **(G)** **(G)** **(D)** **(D)**  

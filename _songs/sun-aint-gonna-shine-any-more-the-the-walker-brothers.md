@@ -3,7 +3,6 @@ number: 300
 title: "Sun Ain’t Gonna Shine Any More, The"
 artist: "The Walker Brothers"
 difficulty: Medium
-chords: ["C", "D", "Dm", "Em", "F", "G", "G7"]
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 **(C)** **(C)** **(Dm)** **(G7)** <span class="label">[x2]</span>, **(C)** **(C)**  

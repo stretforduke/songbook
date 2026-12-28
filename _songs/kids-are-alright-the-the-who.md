@@ -3,7 +3,6 @@ number: 175
 title: "Kids Are Alright, The"
 artist: "The Who"
 difficulty: Medium
-chords: ["A", "A7", "A7sus4", "D", "Dsus4", "Em", "G", "Gsus2"]
 ---
 **(<u>D</u>)** I don't mind…  
 Other **(G/)** guys dancing **(A/)** with my **(D)** girl **(Gsus2/)** **(A/)**   

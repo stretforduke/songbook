@@ -3,7 +3,6 @@ number: 263
 title: "Red, Red Wine"
 artist: "Neil Diamond"
 difficulty: Easy
-chords: ["A", "D", "E7"]
 ---
 
 <span class="label">Intro:</span> **(A)** **(D)** **(E7)** **(E7)**<span class="em">,</span> **(A)** **(D)** **(<u>E7</u>)** **(<u>E7</u>)**  

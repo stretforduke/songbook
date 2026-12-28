@@ -3,7 +3,6 @@ number: 153
 title: "I’m Yours"
 artist: "Jason Mraz"
 difficulty: Easy
-chords: ["Am", "C", "D7", "F", "G"]
 ---
 <span class="label">Intro:</span> **(C)** **(C)** **(G)** **(G)** **(Am)** **(Am)** **(F)** **(F)**  
 

@@ -3,7 +3,6 @@ number: 146
 title: "I Want to Break Free"
 artist: "Queen"
 difficulty: Easy
-chords: ["Am", "C", "D", "Dsus4", "F", "G"]
 ---
 <span class="label">Intro:</span>  
 **(C)** **(C)** **(F)** **(F)**   

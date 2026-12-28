@@ -3,7 +3,6 @@ number: 233
 title: "Nothing’s Gonna Stop Us Now"
 artist: "Starship"
 difficulty: Medium
-chords: ["Am", "B", "Bb", "C", "C#", "Dm", "Eb", "Ebm", "F", "F#", "Gm"]
 ---
 <span class="label">Intro:</span> **(F)** **(Dm)** **(Bb)** **(C)** <span class="label">[x2]</span>  
 

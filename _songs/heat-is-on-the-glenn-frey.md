@@ -3,7 +3,6 @@ number: 116
 title: "Heat Is On, The"
 artist: "Glenn Frey"
 difficulty: Easy
-chords: ["A", "D", "Em7"]
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 **(A)** **(A)** **(A)** **(A)** <span class="label">[x2]</span>  

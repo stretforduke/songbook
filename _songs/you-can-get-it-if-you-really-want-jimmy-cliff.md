@@ -3,7 +3,6 @@ number: 358
 title: "You Can Get It If You Really Want"
 artist: "Jimmy Cliff"
 difficulty: Medium
-chords: ["Bb", "Bm", "C", "D", "D7", "G"]
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 **(<u>G</u>)** **(<u>G</u>)** **(<u>G</u>)** **(<u>G</u>)**  

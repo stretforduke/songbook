@@ -3,7 +3,6 @@ number: 244
 title: "Our Lips Are Sealed"
 artist: "Fun Boy Three"
 difficulty: Medium
-chords: ["A", "Bb", "D", "E7", "F", "G"]
 ---
 <span class="label">Intro:</span> **(A)** **(G)** **(D)** **(D)** <span class="label">[x2]</span>  
 

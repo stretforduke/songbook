@@ -3,7 +3,6 @@ number: 203
 title: "Maggie May"
 artist: "Rod Stewart"
 difficulty: Medium
-chords: ["Am", "C", "Dm", "Em", "F", "G"]
 ---
 <span class="label">Intro:</span> **(C)** **(Dm)** **(F)** **(C)** <span class="label">[x2]</span> **(<u>F</u>)** **(<u>Am</u>)**  
 

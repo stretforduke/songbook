@@ -3,7 +3,6 @@ number: 38
 title: "Button Up Your Overcoat"
 artist: "Helen Kane"
 difficulty: Medium
-chords: ["Bb", "C7", "C7+5", "Dm", "F", "F7", "G7", "Gm7"]
 ---
 **(F)** **(F)** **(G7)** **(G7)** **(Gm7/)** **(C7/)** **(Gm7/)** **(C7/)** **(F)****(Gm7/)** **(C7+5/)**  
 **(F)** Button up your **(F)** overcoat **(G7)** when the wind is **(G7)** free  

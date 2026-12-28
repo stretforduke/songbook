@@ -3,7 +3,6 @@ number: 12
 title: "Another Girl, Another Planet"
 artist: "The Only Ones"
 difficulty: Medium
-chords: ["A", "Bm", "C", "D", "G"]
 ---
 <span class="label">Intro:</span>  
 **(D)** **(A)** **(Bm)** **(G)** <span class="label">[x2]</span>  

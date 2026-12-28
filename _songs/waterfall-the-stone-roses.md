@@ -3,7 +3,6 @@ number: 337
 title: "Waterfall"
 artist: "The Stone Roses"
 difficulty: Medium
-chords: ["Bb", "C", "F", "Fadd11", "Gm"]
 ---
 <span class="label">Intro:</span> **(F)** <span class="label">[x4]</span>  
 

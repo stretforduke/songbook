@@ -3,7 +3,6 @@ number: 189
 title: "Little Respect, A"
 artist: "Erasure"
 difficulty: Medium
-chords: ["Am", "C", "Csus4", "E", "Em", "F", "G"]
 ---
 <span class="label">Intro:</span> **(C)** **(Csus4)** **(C)** **(Csus4)**  
 

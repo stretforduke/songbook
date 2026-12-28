@@ -3,7 +3,6 @@ number: 212
 title: "Mercedes Benz"
 artist: "Janis Joplin"
 difficulty: Easy
-chords: ["C", "Cm", "D7", "Em", "G", "G7"]
 ---
 <span class="label">Intro:</span> **(G)** **(Em)** **(D7)** **(G)**  
 

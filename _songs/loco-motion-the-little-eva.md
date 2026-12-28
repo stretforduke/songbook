@@ -3,7 +3,6 @@ number: 192
 title: "Loco-motion, The"
 artist: "Little Eva"
 difficulty: Medium
-chords: ["Am", "C", "D7", "Dm", "F", "G"]
 ---
 <span class="label">Intro:</span> **(C)** **(C)**  
 

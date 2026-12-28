@@ -3,7 +3,6 @@ number: 310
 title: "Take it to the Limit"
 artist: "Eagles"
 difficulty: Easy
-chords: ["Am", "B7", "C", "Cadd9", "D", "Em", "G"]
 ---
 <span class="label">Intro:</span> **(G)** **(C)** **(G)**  **(D/)** **(C/)**  
 

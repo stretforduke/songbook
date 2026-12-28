@@ -3,7 +3,6 @@ number: 125
 title: "Hit the Road Jack"
 artist: "Ray Charles"
 difficulty: Medium
-chords: ["Am", "E7", "F", "G"]
 ---
 <span class="label">Intro:</span> **(Am)** **(G)** **(F)** **(E7)** <span class="label">[x2]</span>  
 

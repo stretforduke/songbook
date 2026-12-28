@@ -3,7 +3,6 @@ number: 188
 title: "Little Ol’ Wine Drinker Me"
 artist: "Dean Martin"
 difficulty: Easy
-chords: ["A", "C", "D", "D7", "E7", "G"]
 ---
 **(G)** **(D7)** **(G)** **(G)**  
 

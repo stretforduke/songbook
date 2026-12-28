@@ -3,7 +3,6 @@ number: 347
 title: "Whiskey in the Jar"
 artist: "Traditional"
 difficulty: Easy
-chords: ["Am", "C", "F", "G"]
 ---
 <span class="label">Intro</span>: **(C)** **(C)** **(Am)** **(Am)**<span class="em">,</span> **(F)** **(F)** **(C)** **(C)**  
 

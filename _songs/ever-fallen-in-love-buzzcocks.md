@@ -3,7 +3,6 @@ number: 83
 title: "Ever Fallen in Love"
 artist: "Buzzcocks"
 difficulty: Hard
-chords: ["Ab", "Bb", "C", "Dm", "Eb", "F"]
 ---
 <span class="label">Intro:</span>  
 You **(Dm)** spurn my natural emotions **(<u>C</u>)**  

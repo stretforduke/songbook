@@ -3,7 +3,6 @@ number: 328
 title: "24 Hour Party People"
 artist: "Happy Mondays"
 difficulty: Easy
-chords: ["Am", "D"]
 ---
 <span class="label">Intro:</span> **(Am)** **(D)** <span class="label">[x4]</span>  
 

@@ -3,7 +3,6 @@ number: 158
 title: "In Hell I'll Be In Good Company"
 artist: "The Dead South"
 difficulty: Hard
-chords: ["Bb", "Cm", "D7", "F", "Gm"]
 ---
 <span class="label">Intro:</span>  
 **(Gm)** **(Gm)** **(Gm)** **(Gm)**  

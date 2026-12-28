@@ -3,7 +3,6 @@ number: 56
 title: "Da Doo Ron Ron"
 artist: "The Crystals"
 difficulty: Easy
-chords: ["A7", "D", "G"]
 ---
 <span class="label">Intro:</span> **(D)** **(D)** **(D)** **(D)**  
 

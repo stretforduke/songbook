@@ -3,7 +3,6 @@ number: 333
 title: "Viva Las Vegas"
 artist: "Elvis Presley"
 difficulty: Easy
-chords: ["A", "C", "D", "Em", "G"]
 ---
 <span class="label">Intro:</span> **(G)** **(G)** **(G)** **(G)**  
 

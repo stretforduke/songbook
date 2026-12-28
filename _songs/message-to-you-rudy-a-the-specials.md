@@ -3,7 +3,6 @@ number: 213
 title: "Message to You Rudy, A"
 artist: "The Specials"
 difficulty: Medium
-chords: ["Am", "C", "F", "G"]
 ---
 <span class="label">Intro: [Join in on kazoo]</span>  
 **(C)** Stop your messing **(Am)** around **(F)** (ah-**(G)**-ah-ah)  

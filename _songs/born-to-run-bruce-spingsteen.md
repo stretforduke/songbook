@@ -3,7 +3,6 @@ number: 32
 title: "Born to Run"
 artist: "Bruce Spingsteen"
 difficulty: Medium
-chords: ["Am", "Bb", "C", "Dm", "F", "G"]
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 **(C)** **(C)** **(F)** **(G)** <span class="label">[x2]</span>  

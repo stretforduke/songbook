@@ -3,7 +3,6 @@ number: 208
 title: "Me And Bobby McGee"
 artist: "Kris Kristofferson"
 difficulty: Easy
-chords: ["C", "C7", "F", "G", "G7"]
 ---
 <span class="label">Intro:</span> **(C)** **(C)**  
 

@@ -3,7 +3,6 @@ number: 70
 title: "(Sittin’ On The) Dock of the Bay"
 artist: "Otis Redding"
 difficulty: Easy
-chords: ["A", "B7", "C", "D", "E7", "F", "G"]
 ---
 <span class="label">Intro</span> **(G)** **(G)**  
 

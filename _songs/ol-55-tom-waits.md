@@ -3,7 +3,6 @@ number: 236
 title: "Ol' 55"
 artist: "Tom Waits"
 difficulty: Medium
-chords: ["A", "B7", "Bm", "C#m", "D", "E", "E7", "F#m"]
 ---
 <span class="label">Intro:</span> **(A)** **(C#m)** **(D/)** **(E/)** **(A)**  
 

@@ -3,7 +3,6 @@ number: 94
 title: "Friday I'm In Love"
 artist: "The Cure"
 difficulty: Medium
-chords: ["A", "Bm", "C", "D", "G"]
 ---
 <span class="label">Intro:</span>  
 **(D)** I don't care if **(G)** Monday’s blue  

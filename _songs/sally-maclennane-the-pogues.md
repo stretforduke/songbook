@@ -3,7 +3,6 @@ number: 271
 title: "Sally MacLennane"
 artist: "The Pogues"
 difficulty: Medium
-chords: ["A", "D", "G"]
 ---
 <span class="label">Intro:</span> **(G/)** **(D/)** **(A/)** **(D/)**  
 

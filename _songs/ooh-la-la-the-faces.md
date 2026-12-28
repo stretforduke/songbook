@@ -3,7 +3,6 @@ number: 242
 title: "Ooh La La"
 artist: "The Faces"
 difficulty: Easy
-chords: ["C", "Dm7", "F"]
 ---
 <span class="label">Intro:</span> **(C)** **(C)** **(Dm7)** **(Dm7)** <span class="label">[x2]</span>  
 

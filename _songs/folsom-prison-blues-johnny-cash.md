@@ -3,7 +3,6 @@ number: 93
 title: "Folsom Prison Blues"
 artist: "Johnny Cash"
 difficulty: Easy
-chords: ["C", "D7", "G", "G7"]
 ---
 <span class="label">Intro:</span> **(G)** **(G)** **(G)** **(G)**  
 

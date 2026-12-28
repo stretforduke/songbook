@@ -3,7 +3,6 @@ number: 136
 title: "I Can’t Get You Out of My Head"
 artist: "Kylie"
 difficulty: Easy
-chords: ["A", "Am", "Am9", "Asus4", "Bbmaj7", "Dm", "Dm7", "G7", "Gm7"]
 ---
 <span class="label">Intro:</span> **(Dm)** **(Dm)** **(Am)** **(Am)**  
 

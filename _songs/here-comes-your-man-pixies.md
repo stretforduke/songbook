@@ -3,7 +3,6 @@ number: 121
 title: "Here Comes Your Man"
 artist: "Pixies"
 difficulty: Easy
-chords: ["Am", "C", "C7#9", "Dm", "F", "G"]
 ---
 <span class="label">Intro:</span>  
 **(<u>C7#9</u>)** <span class="label">[let ring] [2 3 4]</span>  

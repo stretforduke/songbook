@@ -3,7 +3,6 @@ number: 33
 title: "Bright Side of the Road"
 artist: "Van Morrison"
 difficulty: Medium
-chords: ["C", "C7", "D", "Em", "F", "Fm", "G", "G7"]
 ---
 <span class="label">Intro:</span> **(C)** **(Em)** **(F)** **(G)**<span class="em">,</span> **(C)** **(F)** **(C)** **(G)**  
 

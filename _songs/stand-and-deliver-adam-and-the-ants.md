@@ -3,7 +3,6 @@ number: 293
 title: "Stand And Deliver"
 artist: "Adam And the Ants"
 difficulty: Hard
-chords: ["A", "Am", "B", "C", "E", "F", "G", "G#m"]
 ---
 <span class="label">Intro:</span>  
 **(C)** Stand and del-**(G)**-iver, your **(F)** money or your life! **(C/)** **(G/)**  

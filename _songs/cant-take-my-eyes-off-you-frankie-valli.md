@@ -3,7 +3,6 @@ number: 43
 title: "Can’t Take My Eyes Off You"
 artist: "Frankie Valli"
 difficulty: Hard
-chords: ["A", "Am", "C", "Cm", "D", "D7", "E7", "Em", "G", "G7", "Gmaj7"]
 ---
 <span class="label">Intro:</span> **(G)** **(G)** **(Gmaj7)** **(<u>Gmaj7</u>)**  
 

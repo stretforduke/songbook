@@ -3,7 +3,6 @@ number: 177
 title: "Killing Moon, The"
 artist: "Echo & the Bunnymen"
 difficulty: Medium
-chords: ["A", "Bm", "C", "Cm", "Em", "G"]
 ---
 <span class="label">Intro:</span>  
 **(Bm)** **(Bm)** **(G)** **(G)** <span class="label">[x2]</span>  

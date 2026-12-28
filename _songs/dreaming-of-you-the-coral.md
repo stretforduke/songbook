@@ -3,7 +3,6 @@ number: 79
 title: "Dreaming of You"
 artist: "The Coral"
 difficulty: Medium
-chords: ["Am", "C", "E7", "F", "G"]
 ---
 <span class="label">Intro:</span> **(Am)** **(F)** <span class="label">[x2]</span>  
 

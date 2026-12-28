@@ -3,7 +3,6 @@ number: 18
 title: "Back for Good"
 artist: "Take That"
 difficulty: Medium
-chords: ["Am", "Bb", "C", "Dm", "Dm7", "F", "Gm"]
 ---
 **(F/)** I guess **(Gm/)** now it's **(Bb/)** time  
 **(C/)** For me to give **(F/)** up, **(Gm/)** I feel it's **(Bb/)** time **(C/)**  

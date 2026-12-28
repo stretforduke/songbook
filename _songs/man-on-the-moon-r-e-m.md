@@ -3,7 +3,6 @@ number: 205
 title: "Man On the Moon"
 artist: "R.E.M."
 difficulty: Medium
-chords: ["Am", "Bm", "C", "D", "Em", "G"]
 ---
 <span class="label">Intro:</span> **(C)** **(D)** **(C)** **(C)** <span class="label">[x2]</span>  
 

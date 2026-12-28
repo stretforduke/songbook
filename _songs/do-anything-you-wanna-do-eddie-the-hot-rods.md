@@ -3,7 +3,6 @@ number: 67
 title: "Do Anything You Wanna Do"
 artist: "Eddie & The Hot Rods"
 difficulty: Medium
-chords: ["A", "D", "Em", "F#m", "G"]
 ---
 <span class="label">Intro:</span> **(D)** **(G)** **(Em)** **(Em)** <span class="label">[x2]</span>  
 

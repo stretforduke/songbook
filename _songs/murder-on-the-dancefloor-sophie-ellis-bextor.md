@@ -3,7 +3,6 @@ number: 222
 title: "Murder on the Dancefloor"
 artist: "Sophie Ellis-Bextor"
 difficulty: Medium
-chords: ["A", "Amaj7", "Bm7", "C#m7", "Dmaj7", "E"]
 ---
 <span class="label">Intro:</span> **(A/)** **(E/)** **(Bm7/)** **(Dmaj7/)** <span class="label">[x2]</span>  
 

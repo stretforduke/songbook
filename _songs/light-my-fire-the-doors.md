@@ -3,7 +3,6 @@ number: 184
 title: "Light My Fire"
 artist: "The Doors"
 difficulty: Hard
-chords: ["A", "Am", "B", "Bm", "C", "D", "E", "E7", "F", "F#m", "G"]
 ---
 <span class="label">Intro:</span> **(Am)** **(F#m)**<span class="em">,</span> **(Am)** **(F#m)**  
 

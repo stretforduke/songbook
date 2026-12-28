@@ -3,7 +3,6 @@ number: 304
 title: "Suspicious Minds"
 artist: "Elvis Presley"
 difficulty: Medium
-chords: ["Bm", "C", "D", "D7", "Em", "G"]
 ---
 <span class="label">Intro:</span>  
 **(G)** We're caught in a trap, **(C)** I can't walk out  

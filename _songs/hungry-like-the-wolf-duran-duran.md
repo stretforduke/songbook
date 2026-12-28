@@ -3,7 +3,6 @@ number: 133
 title: "Hungry Like the Wolf"
 artist: "Duran Duran"
 difficulty: Medium
-chords: ["C", "D", "E", "F", "G"]
 ---
 <span class="label">Intro:</span> **(E)** **(E)** **(E)** **(E)**  
 

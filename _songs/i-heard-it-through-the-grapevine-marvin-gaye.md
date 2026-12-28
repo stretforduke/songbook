@@ -3,7 +3,6 @@ number: 140
 title: "I Heard It Through the Grapevine"
 artist: "Marvin Gaye"
 difficulty: Medium
-chords: ["A7", "Bm", "D7", "Dm", "G", "G7"]
 ---
 <span class="label">Intro:</span> **(Dm/)** **(<u>G7</u>)** **(<u>Dm</u>)**<span class="em">,</span> **(Dm/)** **(G7/)** <span class="label">[x5]</span>  
 

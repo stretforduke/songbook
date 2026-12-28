@@ -3,7 +3,6 @@ number: 27
 title: "Blitzkrieg Bop"
 artist: "The Ramones"
 difficulty: Easy
-chords: ["A", "C", "D", "G"]
 ---
 <span class="label">Intro:</span>  
 **(G)** **(C/)** **(D/)**<span class="em">,</span> **(G)** **(C/)** **(D/)**<span class="em">,</span> **(G)** **(C/)** **(D/)**<span class="em">,</span> **(G/)** **(C/)** **(G)** <span class="label">[x2]</span>  

@@ -3,7 +3,6 @@ number: 69
 title: "Do You Love Me?"
 artist: "Brian Poole and The Tremeloes"
 difficulty: Medium
-chords: ["A", "A7", "Bm", "D", "G", "Gm"]
 ---
 <span class="label">Intro: [single strums]</span>  
 **(<u>D</u>)** You broke my heart, **(<u>G</u>)** 'cos I couldn't dance  

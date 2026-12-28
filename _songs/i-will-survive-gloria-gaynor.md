@@ -3,7 +3,6 @@ number: 147
 title: "I Will Survive"
 artist: "Gloria Gaynor"
 difficulty: Medium
-chords: ["A", "A7", "Am", "Bb", "C7", "Dm", "Gm", "Gm6"]
 ---
 <span class="label">Intro:</span> **(Dm)**<span class="em">~~~~~</span>  
 

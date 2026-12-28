@@ -3,7 +3,6 @@ number: 9
 title: "Always Look on the Bright Side of Life"
 artist: "Monty Python"
 difficulty: Medium
-chords: ["A7", "Am", "D7", "Em", "G"]
 ---
 Some **(<u>Am</u>)** things in life are **(<u>D7</u>)** bad  
 They can **(<u>G</u>)** really make you **(<u>Em</u>)** mad  

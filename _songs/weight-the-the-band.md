@@ -3,7 +3,6 @@ number: 340
 title: "Weight, The"
 artist: "The Band"
 difficulty: Hard
-chords: ["Am", "Bb", "C", "Dm", "F"]
 ---
 **(F)**  
 **(F/)** I pulled into **(Am/)** Nazareth, was **(Bb/)** feelin' about half past **(F/)** dead  

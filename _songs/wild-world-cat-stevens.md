@@ -3,7 +3,6 @@ number: 350
 title: "Wild World"
 artist: "Cat Stevens"
 difficulty: Medium
-chords: ["Am", "C", "Cmaj7", "D7", "Dm", "E7", "F", "G"]
 ---
 <span class="label">Intro:</span>  
 **(Am/)** La la la la **(D7/)** la la la la lal   

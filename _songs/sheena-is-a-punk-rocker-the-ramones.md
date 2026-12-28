@@ -3,7 +3,6 @@ number: 277
 title: "Sheena Is A Punk Rocker"
 artist: "The Ramones"
 difficulty: Medium
-chords: ["Am", "Bb", "C", "F", "G"]
 ---
 <span class="label">Intro:</span> **(C)** **(C)** **(C)** **(C)**  
 

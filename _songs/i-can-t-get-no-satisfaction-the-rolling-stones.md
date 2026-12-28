@@ -3,7 +3,6 @@ number: 273
 title: "(I Can't Get No) Satisfaction"
 artist: "The Rolling Stones"
 difficulty: Medium
-chords: ["A7", "C", "D", "G"]
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 **(D)** **(C/)** **(G/)**<span class="em">,</span> **(D)** **(C/)** **(G)** <span class="label">[x2]</span>  

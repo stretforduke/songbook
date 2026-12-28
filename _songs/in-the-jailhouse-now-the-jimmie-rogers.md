@@ -3,7 +3,6 @@ number: 159
 title: "In The Jailhouse Now"
 artist: "The Jimmie Rogers"
 difficulty: Easy
-chords: ["C", "C7", "D7", "F", "G7"]
 ---
 
 **(C)** **(F)** **(G7)** **(C)**  

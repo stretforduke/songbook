@@ -3,7 +3,6 @@ number: 260
 title: "Raindrops Keep Fallin’ on My Head"
 artist: "B.J. Thomas"
 difficulty: Medium
-chords: ["Am", "Am7", "Bb", "C", "C7", "D7", "Eb", "F", "F7", "Fmaj7", "Gm7"]
 ---
 <span class="label">Intro:</span> **(F/)** **(C/)** **(Bb/)** **(C/)**  
 

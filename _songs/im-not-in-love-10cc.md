@@ -3,7 +3,6 @@ number: 151
 title: "I’m Not in Love"
 artist: "10cc"
 difficulty: Medium
-chords: ["A", "Am", "C", "C#7", "D", "Dm", "E7", "F#m", "G7"]
 ---
 <span class="label">Intro:</span> **(D)** **(D)** **(E7)** **(E7)**<span class="em">,</span> **(D)** **(D)** **(E7)** **(E7/)** **(C#7/)**  
 

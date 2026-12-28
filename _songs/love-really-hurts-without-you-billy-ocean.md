@@ -3,7 +3,6 @@ number: 197
 title: "Love Really Hurts Without You"
 artist: "Billy Ocean"
 difficulty: Medium
-chords: ["A", "Am", "Bm", "C", "D", "E", "Em", "F#m", "G"]
 ---
 <span class="label">Intro:</span> **(G)** **(G)** **(G)** **(G)**  
 

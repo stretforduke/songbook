@@ -3,7 +3,6 @@ number: 331
 title: "Valerie"
 artist: "The Zutons"
 difficulty: Medium
-chords: ["C", "Cmaj7", "Dm", "Em", "F", "G"]
 ---
 <span class="label">Intro:</span>  
 Well some-**(C)**-times I go out by myself  

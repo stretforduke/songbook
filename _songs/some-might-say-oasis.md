@@ -3,7 +3,6 @@ number: 284
 title: "Some Might Say"
 artist: "Oasis"
 difficulty: Medium
-chords: ["A", "Bm", "C", "D", "Em", "F", "G"]
 ---
 <span class="label">Intro:</span> **(D)** **(D)** **(Bm)** **(Bm)**<span class="em">,</span> **(G)** **(D)** **(A)** **(A)**  
 

@@ -3,7 +3,6 @@ number: 41
 title: "Call Me"
 artist: "Blondie"
 difficulty: Medium
-chords: ["A", "Bb", "Bm", "C", "Dm", "Em", "F", "G", "G7", "Gm"]
 ---
 <span class="label">Intro:</span> **(Dm)** **(Dm/)** **(<u>G7</u>)** **(<u>F</u>)** **(Dm)** **(Dm/)** **(<u>F</u>)** **(<u>C</u>)** <span class="label">[x2]</span>  
 

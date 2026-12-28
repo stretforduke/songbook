@@ -3,7 +3,6 @@ number: 86
 title: "Everybody’s Talkin’"
 artist: "Harry Nilsson"
 difficulty: Medium
-chords: ["Am", "C7", "F", "F7", "Gm"]
 ---
 
 <span class="label">Intro:</span> **(F/)** **(Am/)** <span class="label">[x4]</span>  

@@ -3,7 +3,6 @@ number: 336
 title: "Walkin' After Midnight"
 artist: "Patsy Cline"
 difficulty: Medium
-chords: ["Ab", "C", "C7", "Dm", "F", "G"]
 ---
 <span class="label">Intro:</span> **(C)** **(Dm/)** **(G/)** **(C)** **(Ab/)** **(G/)**  
 

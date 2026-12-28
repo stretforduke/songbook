@@ -3,7 +3,6 @@ number: 187
 title: "Little Green Bag"
 artist: "George Baker Selection"
 difficulty: Medium
-chords: ["C", "D", "Em", "F", "G"]
 ---
 <span class="label">Intro:</span>  
 **(G)** **(G)** **(G/)** **(<u>F</u>)** **(<u>D</u>)**<span class="em">,</span> **(D)** **(D)** **(D//)** **(<u>G</u>)** <span class="label">[x2]</span>  

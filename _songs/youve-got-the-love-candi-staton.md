@@ -3,7 +3,6 @@ number: 364
 title: "You’ve Got the Love"
 artist: "Candi Staton"
 difficulty: Easy
-chords: ["Am", "D", "G"]
 ---
 <span class="label">Intro:</span>  
 **(Am)** Sometimes I feel like  

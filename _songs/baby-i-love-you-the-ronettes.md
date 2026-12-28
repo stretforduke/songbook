@@ -3,7 +3,6 @@ number: 15
 title: "Baby I Love You"
 artist: "The Ronettes"
 difficulty: Medium
-chords: ["Am", "C", "Cm", "D", "G", "G7"]
 ---
 <span class="label">Intro:</span> **(G)** **(C/)** **(D/)** <span class="label">[x3]</span>  
 

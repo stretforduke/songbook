@@ -3,7 +3,6 @@ number: 257
 title: "Pretty Woman"
 artist: "Roy Orbison"
 difficulty: Hard
-chords: ["A", "Am", "C", "D", "Dm", "E", "E7", "F#m", "G", "G7"]
 ---
 
 <span class="label">Intro:</span> **(Z)** **(Z)** **(Z)** **(Z)**<span class="em">,</span> **(E7)** **(E7)** **(E7)** **(E7)**  

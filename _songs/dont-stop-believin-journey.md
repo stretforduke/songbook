@@ -3,7 +3,6 @@ number: 74
 title: "Don’t Stop Believin’"
 artist: "Journey"
 difficulty: Medium
-chords: ["Am", "C", "Em", "F", "G"]
 ---
 <span class="label">Intro:</span>  
 **(C)** Just a **(G)** small town girl, **(Am)** livin' in a **(F)** lonely world  

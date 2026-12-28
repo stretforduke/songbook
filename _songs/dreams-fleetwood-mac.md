@@ -3,7 +3,6 @@ number: 80
 title: "Dreams"
 artist: "Fleetwood Mac"
 difficulty: Easy
-chords: ["Am", "F", "G"]
 ---
 <span class="label">Intro:</span> **(F)** **(G)** <span class="label">[x4]</span>  
 

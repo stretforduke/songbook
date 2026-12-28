@@ -3,7 +3,6 @@ number: 156
 title: "I'm the Urban Spaceman"
 artist: "Bonzo Dog Doo-Dah Band"
 difficulty: Easy
-chords: ["A", "C", "D", "Em", "G"]
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 **(G)** I'm the urban spaceman, baby, **(A)** I've got speed  

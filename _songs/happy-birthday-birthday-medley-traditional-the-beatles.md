@@ -3,7 +3,6 @@ number: 112
 title: "Happy Birthday/Birthday Medley"
 artist: "Traditional/The Beatles"
 difficulty: Medium
-chords: ["A", "A7", "C", "D", "D7", "E7", "G"]
 ---
 <span class="label">[slow]</span>  
 Happy **(A)** Birthday to **(E7)** you  

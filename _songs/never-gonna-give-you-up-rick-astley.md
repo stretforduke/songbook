@@ -3,7 +3,6 @@ number: 226
 title: "Never Gonna Give You Up"
 artist: "Rick Astley"
 difficulty: Medium
-chords: ["Am", "C", "Dm", "Em", "F", "Fmaj7", "G"]
 ---
 <span class="label">Intro:</span>  
 Never gonna **(Am)** give you **(G)** up  

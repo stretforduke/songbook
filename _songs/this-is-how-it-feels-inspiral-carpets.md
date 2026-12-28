@@ -3,7 +3,6 @@ number: 321
 title: "This Is How It Feels"
 artist: "Inspiral Carpets"
 difficulty: Medium
-chords: ["A", "C#7", "D", "E7", "F#m"]
 ---
 <span class="label">Intro:</span> **(A)** **(F#m)** <span class="label">[x2]</span>  
 

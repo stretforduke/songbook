@@ -3,7 +3,6 @@ number: 357
 title: "You Ain’t Goin’ Nowhere"
 artist: "Bob Dylan & The Band"
 difficulty: Easy
-chords: ["Am", "C", "G"]
 ---
 <span class="label">Intro:</span> **(G)** **(G)** **(G)** **(G)**  
 

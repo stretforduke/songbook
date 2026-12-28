@@ -3,7 +3,6 @@ number: 324
 title: "Times Like These"
 artist: "Foo Fighters"
 difficulty: Medium
-chords: ["Am", "C", "C5", "D", "Dadd4", "Em", "G"]
 ---
 <span class="label">Intro: [riff x2]</span>  
 **(<u>Dadd4</u>)**<span class="em">-</span>**(<u>D</u>)**<span class="em">-</span>**(<u>D</u>)**<span class="em">-</span>**(<u>Dadd4</u>)**<span class="em">-</span>**(<u>D</u>)** **(<u>Dadd4</u>)**<span class="em">-</span>**(<u>D</u>)**  

@@ -3,7 +3,6 @@ number: 152
 title: "I’m Still Standing"
 artist: "Elton Jon"
 difficulty: Hard
-chords: ["C", "Cm", "D", "Dm", "Eb", "Em", "F", "G", "Gm"]
 ---
 <span class="label">Intro:</span> **(Gm)** **(Cm)** **(D)**<span class="em">,</span> **(D/)** **(F/)** <span class="label">[x2]</span>  
 

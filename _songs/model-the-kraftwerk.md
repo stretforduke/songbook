@@ -3,7 +3,6 @@ number: 215
 title: "Model, The"
 artist: "Kraftwerk"
 difficulty: Medium
-chords: ["Am", "Bm", "C", "E", "Em", "G"]
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 **(Am)** **(Em)** <span class="label">[x4]</span>  

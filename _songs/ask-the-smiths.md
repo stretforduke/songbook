@@ -3,7 +3,6 @@ number: 13
 title: "Ask"
 artist: "The Smiths"
 difficulty: Medium
-chords: ["Am", "C", "D", "Em", "G"]
 ---
 <span class="label">Intro:</span> **(G/)** **(Am/)** **(C/)** **(D/)** <span class="label">[x2]</span>  
 

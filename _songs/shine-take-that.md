@@ -3,7 +3,6 @@ number: 278
 title: "Shine"
 artist: "Take That"
 difficulty: Medium
-chords: ["A", "Am", "Bm", "C", "D", "E", "F", "F#", "F#m", "G"]
 ---
 <span class="label">Intro:</span> **(D)** **(D)** **(D)** **(D)**  
 

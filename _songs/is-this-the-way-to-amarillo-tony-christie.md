@@ -3,7 +3,6 @@ number: 10
 title: "(Is this the Way to) Amarillo"
 artist: "Tony Christie"
 difficulty: Medium
-chords: ["A", "Bb", "C", "D", "E7", "Eb", "F", "F7"]
 ---
 <span class="label">Intro:</span>  
 **(A)** Sha la la la **(D)** la la la la **(<u>D</u>)** **(A)**  

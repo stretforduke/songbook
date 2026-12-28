@@ -3,7 +3,6 @@ number: 7
 title: "All My Loving"
 artist: "The Beatles"
 difficulty: Medium
-chords: ["Am", "Bb", "C", "Caug", "Dm", "F", "G", "G7"]
 ---
 <span class="label">[count in]</span> 1, 2, 3, 4, 5, 6  
 

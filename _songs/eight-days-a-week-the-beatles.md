@@ -3,7 +3,6 @@ number: 81
 title: "Eight Days A Week"
 artist: "The Beatles"
 difficulty: Easy
-chords: ["Am", "C", "D7", "F", "G", "G7"]
 ---
 <span class="label">Intro:</span> **(C)** **(D7)** **(F)** **(C)**  
 

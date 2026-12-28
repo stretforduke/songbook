@@ -3,7 +3,6 @@ number: 294
 title: "Stand by Me"
 artist: "Ben E King"
 difficulty: Easy
-chords: ["C", "D", "Em", "G"]
 ---
 <span class="label">Intro:</span>  
 When the **(G)** night has come, **(Em)** and the land is dark  

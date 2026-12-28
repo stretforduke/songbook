@@ -3,7 +3,6 @@ number: 16
 title: "Baby One More Time"
 artist: "Britney Spears"
 difficulty: Medium
-chords: ["Am", "C", "Dm", "E7", "F", "G"]
 ---
 <span class="label">Intro:</span>  
 <span class="label">[1-2-3]</span> **(<u>G</u>)** **(Am/)** **(Z//)** Oh, baby, baby **(Z//)**  

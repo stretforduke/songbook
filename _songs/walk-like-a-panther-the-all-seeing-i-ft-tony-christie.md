@@ -3,7 +3,6 @@ number: 335
 title: "Walk Like A Panther"
 artist: "The All Seeing I ft. Tony Christie"
 difficulty: Medium
-chords: ["Bb", "C", "G"]
 ---
 <span class="label">Intro:</span> **(G)** **(G)**<span class="em">,</span> **(Bb)** **(Bb)** **(<u>C</u>)** <span class="label">[x2]</span>  
 

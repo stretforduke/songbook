@@ -22,13 +22,14 @@ class Quiet(http.server.SimpleHTTPRequestHandler):
     def log_error(self, *a): self.failed.append(self.path)
 
 with tempfile.TemporaryDirectory() as tmp:
+    subprocess.run([sys.executable,'tools/build_chords.py'], check=True)
     subprocess.run(['bundle','exec','jekyll','build','--quiet','--baseurl','','-d',f'{tmp}/site'], check=True)
     server = Server(('127.0.0.1', 0), functools.partial(Quiet, directory=f'{tmp}/site'))
     threading.Thread(target=server.serve_forever, daemon=True).start()
     os.makedirs('downloads', exist_ok=True)
     for orientation, page in PAGES.items():
         def chrome(*args):
-            return subprocess.run([CHROME,'--headless=new','--disable-gpu',f'--user-data-dir={tmp}/chrome',
+            return subprocess.run([CHROME,'--headless=new','--disable-gpu',*(['--no-sandbox'] if os.environ.get('CI') else []),f'--user-data-dir={tmp}/chrome',
                 '--virtual-time-budget=300000',*args,f'http://127.0.0.1:{server.server_port}{page}?edition={urllib.parse.quote(edition)}'],
                 check=True, capture_output=True, text=True).stdout
         report = re.search(r'data-report="([^"]*)"', chrome('--dump-dom'))

@@ -3,7 +3,6 @@ number: 55
 title: "Cum On Feel The Noize"
 artist: "Slade"
 difficulty: Medium
-chords: ["B7", "C", "D", "Em", "G"]
 ---
 <span class="label">Intro:</span>  
 **(G/)** **(D/)** **(Em)**<span class="em">,</span> **(G/)** **(D/)** **(Em)**<span class="em">,</span> **(G)** **(G)** **(D)** **(D)**  

@@ -3,7 +3,6 @@ number: 302
 title: "Sunny"
 artist: "Bobby Hebb"
 difficulty: Medium
-chords: ["B7", "C", "Cmaj7", "Em", "Em6", "F#m", "F7", "G7"]
 ---
 <span class="label">Intro:</span> **(Em/)** **(C/)** **(Em6/)** **(C/)**<span class="em">,</span> **(Em/)** **(C/)** **(Em6/)** **(C/)**  
 

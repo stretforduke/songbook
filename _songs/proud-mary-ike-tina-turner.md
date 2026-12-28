@@ -3,7 +3,6 @@ number: 258
 title: "Proud Mary"
 artist: "Ike & Tina Turner"
 difficulty: Medium
-chords: ["A", "Bm", "C", "D", "F", "G"]
 ---
 <span class="label">Intro [slow]:</span> **(C/)**<span class="em">-</span>**(<u>A</u>)**<span class="em">,</span> **(C/)**<span class="em">-</span>**(<u>A</u>)**<span class="em">,</span> **(C/)**<span class="em">-</span>**(<u>A</u>)**<span class="em">-</span>**(<u>G</u>)** **(F)**<span class="em">,</span> **(D)** **(D)** **(D)** **(D)**  
 

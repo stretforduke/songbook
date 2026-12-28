@@ -3,7 +3,6 @@ number: 37
 title: "Bus Stop"
 artist: "The Hollies"
 difficulty: Medium
-chords: ["A", "Am", "B7", "C", "Dm7", "Em", "G", "Gsus2"]
 ---
 <span class="label">Intro:</span> **(Am)** **(Gsus2/)** **(G/)** <span class="label">[x2]</span>  
 

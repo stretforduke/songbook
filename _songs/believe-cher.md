@@ -3,7 +3,6 @@ number: 23
 title: "Believe"
 artist: "Cher"
 difficulty: Medium
-chords: ["Am", "C", "Cmaj7", "Dm", "Em", "F", "G"]
 ---
 <span class="label">Intro:</span>  
 **(C)** Do you bel-**(G)**-ieve in life after **(Dm)** love? **(F)**  

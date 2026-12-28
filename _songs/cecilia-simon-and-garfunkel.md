@@ -3,7 +3,6 @@ number: 44
 title: "Cecilia"
 artist: "Simon and Garfunkel"
 difficulty: Medium
-chords: ["A", "D", "E7"]
 ---
 <span class="label">Intro:</span> **(A)** **(A)**  
 

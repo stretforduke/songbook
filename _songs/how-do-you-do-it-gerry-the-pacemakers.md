@@ -3,7 +3,6 @@ number: 131
 title: "How Do You Do It"
 artist: "Gerry & The Pacemakers"
 difficulty: Hard
-chords: ["A7", "Am", "Am7", "C", "D", "D7", "E7", "Em", "F", "F#", "G"]
 ---
 <span class="label">Intro:</span> **(G/)** **(Em/)** **(Am7/)** **(D/)**, **(<u>G</u>)**<span class="em">-</span>**(C/)** **(<u>F</u>)** **(<u>F#</u>)**  
 

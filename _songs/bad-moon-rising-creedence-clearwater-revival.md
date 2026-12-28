@@ -3,7 +3,6 @@ number: 19
 title: "Bad Moon Rising"
 artist: "Creedence Clearwater Revival"
 difficulty: Easy
-chords: ["C", "F", "G"]
 ---
 <span class="label">Intro:</span> **(C)** **(G/)** **(F/)** **(C)** **(C)** <span class="label">[x2]</span>  
 break  

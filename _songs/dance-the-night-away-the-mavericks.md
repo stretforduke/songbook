@@ -3,7 +3,6 @@ number: 57
 title: "Dance the Night Away"
 artist: "The Mavericks"
 difficulty: Easy
-chords: ["C7", "F"]
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 **(F)** **(C7)** <span class="label">[x4]</span>  

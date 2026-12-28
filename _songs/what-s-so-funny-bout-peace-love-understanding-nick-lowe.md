@@ -3,7 +3,6 @@ number: 342
 title: "(What's So Funny Bout) Peace, Love & Understanding"
 artist: "Nick Lowe"
 difficulty: Easy
-chords: ["A", "C", "D", "Em", "G", "G7"]
 ---
 <span class="label">Intro:</span> **(G//)**<span class="em">-</span>**(<u>D</u>)** **(C)** <span class="label">[x2]</span>  
 

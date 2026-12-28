@@ -3,7 +3,6 @@ number: 234
 title: "Ob-La-Di, Ob-La-Da"
 artist: "The Beatles"
 difficulty: Medium
-chords: ["C", "D", "D7", "Em", "G", "G7", "Gsus2"]
 ---
 <span class="label">Intro:</span> **(G)** **(G)** **(G)** **(G)**  
 

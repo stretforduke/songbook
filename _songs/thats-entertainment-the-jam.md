@@ -3,7 +3,6 @@ number: 314
 title: "That’s Entertainment"
 artist: "The Jam"
 difficulty: Easy
-chords: ["Am", "Em", "F", "G"]
 ---
 <span class="label">Intro:</span> **(G)** **(Em)** **(G)** **(Em)**<span class="em">,</span> **(Am)** **(F)** **(G)** **(Em)**  
 

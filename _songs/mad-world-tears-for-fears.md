@@ -3,7 +3,6 @@ number: 201
 title: "Mad World"
 artist: "Tears for Fears"
 difficulty: Easy
-chords: ["A", "D", "Em", "G"]
 ---
 <span class="label">Intro:</span> **(Em)** **(A)** <span class="label">[x2]</span>  
 

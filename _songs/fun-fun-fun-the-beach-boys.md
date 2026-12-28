@@ -3,7 +3,6 @@ number: 96
 title: "Fun, Fun, Fun"
 artist: "The Beach Boys"
 difficulty: Medium
-chords: ["A", "D", "E7", "F#m", "G"]
 ---
 <span class="label">Intro:</span> **(A)** **(A)** **(D)** **(D)**<span class="em">,</span> **(G)** **(G)** **(D)** **(D)**<span class="em">,</span> **(A)** **(G)** **(D)** **(A)**  
 

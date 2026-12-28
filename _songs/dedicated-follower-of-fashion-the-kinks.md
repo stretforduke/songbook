@@ -3,7 +3,6 @@ number: 62
 title: "Dedicated Follower of Fashion"
 artist: "The Kinks"
 difficulty: Medium
-chords: ["A", "A7", "Bb7", "C", "C7", "Csus4", "D", "F", "G", "G7"]
 ---
 <span class="label">Intro:</span> **(<u>C</u>)** **(<u>C</u>)** **(<u>Csus4</u>)** **(<u>Csus4</u>)**<span class="em">,</span> **(<u>C</u>)** **(<u>C</u>)** **(<u>Csus4</u>)** **(<u>Csus4</u>)**<span class="em">,</span> **(<u>C</u>)**  
 

@@ -3,7 +3,6 @@ number: 113
 title: "Hard Day’s Night"
 artist: "The Beatles"
 difficulty: Medium
-chords: ["Bm", "C", "D7", "Dm7", "Dsus4", "Em", "F", "G", "G7sus4"]
 ---
 <span class="label">Intro:</span> **(G7sus4)** <span class="label">[one strum, let it ring]</span>  
 

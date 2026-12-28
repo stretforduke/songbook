@@ -3,7 +3,6 @@ number: 190
 title: "Livin’ la Vida Loca"
 artist: "Ricky Martin"
 difficulty: Medium
-chords: ["A", "A7", "Bm", "Em", "F#7", "F#m", "G"]
 ---
 <span class="label">Intro: [join in on kazoo]</span> **(Bm)** **(Bm)** **(Bm)** **(Bm)**  
 

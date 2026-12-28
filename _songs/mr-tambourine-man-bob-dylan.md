@@ -3,7 +3,6 @@ number: 220
 title: "Mr Tambourine Man"
 artist: "Bob Dylan"
 difficulty: Easy
-chords: ["A", "D", "Dsus2", "G"]
 ---
 <span class="label">Intro:</span> **(D)** **(Dsus2)** <span class="label">[x2]</span>  
 

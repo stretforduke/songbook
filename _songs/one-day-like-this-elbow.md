@@ -3,7 +3,6 @@ number: 237
 title: "One Day Like This"
 artist: "Elbow"
 difficulty: Easy
-chords: ["C", "D", "F", "G"]
 ---
 stretford  
 <span class="label">Intro: [join in on kazoo]</span>  

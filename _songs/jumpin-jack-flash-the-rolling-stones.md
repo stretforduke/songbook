@@ -3,7 +3,6 @@ number: 171
 title: "Jumpin’ Jack Flash"
 artist: "The Rolling Stones"
 difficulty: Medium
-chords: ["A", "B", "D", "E7"]
 ---
 <span class="label">Intro:</span>  
 **(B)** **(E7/)** **(A/)** <span class="label">[x3]</span>  

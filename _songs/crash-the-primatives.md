@@ -3,7 +3,6 @@ number: 50
 title: "Crash"
 artist: "The Primatives"
 difficulty: Easy
-chords: ["C", "D", "G"]
 ---
 <span class="label">Intro:</span> **(G)** **(C)** **(D)** **(C)**<span class="em">,</span> **(G)** **(C)** **(D)** **(<u>C</u>)**  
 

@@ -3,7 +3,6 @@ number: 172
 title: "Just Can't Get Enough"
 artist: "Depeche Mode"
 difficulty: Easy
-chords: ["A", "C", "D", "Em", "G"]
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 **(G)** **(G)** **(G)** **(C)** <span class="label">[x2]</span>  

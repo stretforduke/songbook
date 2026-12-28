@@ -3,7 +3,6 @@ number: 249
 title: "Perfect"
 artist: "Fairground Attraction"
 difficulty: Medium
-chords: ["B", "C", "D", "Em", "G", "G7"]
 ---
 I don't **(C)** want **(C)** half hearted love **(G)** affairs  
 **(G)** I need some-**(C)**-one **(C)** who really **(G)** cares  

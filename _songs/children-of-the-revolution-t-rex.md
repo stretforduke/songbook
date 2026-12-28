@@ -3,7 +3,6 @@ number: 45
 title: "Children Of The Revolution"
 artist: "T Rex"
 difficulty: Easy
-chords: ["A", "A#9", "A7", "Aadd#9", "C", "Dm", "F"]
 ---
 
 <span class="label">Intro: [riff x2]</span>  

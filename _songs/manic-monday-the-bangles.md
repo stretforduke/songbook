@@ -3,7 +3,6 @@ number: 207
 title: "Manic Monday"
 artist: "The Bangles"
 difficulty: Medium
-chords: ["A", "A7", "Am7", "C", "D", "Em", "G"]
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 **(G)** **(C/)** **(Am7/)**<span class="em">,</span> **(G)** **(C/)** **(Am7/)** <span class="label">[x2]</span>  

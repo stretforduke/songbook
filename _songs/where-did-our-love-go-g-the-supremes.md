@@ -3,7 +3,6 @@ number: 345
 title: "Where Did Our Love Go? (G)"
 artist: "The Supremes"
 difficulty: Medium
-chords: ["Am7", "C", "D", "G"]
 ---
 <span class="label">Intro:</span> **(Z)** **(Z)**  
 

@@ -3,7 +3,6 @@ number: 356
 title: "You & Me Song"
 artist: "The Wannadies"
 difficulty: Medium
-chords: ["A", "C", "Cmaj7", "Dm", "Dm7", "Em", "F", "G"]
 ---
 <span class="label">[play quiet/jazzy – bossa nova]</span>  
 **(Cmaj7)** Always will we **(Dm7)** find  

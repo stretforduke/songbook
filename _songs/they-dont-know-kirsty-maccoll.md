@@ -3,7 +3,6 @@ number: 319
 title: "They Don’t Know"
 artist: "Kirsty MacColl"
 difficulty: Medium
-chords: ["Am", "Bb", "C", "Dm", "Eb", "F", "Gm"]
 ---
 <span class="label">Intro:</span> **(F)** **(Bb)** <span class="label">[x2]</span>  
 

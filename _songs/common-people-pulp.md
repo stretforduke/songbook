@@ -3,7 +3,6 @@ number: 48
 title: "Common People"
 artist: "Pulp"
 difficulty: Easy
-chords: ["C", "F", "G"]
 ---
 <span class="label">Intro:</span> **(C)** **(C)** **(C)** **(C)**  
 

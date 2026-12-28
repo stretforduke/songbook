@@ -3,7 +3,6 @@ number: 87
 title: "Express Yourself"
 artist: "Madonna"
 difficulty: Easy
-chords: ["C", "F", "G"]
 ---
 <div class="chorus" markdown="1">
 <span class="label">Chorus:</span>  

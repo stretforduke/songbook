@@ -3,7 +3,6 @@ number: 104
 title: "Girls And Boys"
 artist: "Blur"
 difficulty: Hard
-chords: ["Cm", "Eb", "F", "F#", "Gm"]
 ---
 <span class="label">Intro:</span> **(Gm)** **(Gm)** **(Cm)** **(Cm)**<span class="em">,</span> **(F)** **(F)** **(Eb)** **(Eb/)** **(<u>F#</u>)** **(<u>F</u>)**  
 

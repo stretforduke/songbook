@@ -3,7 +3,6 @@ number: 134
 title: "I Am the Resurrection"
 artist: "The Stone Roses"
 difficulty: Medium
-chords: ["Am", "Bb", "C", "F", "Fm", "G"]
 ---
 <span class="label">Intro:</span> **(Z)** **(Z)** **(Z)** **(Z)**<span class="em">,</span> **(C)** **(C)** **(C)** **(C)**  
 

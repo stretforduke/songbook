@@ -3,7 +3,6 @@ number: 85
 title: "Everybody Needs Somebody to Love"
 artist: "Solomon Burke"
 difficulty: Medium
-chords: ["Am", "Bb", "C", "F", "G", "G7"]
 ---
 <span class="label">Intro:</span> **(C/)** **(F/)** **(Bb/)** **(F/)** <span class="label">[x4]</span>  
 

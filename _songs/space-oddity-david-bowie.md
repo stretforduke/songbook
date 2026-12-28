@@ -3,7 +3,6 @@ number: 291
 title: "Space Oddity"
 artist: "David Bowie"
 difficulty: Hard
-chords: ["A", "Am", "Am7", "Bb", "C", "D", "D7", "E", "E7", "Em", "F", "Fm", "Fmaj7", "G"]
 ---
 <span class="label">Intro:</span> **(Fmaj7)** **(Em)** <span class="label">[x2]</span>  
 

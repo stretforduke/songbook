@@ -3,7 +3,6 @@ number: 297
 title: "Step On"
 artist: "Happy Mondays"
 difficulty: Medium
-chords: ["A", "B", "Bb", "C", "D", "G"]
 ---
 <span class="label">Intro:</span> **(D)** **(D)** **(D)** **(D)**  
 

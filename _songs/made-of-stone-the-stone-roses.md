@@ -3,7 +3,6 @@ number: 202
 title: "Made Of Stone"
 artist: "The Stone Roses"
 difficulty: Medium
-chords: ["B", "C", "D", "Em", "Em6", "Em7", "G"]
 ---
 <span class="label">Intro:</span>  
 **(Em7)** **(Em6)** **(C)** **(Em)**<span class="em">,</span> **(Em7)** **(Em6)** **(C)** **(<u>Em</u>)**  

@@ -3,7 +3,6 @@ number: 36
 title: "Build Me Up Buttercup"
 artist: "The Foundations"
 difficulty: Hard
-chords: ["A7", "Bb", "C", "C7", "D7", "Dm", "E7", "Em", "F", "Fm", "G", "G7"]
 ---
 <span class="label">Intro: [Join in on kazoo]</span>  
 **(N/C)** Why do you **(C)** build me up **(E7)** Buttercup baby  

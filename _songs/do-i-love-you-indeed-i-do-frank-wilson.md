@@ -3,7 +3,6 @@ number: 68
 title: "Do I Love You (Indeed I Do)"
 artist: "Frank Wilson"
 difficulty: Medium
-chords: ["B", "C", "D", "Em", "G"]
 ---
 <span class="label">Intro: Softly</span> **(G)** **(C)** <span class="label">[x4]   
 [Join in on Kazoo]</span> **(G)** **(C)** <span class="label">[x4]</span>  

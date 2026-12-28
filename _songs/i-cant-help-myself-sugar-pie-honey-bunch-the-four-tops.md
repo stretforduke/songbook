@@ -3,7 +3,6 @@ number: 137
 title: "I Can’t Help Myself (Sugar Pie, Honey Bunch)"
 artist: "The Four Tops"
 difficulty: Medium
-chords: ["Am", "C", "D", "G"]
 ---
 <span class="label">Intro:</span> **(G)** **(G)** **(G)** **(G)** Oooo  
 

@@ -3,7 +3,6 @@ number: 24
 title: "Best, The"
 artist: "Tina Turner"
 difficulty: Hard
-chords: ["Am", "Bb", "C", "Dm", "Eb", "F", "F7", "G7", "Gm"]
 ---
 <span class="label">Intro:</span> **(Bb)** **(Bb)** **(Bb)** **(Bb)**  
 

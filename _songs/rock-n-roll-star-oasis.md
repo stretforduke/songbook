@@ -3,7 +3,6 @@ number: 269
 title: "Rock ‘n’ Roll Star"
 artist: "Oasis"
 difficulty: Medium
-chords: ["A", "Bm", "D", "E", "F#m", "G"]
 ---
 <span class="label">Intro:</span>  
 **(A)** **(A/)** **(D/)**<span class="em">,</span> **(A)** **(A/)** **(D/)**<span class="em">,</span> **(Bm)** **(G)**<span class="em">,</span> **(A)** **(A/)** **(D/)**  

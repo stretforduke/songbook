@@ -3,7 +3,6 @@ number: 312
 title: "Tears Of A Clown"
 artist: "Smokey Robinson and the Miracles"
 difficulty: Medium
-chords: ["B7", "C", "D", "Em", "F", "G"]
 ---
 <span class="label">Intro:</span> **(G/)** **(C/)** **(F/)** Oh, **(C/)** yeah, **(G/)** yeah, yeah **(C/)** **(F/)**  
 

@@ -3,7 +3,6 @@ number: 119
 title: "Help!"
 artist: "The Beatles"
 difficulty: Medium
-chords: ["Am", "Bm", "C", "D7", "Em", "F", "G"]
 ---
 **(Am)** Help I need somebody **(F)** help not just anybody  
 **(D7)** Help you know I need someone **(G)** help  

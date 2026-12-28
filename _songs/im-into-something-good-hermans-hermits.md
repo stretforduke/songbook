@@ -3,7 +3,6 @@ number: 150
 title: "I’m into Something Good"
 artist: "Herman’s Hermits"
 difficulty: Easy
-chords: ["C", "C7", "D", "D7", "F", "G"]
 ---
 <span class="label">Intro:</span> **(C/)** **(F/)** **(C/)** **(F/)**<span class="em">,</span> **(C/)** **(F/)** **(C/)** **(F/)**  
 break  

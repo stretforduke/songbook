@@ -3,7 +3,6 @@ number: 195
 title: "Love Is All Around"
 artist: "The Troggs"
 difficulty: Easy
-chords: ["Bb", "C", "F", "Gm"]
 ---
 <span class="label">Intro:</span> **(F)** **(Gm)** **(Bb)** **(C)** <span class="label">[x2]</span>  
 

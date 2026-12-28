@@ -3,7 +3,6 @@ number: 318
 title: "These Boots Are Made for Walkin'"
 artist: "Nancy Sinatra"
 difficulty: Medium
-chords: ["A", "A7", "E", "E7", "Em", "G"]
 ---
 <span class="label">Intro:</span> **(E)** **(E)** **(E)** **(E)**  
 

@@ -3,7 +3,6 @@ number: 149
 title: "I’m Alive"
 artist: "The Hollies"
 difficulty: Medium
-chords: ["Am", "Bb", "C", "F", "G"]
 ---
 <span class="label">Intro:</span>  
 **(C)** Di di di di **(F/)** di **(Bb/)** di di di di di  

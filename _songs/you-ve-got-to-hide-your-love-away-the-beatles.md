@@ -3,7 +3,6 @@ number: 365
 title: "You've Got To Hide Your Love Away"
 artist: "The Beatles"
 difficulty: Medium
-chords: ["C", "D", "D*", "D6", "D7", "Dsus2", "Dsus4", "F", "G"]
 ---
 <span class="label">[1-2-3, 2-2-3]</span>  
 

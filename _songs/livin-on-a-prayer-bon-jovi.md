@@ -3,7 +3,6 @@ number: 191
 title: "Livin’ On A Prayer"
 artist: "Bon Jovi"
 difficulty: Medium
-chords: ["Bb", "C", "D", "Eb", "Em", "F", "G", "Gm"]
 ---
 <span class="label">Intro:</span> **(Em)** **(Em)** **(Em)** **(Em)**  
 

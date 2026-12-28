@@ -3,7 +3,6 @@ number: 173
 title: "Just One Look"
 artist: "The Hollies"
 difficulty: Easy
-chords: ["A", "A7", "B7", "D", "E7", "F#m"]
 ---
 **(A)** Just one look, **(D/)** that's all it **(E7/)** took yeah  
 **(A)** Just one look, **(D/)** that's all it **(E7/)** took yeah  

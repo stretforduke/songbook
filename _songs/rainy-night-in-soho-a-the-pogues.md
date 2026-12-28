@@ -3,7 +3,6 @@ number: 261
 title: "Rainy Night in Soho, A"
 artist: "The Pogues"
 difficulty: Easy
-chords: ["C", "F", "G"]
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 **(C)** **(C)** **(F)** **(G)** <span class="label">[x2]</span>  

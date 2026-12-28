@@ -3,7 +3,6 @@ number: 315
 title: "There Is a Light That Never Goes Out"
 artist: "The Smiths"
 difficulty: Hard
-chords: ["Bb", "C", "Dm", "F", "Gm"]
 ---
 <span class="label">Intro:</span> **(<u>Gm</u>)** <span class="label">[2 3 4]</span> **(Bb)** **(C/)**  
 

@@ -3,7 +3,6 @@ number: 361
 title: "You Really Got A Hold On Me"
 artist: "The Miracles"
 difficulty: Easy
-chords: ["A7", "C", "C7", "D7", "Em", "G", "G7"]
 ---
 <span class="label">Intro:</span> **(G)** **(Em)** **(G)** **(Em)**  
 

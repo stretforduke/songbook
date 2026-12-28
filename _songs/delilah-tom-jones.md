@@ -3,7 +3,6 @@ number: 63
 title: "Delilah"
 artist: "Tom Jones"
 difficulty: Medium
-chords: ["A", "A7", "Am", "C", "C7", "Dm", "E7", "F", "G", "G7"]
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 **(Am)** **(E7)** **(Am)** **(E7)**  

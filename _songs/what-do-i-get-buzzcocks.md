@@ -3,7 +3,6 @@ number: 341
 title: "What Do I Get?"
 artist: "Buzzcocks"
 difficulty: Medium
-chords: ["A", "Ab", "D", "E7", "F", "G"]
 ---
 <span class="label">Intro:</span> **(A)** **(A)** **(A)** **(A)**  
 

@@ -3,7 +3,6 @@ number: 366
 title: "You’ve Lost That Lovin’ Feelin’"
 artist: "The Righteous Brothers"
 difficulty: Medium
-chords: ["Bb", "C", "Dm", "Em", "F", "G"]
 ---
 You never **(Bb)** close your eyes anymore when I kiss your **(C)** lips  
 And there's **(Bb)** no tenderness like before in your finger-**(C)**-tips  

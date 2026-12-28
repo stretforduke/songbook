@@ -3,7 +3,6 @@ number: 307
 title: "Sympathy for the Devil"
 artist: "The Rolling Stones"
 difficulty: Easy
-chords: ["A", "C", "D", "G"]
 ---
 <span class="label">Intro:</span> **(D)** **(D)** **(D)** **(D)**  
 

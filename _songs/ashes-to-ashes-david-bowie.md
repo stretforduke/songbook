@@ -3,7 +3,6 @@ number: 14
 title: "Ashes to Ashes"
 artist: "David Bowie"
 difficulty: Medium
-chords: ["A", "A7", "Am", "Amaj7", "C", "D", "Dm", "E", "Em", "Em7", "F", "G"]
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 **(Am)** **(G)** **(Dm)**<span class="em">,</span> **(Am)** **(G)** **(Dm)** <span class="label">[x2]</span> **(Am)**  

@@ -3,7 +3,6 @@ number: 73
 title: "Don’t Look Back In Anger"
 artist: "Oasis"
 difficulty: Medium
-chords: ["Am", "C", "E", "F", "Fm", "G"]
 ---
 <span class="label">Intro:</span> **(C)**  **(F)**<span class="em">,</span> **(C)** **(F)**  
 

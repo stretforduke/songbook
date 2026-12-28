@@ -3,7 +3,6 @@ number: 225
 title: "My Perfect Cousin"
 artist: "The Undertones"
 difficulty: Medium
-chords: ["Bb", "Bm", "C", "D", "F", "G"]
 ---
 <span class="label">Intro:</span> **(G)** **(D)** <span class="label">[x2]</span>  
 

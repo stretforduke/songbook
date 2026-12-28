@@ -3,7 +3,6 @@ number: 139
 title: "I Fought the Law"
 artist: "Bobby Fuller Four"
 difficulty: Medium
-chords: ["A", "D", "F#m", "G"]
 ---
 <span class="label">Intro:</span> **(D)** **(G/)** **(D/)**<span class="em">,</span> **(D)** **(<u>A</u>)** **(<u>G</u>)** **(<u>F#m</u>)** **(<u>D</u>)**  
 

@@ -3,7 +3,6 @@ number: 6
 title: "All I Have to Do Is Dream"
 artist: "Everly Brothers"
 difficulty: Medium
-chords: ["A", "A7", "Bm", "D", "D7", "E7", "Em", "F#m", "G"]
 ---
 **(D/)** Dree-ee-ee-ee-**(Bm/)**-eam **(G/)** dream, dream, **(A/)** dre-eam  
 **(D/)** Dree-ee-ee-ee-**(Bm/)**-eam **(G/)** dream, dream, **(A/)** dream  

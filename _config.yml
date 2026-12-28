@@ -10,4 +10,4 @@ collections:
 defaults:
   - scope: {path: "", type: songs}
     values: {layout: song}
-exclude: [Gemfile, Gemfile.lock, README.md, CLAUDE.md, tools, source, vendor, node_modules]
+exclude: [EDITING.md, Gemfile, Gemfile.lock, README.md, CLAUDE.md, tools, source, vendor, node_modules]

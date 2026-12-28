@@ -3,7 +3,6 @@ number: 308
 title: "Tainted Love"
 artist: "Soft Cell"
 difficulty: Medium
-chords: ["A", "Am", "C", "D", "Dm", "F"]
 ---
 <span class="label">Intro:</span> **(Am)** **(C)** **(F)** **(C)** <span class="label">[x4]</span>  
 

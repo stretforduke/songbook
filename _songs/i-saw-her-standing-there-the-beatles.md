@@ -3,7 +3,6 @@ number: 143
 title: "I Saw Her Standing There"
 artist: "The Beatles"
 difficulty: Medium
-chords: ["A7", "Bb", "D", "D7", "G7"]
 ---
 <span class="label">Intro:</span> **(D7)** **(D7)** **(D7)** **(D7)**  
 

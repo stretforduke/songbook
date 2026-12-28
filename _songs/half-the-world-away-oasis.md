@@ -3,7 +3,6 @@ number: 109
 title: "Half the World Away"
 artist: "Oasis"
 difficulty: Hard
-chords: ["Am", "C", "D7", "E7", "F", "Fm", "G", "G7"]
 ---
 Intro: **(C)** **(F)** **(C)** **(F)**  
 

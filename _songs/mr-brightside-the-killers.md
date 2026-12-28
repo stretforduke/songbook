@@ -3,7 +3,6 @@ number: 219
 title: "Mr Brightside"
 artist: "The Killers"
 difficulty: Medium
-chords: ["Am", "C", "Cmaj7", "F", "G"]
 ---
 <span class="label">Intro:</span> **(C)** **(Cmaj7)** **(Am)** **(F)** <span class="label">[x2]</span>  
 

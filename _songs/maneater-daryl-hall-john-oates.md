@@ -3,7 +3,6 @@ number: 206
 title: "Maneater"
 artist: "Daryl Hall & John Oates"
 difficulty: Medium
-chords: ["A", "Am", "Bb", "C", "Dm", "E7", "F", "G"]
 ---
 <span class="label">Intro:</span> **(Am)** **(Am)** **(G)** **(G)** **(F)** **(F)** **(G)** **(G)** <span class="label">[x2]</span>  
 

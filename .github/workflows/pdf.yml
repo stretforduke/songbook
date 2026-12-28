@@ -1,0 +1,56 @@
+name: Publish songbook PDFs
+
+on:
+  workflow_dispatch:       # the "Run workflow" button on the Actions tab
+
+concurrency:
+  group: pdf
+  cancel-in-progress: false
+
+jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.3'
+          bundler-cache: true
+      - name: Build both PDFs
+        run: |
+          DATE=$(TZ=Europe/London date +%F)
+          echo "DATE=$DATE" >> "$GITHUB_ENV"
+          CHROME=$(command -v google-chrome) python3 tools/make_pdf.py "$DATE"
+      - name: Publish the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release view "$DATE" >/dev/null 2>&1; then
+            gh release upload "$DATE" downloads/*"$DATE"*.pdf --clobber
+          else
+            gh release create "$DATE" downloads/*"$DATE"*.pdf --target main \
+              --title "Songbook, $(TZ=Europe/London date '+%-d %B %Y')" \
+              --notes "Printable songbook, landscape and portrait."
+          fi
+      - name: Point the home page at the new PDFs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add _data/pdf.yml
+          if ! git diff --cached --quiet; then
+            git commit -m "Songbook PDFs for $DATE"
+            git pull --rebase
+            git push
+          fi
+
+  website:
+    needs: pdf
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/site.yml

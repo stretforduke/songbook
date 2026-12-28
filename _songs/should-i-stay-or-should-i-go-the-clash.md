@@ -3,7 +3,6 @@ number: 280
 title: "Should I Stay or Should I Go"
 artist: "The Clash"
 difficulty: Medium
-chords: ["A", "D", "F", "G"]
 ---
 <span class="label">Intro:</span>  
 **(<u>D</u>)** **(<u>D</u>)** **(<u>D</u>)** **(<u>G</u>)**<span class="em">,</span> **(<u>G</u>)** **(<u>G</u>)** **(<u>G</u>)** **(<u>D</u>)**<span class="em">,</span> **(<u>Z</u>)** **(<u>Z</u>)** **(<u>Z</u>)** **(<u>Z</u>)** <span class="label">[x3]</span>  

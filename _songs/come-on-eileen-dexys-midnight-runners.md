@@ -3,7 +3,6 @@ number: 47
 title: "Come on Eileen"
 artist: "Dexy’s Midnight Runners"
 difficulty: Hard
-chords: ["A", "Bm", "C", "C#m", "C#m7", "D", "E", "F", "Fm", "G"]
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 **(C/)** **(G/)**<span class="em">,</span> **(C/)** **(F/)**<span class="em">,</span> **(Fm/)** **(C/)** **(G)** <span class="label">[x2]</span>  

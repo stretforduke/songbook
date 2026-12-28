@@ -3,7 +3,6 @@ number: 339
 title: "Waterloo Sunset"
 artist: "The Kinks"
 difficulty: Medium
-chords: ["A", "A7", "Am", "Am7", "C", "Cmaj7", "D", "E7", "G"]
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 **(G)** **(D)** **(C)**  

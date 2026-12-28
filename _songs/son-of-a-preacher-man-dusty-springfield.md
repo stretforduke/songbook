@@ -3,7 +3,6 @@ number: 289
 title: "Son of a Preacher Man"
 artist: "Dusty Springfield"
 difficulty: Medium
-chords: ["A", "C", "C7", "D", "D7", "G"]
 ---
 <span class="label">Intro:</span> **(D)** **(D)** **(D)** **(D)**  
 

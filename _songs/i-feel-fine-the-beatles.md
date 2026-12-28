@@ -3,7 +3,6 @@ number: 138
 title: "I Feel Fine"
 artist: "The Beatles"
 difficulty: Medium
-chords: ["Am", "Bm", "C", "D", "D7", "G"]
 ---
 <span class="label">Intro:</span>  
 **(D)** **(D)** **(C)** **(C)**<span class="em">,</span> **(G)** **(G)** **(G)** **(G)**  

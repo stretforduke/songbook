@@ -3,7 +3,6 @@ number: 102
 title: "Gimme Shelter"
 artist: "The Rolling Stones"
 difficulty: Medium
-chords: ["A", "B", "C#"]
 ---
 <span class="label">Intro:</span> **(C#)** **(B)** **(A)** **(B)** <span class="label">[x4]</span>  
 

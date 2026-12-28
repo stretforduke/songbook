@@ -3,7 +3,6 @@ number: 232
 title: "North Country Boy"
 artist: "The Charlatans"
 difficulty: Medium
-chords: ["A", "Asus4", "Bm", "D", "E", "F#m", "G"]
 ---
 <span class="label">Intro: [riff for A cord throughout]</span>  
 **(A)**<span class="em">-</span>**(A)**<span class="em">-</span>**(A)**<span class="em">-</span>**(Asus4)** <span class="label">[x4]</span>  

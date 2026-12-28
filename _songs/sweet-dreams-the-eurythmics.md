@@ -3,7 +3,6 @@ number: 306
 title: "Sweet Dreams"
 artist: "The Eurythmics"
 difficulty: Medium
-chords: ["Am", "D", "Dm", "E", "E7", "F"]
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 **(Am)** **(F/)** **(E7/)** <span class="label">[x2]</span>  

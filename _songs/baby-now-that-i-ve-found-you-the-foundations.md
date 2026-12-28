@@ -3,7 +3,6 @@ number: 17
 title: "Baby, Now That I've Found You"
 artist: "The Foundations"
 difficulty: Medium
-chords: ["A", "Bb", "C", "D7", "Dm", "Dm7", "Em", "F", "Fm", "G"]
 ---
 <span class="label">Intro:</span> **(C)** **(C/)** **(F/)**<span class="em">,</span> **(C)** **(C/)** **(<u>F</u>)** **(<u>C</u>)**  
 

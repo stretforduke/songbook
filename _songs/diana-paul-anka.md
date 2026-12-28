@@ -3,7 +3,6 @@ number: 64
 title: "Diana"
 artist: "Paul Anka"
 difficulty: Medium
-chords: ["Bb", "Bbm", "C", "Dm", "F"]
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 **(F)** **(Dm)** **(Bb)** **(C)** <span class="label">[x2]</span>  

@@ -3,7 +3,6 @@ number: 349
 title: "Wild Wood"
 artist: "Paul Weller"
 difficulty: Hard
-chords: ["Bm", "Em7", "Em7b5", "F#m"]
 ---
 <span class="label">Intro:</span>  
 **(Bm)** **(Bm)** **(F#m/B)** **(F#m/B)**  

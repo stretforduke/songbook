@@ -3,7 +3,6 @@ number: 180
 title: "Lady Madonna"
 artist: "The Beatles"
 difficulty: Hard
-chords: ["A", "Am", "Bm", "C", "D", "Dm", "E7", "F", "G", "G7"]
 ---
 <span class="label">Intro:</span>  
 **(A)** Lady Ma-**(D)**-donna, **(A)** children at your **(D)** feet  

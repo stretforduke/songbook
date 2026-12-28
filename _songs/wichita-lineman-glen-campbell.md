@@ -3,7 +3,6 @@ number: 348
 title: "Wichita Lineman"
 artist: "Glen Campbell"
 difficulty: Hard
-chords: ["A", "Am", "Am7", "Bbmaj7", "Csus4", "D", "Dm", "Dsus4", "F", "G", "Gm", "Gm7", "Gsus4"]
 ---
 <span class="label">Intro:</span> **(Bbmaj7)** **(Am7)** **(Bbmaj7)** **(<u>Csus4</u>)**  
 

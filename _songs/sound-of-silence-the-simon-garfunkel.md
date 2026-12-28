@@ -3,7 +3,6 @@ number: 290
 title: "Sound of Silence (The)"
 artist: "Simon & Garfunkel"
 difficulty: Easy
-chords: ["C", "D", "Em", "G"]
 ---
 <span class="label">Intro:</span> **(Em)**  
 

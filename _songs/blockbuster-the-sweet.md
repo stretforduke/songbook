@@ -3,7 +3,6 @@ number: 28
 title: "Blockbuster"
 artist: "The Sweet"
 difficulty: Medium
-chords: ["A", "D", "Dsus4"]
 ---
 <span class="label">Intro:</span>  
 **(D)** **(<u>Dsus4</u>)**<span class="em">,</span> **(D)** **(<u>Dsus4</u>)**<span class="em">,</span> **(D)** **(<u>Dsus4</u>)**<span class="em">,</span> **(D)** **(<u>Dsus4</u>)**  

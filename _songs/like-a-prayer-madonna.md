@@ -3,7 +3,6 @@ number: 185
 title: "Like a Prayer"
 artist: "Madonna"
 difficulty: Medium
-chords: ["Am", "Am7", "Bb", "C", "Dm", "F", "Gm"]
 ---
 <span class="label">Intro: [single strums]</span>  
 **(<u>Dm</u>)** Life is a **(<u>C</u>)** my-**(<u>Gm</u>)**-ste-**(<u>Dm</u>)**-ry  

@@ -3,7 +3,6 @@ number: 354
 title: "Wonderwall"
 artist: "Oasis"
 difficulty: Medium
-chords: ["Am", "C", "D", "F", "G"]
 ---
 <span class="label">Intro:</span>  
 **(Am)** Today is **(C)** gonna be the day  

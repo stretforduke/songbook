@@ -3,7 +3,6 @@ number: 59
 title: "Daydream"
 artist: "Lovin’ Spoonful"
 difficulty: Medium
-chords: ["A7", "C", "D7", "Dm", "F", "G7"]
 ---
 <span class="label">Intro:</span> **(C)** **(A7)** **(Dm)** **(G7)**  
 

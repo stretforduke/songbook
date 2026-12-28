@@ -3,7 +3,6 @@ number: 303
 title: "Sunny Afternoon"
 artist: "The Kinks"
 difficulty: Medium
-chords: ["A", "A7", "C", "C7", "D7", "Dm", "F", "G7"]
 ---
 <span class="label">Intro:</span> **(Dm)** **(Dm)** **(A)** **(A)** <span class="label">[x2]</span>  
 

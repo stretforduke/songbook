@@ -3,7 +3,6 @@ number: 262
 title: "Rebel Rebel"
 artist: "David Bowie"
 difficulty: Easy
-chords: ["Am", "C", "D", "G"]
 ---
 <span class="label">Intro:</span> **(C)** **(D)** **(C)** **(D)**  
 **(C)** Doo doo doo **(D)** doo doo doo doo doo <span class="label">[x2]</span>  

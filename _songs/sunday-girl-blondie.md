@@ -3,7 +3,6 @@ number: 301
 title: "Sunday Girl"
 artist: "Blondie"
 difficulty: Medium
-chords: ["A", "Bm", "C", "D", "E7", "F", "F#m", "G", "G7"]
 ---
 <span class="label">Intro:</span> **(C//)** **(<u>G</u>)** <span class="label">[x4]</span>  
 

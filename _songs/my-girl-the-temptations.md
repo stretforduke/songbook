@@ -3,7 +3,6 @@ number: 223
 title: "My Girl"
 artist: "The Temptations"
 difficulty: Medium
-chords: ["A", "C", "D", "Dm", "Em", "F", "G", "G7"]
 ---
 <span class="label">Intro:</span> **(C)**<span class="em">(2-3-4)</span> **(C)** <span class="em">(2-3-4)</span> **(C)** **(C)**  
 

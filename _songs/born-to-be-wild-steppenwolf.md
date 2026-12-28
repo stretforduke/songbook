@@ -3,7 +3,6 @@ number: 31
 title: "Born to be Wild"
 artist: "Steppenwolf"
 difficulty: Medium
-chords: ["A", "D", "E7", "Em", "G"]
 ---
 <span class="label">Intro:</span> **(Em)** **(Em)**<span class="em">,</span> **(Em)** **(Em)**<span class="em">,</span> **(Em)** **(Em)**<span class="em">,</span> **(Em)** **(Em)**<span class="em">,</span>  
 

@@ -3,7 +3,6 @@ number: 49
 title: "Country House"
 artist: "Blur"
 difficulty: Medium
-chords: ["Am", "B7", "Bm", "C", "D", "D7", "G"]
 ---
 <span class="label">Intro:</span> **(G)** **(D)** **(Am)** **(Am)**<span class="em">,</span> **(C)** **(Bm)** **(B7)** **(B7)**  
 

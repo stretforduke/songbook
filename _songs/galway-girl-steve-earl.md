@@ -3,7 +3,6 @@ number: 97
 title: "Galway Girl"
 artist: "Steve Earl"
 difficulty: Medium
-chords: ["A", "Bm", "D", "G"]
 ---
 <span class="label">Intro:</span> **(D)** **(D)** **(D)** **(D)**  
 

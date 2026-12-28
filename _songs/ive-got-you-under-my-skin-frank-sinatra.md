@@ -3,7 +3,6 @@ number: 165
 title: "I’ve Got You Under My Skin"
 artist: "Frank Sinatra"
 difficulty: Hard
-chords: ["A", "A7", "Am7", "Bm7", "C", "C#m7", "C7", "Cmaj7", "Dm7", "E7", "Em7", "F", "Fm", "G", "G7"]
 ---
 <span class="label">Intro:</span> **(C)** **(C)** **(C)** **(C)**  
 

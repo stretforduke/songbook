@@ -3,7 +3,6 @@ number: 11
 title: "American Pie"
 artist: "Don MacLean"
 difficulty: Medium
-chords: ["A7", "Am", "C", "D", "D7", "Em", "G"]
 ---
 A **(<u>G</u>)** long, **(<u>D</u>)** long **(<u>Em</u>)** time ago, **(<u>Am</u>)** I can still re-**(<u>C</u>)**-member how  
 That **(<u>Em</u>)** music used to **(<u>D)</u>** make me smile **(<u>D7</u>)**  

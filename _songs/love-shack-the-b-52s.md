@@ -3,7 +3,6 @@ number: 198
 title: "Love Shack"
 artist: "The B-52’s"
 difficulty: Hard
-chords: ["Ab", "Bb", "C", "Cm", "Eb", "F"]
 ---
 **(Z)** **(Z)** **(Z)** **(Z)**<span class="em">,</span> **(Z)** If you see a faded sign at the side of the road, that says  
 **(Z)** "15 miles to the Love **(C)** Shack", **(Bb)** Love Shack, yeah **(C)** **(Bb)**  

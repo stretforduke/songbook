@@ -3,7 +3,6 @@ number: 4
 title: "Ain’t No Sunshine"
 artist: "Bill Withers"
 difficulty: Medium
-chords: ["Am", "Dm", "Ebm", "Em", "G"]
 ---
 <span class="label">Intro:</span> **(<u>Am</u>)**  
 

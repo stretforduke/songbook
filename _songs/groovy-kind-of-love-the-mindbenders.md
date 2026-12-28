@@ -3,7 +3,6 @@ number: 108
 title: "Groovy Kind of Love"
 artist: "The Mindbenders"
 difficulty: Medium
-chords: ["Am", "Bm", "D", "G"]
 ---
 <span class="label">Intro:</span>  
 When I'm feeling **(G)** blue, all I have to **(D)** do  

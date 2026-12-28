@@ -3,7 +3,6 @@ number: 182
 title: "Last Train To Clarksville"
 artist: "The Monkees"
 difficulty: Easy
-chords: ["C7", "D7", "F", "G", "G7"]
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 **(G)** **(G)** **(G)** **(G)**  

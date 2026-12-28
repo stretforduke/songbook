@@ -3,7 +3,6 @@ number: 78
 title: "Downtown"
 artist: "Petula Clark"
 difficulty: Hard
-chords: ["A", "A7", "Am", "Bm", "C", "D", "D7", "E7", "Em", "F", "F#m", "G", "G7"]
 ---
 **(C)**<span class="em">,</span> **(F/)** **(G7/)**<span class="em">,</span> **(C)**<span class="em">,</span> **(F/)** **(G7/)**  
 **(C/)** When you’re a-**(Em/)**-lone and life is **(F/)** making you **(G7/)** lonely  

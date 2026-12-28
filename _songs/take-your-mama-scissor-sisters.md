@@ -3,7 +3,6 @@ number: 311
 title: "Take Your Mama"
 artist: "Scissor Sisters"
 difficulty: Medium
-chords: ["Am", "C", "D", "F", "G"]
 ---
 <span class="label">Intro:</span> **(G)** **(F)** **(Am)** **(G)** <span class="label">[x2]</span>  
 

@@ -3,7 +3,6 @@ number: 42
 title: "California Dreaming"
 artist: "The Mamas & the Papas"
 difficulty: Hard
-chords: ["Am", "C", "E7", "E7sus4", "F", "Fmaj7", "G"]
 ---
 
 <span class="label">Intro:</span> **(Am/)** **(G/)** **(F/)** **(G/)** **(E7sus4)** **(<u>E7sus4</u>)** <span class="label">[2-3-4-1-2]</span>  

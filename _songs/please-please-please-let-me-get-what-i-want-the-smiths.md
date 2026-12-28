@@ -3,7 +3,6 @@ number: 254
 title: "Please Please Please Let Me Get What I Want"
 artist: "The Smiths"
 difficulty: Medium
-chords: ["A", "Asus4", "Bm", "D", "D7", "Dmaj7", "F#m", "G", "Gmaj7"]
 ---
 **(Dmaj7)** Good **(A)** times for a **(D)** change **(A)**  
 See the luck I've **(F#m)** had  

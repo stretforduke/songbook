@@ -3,7 +3,6 @@ number: 145
 title: "I Wanna Be Like You"
 artist: "R. M. Sherman and R. B. Sherman"
 difficulty: Medium
-chords: ["A7", "Am", "C", "D7", "E7", "G7"]
 ---
 <span class="label">Intro:</span> **(Am)** **(Am)** **(Am)**<span class="em">,</span> **(<u>Am</u>)** **(<u>E7</u>)**  
 

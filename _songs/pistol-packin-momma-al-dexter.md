@@ -3,7 +3,6 @@ number: 252
 title: "Pistol Packin’ Momma"
 artist: "Al Dexter"
 difficulty: Easy
-chords: ["C", "G7"]
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 **(C)** **(C)** **(C)** **(G7)**<span class="em">,</span> **(G7)** **(G7)** **(G7)** **(C)** **(C)**  

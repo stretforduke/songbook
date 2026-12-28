@@ -3,7 +3,6 @@ number: 282
 title: "Sledgehammer"
 artist: "Peter Gabriel"
 difficulty: Medium
-chords: ["Bb", "Bm", "C", "D", "Dm", "Em7", "G7"]
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 **(Dm)** **(Dm)** **(Dm)** **(Dm)**<span class="em">,</span> **(Dm)** **(Bb)** **(G7)** **(G7)**  

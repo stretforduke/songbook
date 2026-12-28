@@ -3,7 +3,6 @@ number: 3
 title: "Africa"
 artist: "Toto"
 difficulty: Hard
-chords: ["Am", "Bb", "C", "Dm", "Eb", "Em", "F", "Gm"]
 ---
 <span class="label">Intro:</span> **(Bb//)** **(<u>Am)</u>** **(Dm)** <span class="label">[x4]</span>  
 

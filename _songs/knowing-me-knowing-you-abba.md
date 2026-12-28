@@ -3,7 +3,6 @@ number: 178
 title: "Knowing Me, Knowing You"
 artist: "ABBA"
 difficulty: Medium
-chords: ["A", "Asus4", "Bm", "D", "Em", "F#m", "G"]
 ---
 <span class="label">Intro:</span> **(<u>G</u>)** <span class="em">-</span> **(<u>Em</u>)**<span class="em">,</span> **(<u>Em</u>)** <span class="em">-</span> **(<u>Bm</u>)**<span class="em">,</span> **(<u>G</u>)** <span class="em">-</span> **(<u>A</u>)**  
 **(A)**  

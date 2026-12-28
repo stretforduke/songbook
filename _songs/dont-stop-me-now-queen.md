@@ -3,7 +3,6 @@ number: 75
 title: "Don’t Stop Me Now"
 artist: "Queen"
 difficulty: Hard
-chords: ["Am", "Bb", "C", "C7", "D7", "Dm", "Eb", "F", "F7", "Gm"]
 ---
 Ton-**(F)**-ight I’m gonna have my-**(Am)**-self real **(Dm)** good time, I feel **(Gm)** alive **(C)**  
 And the **(F)** world turn-**(F7)**-ing inside **(Bb)** out yeah  

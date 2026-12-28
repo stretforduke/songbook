@@ -3,7 +3,6 @@ number: 298
 title: "Stuck in the Middle with You"
 artist: "Stealers Wheel"
 difficulty: Medium
-chords: ["A", "Am7", "C", "D", "G", "G7"]
 ---
 <span class="label">Intro:</span> **(D)** **(D)** **(D)** **(D)**  
 

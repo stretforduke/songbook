@@ -3,7 +3,6 @@ number: 162
 title: "It Must be Love"
 artist: "Labi Siffre /Madness"
 difficulty: Medium
-chords: ["Am", "Am6", "Am7", "Am9", "AmM7", "C", "D", "Dm", "E7", "Em6", "Em7", "G", "Gmaj7", "Gsus4"]
 ---
 <span class="label">Intro:</span> **(Am)** **(Am9)** **(Am)** **(Am9)**  
 

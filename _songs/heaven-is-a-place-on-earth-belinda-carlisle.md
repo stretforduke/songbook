@@ -3,7 +3,6 @@ number: 118
 title: "Heaven Is a Place on Earth"
 artist: "Belinda Carlisle"
 difficulty: Medium
-chords: ["A", "Am", "Bm", "C", "D", "E", "F#m"]
 ---
 <div class="chorus" markdown="1">
 <span class="label">Chorus:</span>  

@@ -3,7 +3,6 @@ number: 200
 title: "Low Bridge (Erie Canal Song)"
 artist: "Pete Seeger/Bruce Springsteen"
 difficulty: Medium
-chords: ["A", "Bb", "C", "Dm", "F", "Gm"]
 ---
 <span class="label">Intro:</span> **(Dm/)** **(C/)** **(Bb/)** **(A/)** [<span class="em">x2]</span>  
 

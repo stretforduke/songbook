@@ -3,7 +3,6 @@ number: 322
 title: "Three Little Birds"
 artist: "Bob Marley"
 difficulty: Easy
-chords: ["C", "D", "G"]
 ---
 <span class="label">Intro:</span> **(G)** **(G)** **(G)** **(G)**  
 

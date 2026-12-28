@@ -3,7 +3,6 @@ number: 363
 title: "You’ve Got A Friend in Me"
 artist: "Randy Newman"
 difficulty: Hard
-chords: ["A7", "Am", "B7", "C", "C7", "Cdim", "D7", "Dm", "E7", "Em", "F", "G7", "Gaug"]
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 **(C)** **(E7)** **(Am)**, **(Cdim)** **(C)** **(G7)** **(C)**  

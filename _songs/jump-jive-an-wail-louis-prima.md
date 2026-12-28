@@ -3,7 +3,6 @@ number: 170
 title: "Jump, Jive an' Wail"
 artist: "Louis Prima"
 difficulty: Easy
-chords: ["A", "D7", "E7"]
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 **(A)** **(A)** **(A)** **(A)**  

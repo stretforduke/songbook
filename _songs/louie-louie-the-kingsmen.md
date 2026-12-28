@@ -3,7 +3,6 @@ number: 194
 title: "Louie Louie"
 artist: "The Kingsmen"
 difficulty: Easy
-chords: ["A", "D", "Em"]
 ---
 <span class="label">Intro:</span> **(A/)** **(D/)** **(Em/)** **(D/)** <span class="label">[x2]</span>  
 

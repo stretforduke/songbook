@@ -3,7 +3,6 @@ number: 77
 title: "Doo Wah Diddy Diddy"
 artist: "Manfred Mann"
 difficulty: Medium
-chords: ["A", "A7", "Bm", "D", "G"]
 ---
 <span class="label">Intro:</span> **(D)**<span class="em">,</span> **(G/)** **(<u>D</u>)**  
 

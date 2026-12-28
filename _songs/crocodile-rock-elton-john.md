@@ -3,7 +3,6 @@ number: 53
 title: "Crocodile Rock"
 artist: "Elton John"
 difficulty: Medium
-chords: ["A7", "Bm", "C", "D", "D7", "E7", "Em", "G"]
 ---
 <span class="label">Intro:</span>  
 **(G)** I remember when rock was **(G)** young  

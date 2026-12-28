@@ -3,7 +3,6 @@ number: 130
 title: "How Come"
 artist: "Ronnie Lane"
 difficulty: Easy
-chords: ["C", "C7", "F", "G"]
 ---
 <span class="label">Intro:</span> **(C)** **(C)** **(C)** **(C)**  
 **(C)** How come when I cut the **(C)** ace of hearts  

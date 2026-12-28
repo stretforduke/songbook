@@ -3,7 +3,6 @@ number: 40
 title: "Calendar Girl"
 artist: "Neil Sedaka"
 difficulty: Medium
-chords: ["A", "A7", "B7", "Bm", "D", "E7", "G"]
 ---
 **(D)** I love, I love, I love my **(Bm)** calendar girl  
 **(D)** Yeah, sweet **(Bm)** calendar girl  

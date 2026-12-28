@@ -3,7 +3,6 @@ number: 334
 title: "Wake Me Up Before You Go-Go"
 artist: "Wham!"
 difficulty: Medium
-chords: ["A", "A7", "Bm", "C#m", "D", "E7"]
 ---
 **(A/)** “Jitterbug” **(Z/)** **(Z)** <span class="label">[x4]</span>  
 

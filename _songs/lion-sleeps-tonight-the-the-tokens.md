@@ -3,7 +3,6 @@ number: 186
 title: "Lion Sleeps Tonight, The"
 artist: "The Tokens"
 difficulty: Easy
-chords: ["A", "D", "G"]
 ---
 <span class="label">Intro:</span>  
 **(D)** We-de-de-de, **(G)** de-de-de-de-de  

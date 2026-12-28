@@ -3,7 +3,6 @@ number: 22
 title: "Beggin’"
 artist: "The Four Seasons"
 difficulty: Hard
-chords: ["A#m", "Bm", "Em", "F#", "G"]
 ---
 <span class="label">Intro: [slow]</span>  
 **(Bm)**<span class="em">,</span> **(G)**<span class="em">,</span> **(Em)** Put your lovin'  **(F#)** hand out, baby  

@@ -3,7 +3,6 @@ number: 338
 title: "Waterloo"
 artist: "Abba"
 difficulty: Medium
-chords: ["Bb", "C", "Dm", "F", "G"]
 ---
 <span class="label">Intro:</span> **(F)** **(F)** **(F)** **(F)**  
 

@@ -3,7 +3,6 @@ number: 317
 title: "There’s a Ghost in My House"
 artist: "R. Dean Taylor"
 difficulty: Hard
-chords: ["A", "B", "Bb", "C", "D", "Em", "F#m", "G"]
 ---
 <span class="label">Intro:</span> **(B)**  
 

@@ -3,7 +3,6 @@ number: 309
 title: "Take it Easy"
 artist: "Eagles"
 difficulty: Easy
-chords: ["Am", "Am7", "C", "D", "Em", "G", "G7"]
 ---
 <span class="label">Intro:</span>  
 **(G)** **(G)** **(Am7)** **(D)**   

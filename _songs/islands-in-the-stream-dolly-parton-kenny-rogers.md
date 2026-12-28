@@ -3,7 +3,6 @@ number: 161
 title: "Islands in the Stream"
 artist: "Dolly Parton & Kenny Rogers"
 difficulty: Medium
-chords: ["Ab", "Am", "C", "C7", "Dm", "F", "Fm"]
 ---
 <span class="label">Intro:</span> **(C)** **(<u>F</u>)** **(C//)** <span class="label">[x2]</span>  
 

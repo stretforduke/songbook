@@ -3,7 +3,6 @@ number: 266
 title: "Ring of Fire"
 artist: "Johnny Cash"
 difficulty: Easy
-chords: ["A", "D", "G"]
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 <span class="label">[2-3-4-1]</span> Da da da  

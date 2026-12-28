@@ -3,7 +3,6 @@ number: 101
 title: "Ghost Town"
 artist: "The Specials"
 difficulty: Hard
-chords: ["Bbm", "C#", "C#dim", "Cdim", "Cm", "D", "D#dim", "Ddim", "E", "Edim", "F#", "Fdim", "G7"]
 ---
 <span class="label">Intro:</span>  
 **(<u>Cdim</u>)** **(<u>C#dim</u>)**<span class="em">,</span> **(<u>Ddim</u>)** **(<u>D#dim</u>)** **(<u>Edim</u>)** **(<u>Fdim</u>)**  
