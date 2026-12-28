@@ -48,10 +48,10 @@ I wanna make a **(Bb)** supersonic woman of **(C)** you
 **(Z)** (Don’t stop me, don’t stop me) woooaaaawwwww  
 
 <span class="label">Instrumental: [join in on kazoo]</span>  
-I’m a **(F)** shooting star leaping through the **(Am)** sky  
-Like a ti-**(Dm)**-ger, defying the **(Gm)** law of grav-**(C)**-ity  
-I’m a **(F)** racing car, passing **(Am)** by like lady God-**(Dm)**-iva  
-I’m gonna **(Gm)** go, go, go **(C)** there’s no stopping **(F)** me  
+<span class="struck">I’m a</span> **(F)** <span class="struck">shooting star leaping through the</span> **(Am)** <span class="struck">sky</span>  
+<span class="struck">Like a ti-</span>**(Dm)**<span class="struck">-ger, defying the</span> **(Gm)** <span class="struck">law of grav-</span>**(C)**<span class="struck">-ity</span>  
+<span class="struck">I’m a</span> **(F)** <span class="struck">racing car, passing</span> **(Am)** <span class="struck">by like lady God-</span>**(Dm)**<span class="struck">-iva</span>  
+<span class="struck">I’m gonna</span> **(Gm)** <span class="struck">go, go, go</span> **(C)** <span class="struck">there’s no stopping</span> **(F)** <span class="struck">me</span>  
 
 **(F7)** I’m burning through the **(Bb)** sky yeah, two **(Gm)** hundred degrees  
 That’s why they call **(D7)** me Mr. Fahren-**(Gm)**-heit  

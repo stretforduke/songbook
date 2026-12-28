@@ -5,11 +5,11 @@ artist: "Candi Staton"
 difficulty: Easy
 ---
 <span class="label">Intro:</span>  
-**(Am)** Sometimes I feel like  
-Throwing my **(G)** hands up in the air  
-**(D)** I know I can count on you  
-**(Am)** Sometimes I feel like saying, **(G)** Lord I just don’t care  
-But **(D)** you’ve got the love I need to see me through  
+**(Am)** <span class="struck">Sometimes I feel like </span>  
+<span class="struck">Throwing my</span> **(G)** <span class="struck">hands up in the air</span>  
+**(D)** <span class="struck">I know I can count on you</span>  
+**(Am)** <span class="struck">Sometimes I feel like saying,</span> **(G)** <span class="struck">Lord I just don’t care</span>  
+<span class="struck">But</span> **(D)** <span class="struck">you’ve got the love I need to see me through</span>  
 
 **(Am)** Sometimes I feel like  
 Throwing my **(G)** hands up in the air  

@@ -27,10 +27,10 @@ But **(G)** there is only lone-**(G)**-liness to **(D)** find
 
 
 <span class="label">Instrumental: [join in on kazoo]</span>  
-**(G)** Lookin' for some hap-**(G)**-piness  
-But **(G)** there is only lone-**(G)**-liness to **(D)** find  
-**(D)** Jump to the **(C)** left, **(C)** turn to the **(Em)** right  
-**(Em)** Lookin' up-**(F)**-stairs, **(F)** lookin' be-**(D)**-hind **(D)**  
+**(G)** <span class="struck">Lookin' for some hap-</span>**(G)**<span class="struck">-piness</span>  
+<span class="struck">But</span> **(G)** <span class="struck">there is only lone-</span>**(G)**<span class="struck">-liness to</span> **(D)** <span class="struck">find</span>  
+**(D)** <span class="struck">Jump to the</span> **(C)** <span class="struck">left,</span> **(C)** <span class="struck">turn to the</span> **(Em)** <span class="struck">right</span>  
+**(Em)** <span class="struck">Lookin' up-</span>**(F)**<span class="struck">-stairs,</span> **(F)** <span class="struck">lookin' be-</span>**(D)**<span class="struck">-hind</span> **(D)**  
 
 <span class="label">Chorus</span>  
 
@@ -45,10 +45,10 @@ For a **(G/)** little, little **(<u>F</u>)** green **(<u>D</u>)** bag
 **(D)** Got to find, **(D)** just the kind, or I'm **(D//)** losin' my **(G)** mind  
 
 <span class="label">Instrumental: [join in on kazoo]</span>  
-**(G)** Lookin' for some hap-**(G)**-piness  
-But **(G)** there is only lone-**(G)**-liness to **(D)** find  
-**(D)** Jump to the **(C)** left, **(C)** turn to the **(Em)** right  
-**(Em)** Lookin' up-**(F)**-stairs, **(F)** lookin' be-**(D)**-hind, yeah! **(D)**  
+**(G)** <span class="struck">Lookin' for some hap-</span>**(G)**<span class="struck">-piness</span>  
+<span class="struck">But</span> **(G)** <span class="struck">there is only lone-</span>**(G)**<span class="struck">-liness to</span> **(D)** <span class="struck">find</span>  
+**(D)** <span class="struck">Jump to the</span> **(C)** <span class="struck">left,</span> **(C)** <span class="struck">turn to the</span> **(Em)** <span class="struck">right</span>  
+**(Em)** <span class="struck">Lookin' up-</span>**(F)**<span class="struck">-stairs,</span> **(F)** <span class="struck">lookin' be-</span>**(D)**<span class="struck">-hind, yeah!</span> **(D)**  
 
 <span class="label">Chorus</span>  
 

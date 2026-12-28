@@ -22,14 +22,14 @@ In **(Dm7)** other words, **(G7)** I love **(C)** you **(Dm/)** **(E7/)**
 
 <div class="chorus" markdown="1">
 <span class="label">Instrumental: [join in on kazoo]</span>  
-**(Am7)** Fly me to the **(Dm7)** moon  
-Let me **(G7)** play among the **(Cmaj7/)** stars **(C7/)**  
-**(F)** Let me see what **(Dm)** spring is like  
-On **(E7)** a-Jupiter and **(Am/)** Mars **(A7/)**  
+**(Am7)** <span class="struck">Fly me to the</span> **(Dm7)** <span class="struck">moon</span>  
+<span class="struck">Let me</span> **(G7)** <span class="struck">play among the</span> **(Cmaj7/)** <span class="struck">stars</span> **(C7/)**  
+**(F)** <span class="struck">Let me see what</span> **(Dm)** <span class="struck">spring is like</span>  
+<span class="struck">On</span> **(E7)** <span class="struck">a-Jupiter and</span> **(Am/)** <span class="struck">Mars</span> **(A7/)**  
 
-In **(Dm7)** other words, **(G7)** hold my **(Cmaj7)** hand **(A7)**  
-In **(Dm7)** other words, **(G7)**  
-Baby, **(Cmaj7)** kiss me **(<u>E7</u>)** **(<u>E7</u>)** **(<u>E7</u>)** **(<u>E7</u>)** **(<u>E7</u>)** **(<u>E7</u>)**  
+<span class="struck">In</span> **(Dm7)** <span class="struck">other words,</span> **(G7)** <span class="struck">hold my</span> **(Cmaj7)** <span class="struck">hand</span> **(A7)**  
+<span class="struck">In</span> **(Dm7)** <span class="struck">other words,</span> **(G7)**  
+<span class="struck">Baby,</span> **(Cmaj7)** <span class="struck">kiss me</span> **(<u>E7</u>)** **(<u>E7</u>)** **(<u>E7</u>)** **(<u>E7</u>)** **(<u>E7</u>)** **(<u>E7</u>)**  
 </div>
 
 

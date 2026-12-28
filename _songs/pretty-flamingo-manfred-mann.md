@@ -25,9 +25,9 @@ Then **(C/)** every **(D/)** guy will **(G)** envy me
 Cause **(C/)** para-**(D/)**-dise is **(G/)** where I'll **(C/)** be **(G/)**  
 
 <span class="label">Instrumental: [join in on kazoo]</span>  
-**(C/)** <span class="em">La, la, la</span> **(G/)** **(C/)** <span class="em">la, la,</span> **(G/)** <span class="em">la</span>  
+**(C/)** <span class="em"><span class="struck">La, la, la</span></span> **(G/)** **(C/)** <span class="em"><span class="struck">la, la,</span></span> **(G/)** <span class="em"><span class="struck">la</span></span>  
 **(C/)** pretty flam-**(G/)**-in-**(C/)**-go **(G/)**  
-**(C/)** <span class="em">La, la, la</span> **(G/)** **(C/)** <span class="em">la, la,</span> **(G/)** <span class="em">la</span>  
+**(C/)** <span class="em"><span class="struck">La, la, la</span></span> **(G/)** **(C/)** <span class="em"><span class="struck">la, la,</span></span> **(G/)** <span class="em"><span class="struck">la</span></span>  
 **(C/)** pretty flam-**(G/)**-in-**(C/)**-go  
 
 **(G)** When she walks **(C)** by  

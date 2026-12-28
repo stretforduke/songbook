@@ -31,11 +31,11 @@ Young hearts are **(C)** foolish
 <span class="label">Chorus</span>  
 
 <span class="label">Instrumental: [join in on kazoo]</span>  
-I don't **(C)** want **(C)** half hearted love **(G)** affairs  
-**(G)** I need some-**(C)**-one **(C)** who really **(G)** cares  
-**(G)** Life is too **(C)** short **(C)** to play silly **(Em)** games  
-**(Em)** I've promised my-**(C)**-self  
-**(D)** I won't do that a-**(G/)**-gain **(<u>C</u>)** **(<u>D</u>)** **(<u>G</u>)**  
+<span class="struck">I don't</span> **(C)** <span class="struck">want</span> **(C)** <span class="struck">half hearted love</span> **(G)** <span class="struck">affairs</span>  
+**(G)** <span class="struck">I need some-</span>**(C)**<span class="struck">-one</span> **(C)** <span class="struck">who really</span> **(G)** <span class="struck">cares</span>  
+**(G)** <span class="struck">Life is too</span> **(C)** <span class="struck">short</span> **(C)** <span class="struck">to play silly</span> **(Em)** <span class="struck">games</span>  
+**(Em)** <span class="struck">I've promised my-</span>**(C)**<span class="struck">-self</span>  
+**(D)** <span class="struck">I won't do that a-</span>**(G/)**<span class="struck">-gain</span> **(<u>C</u>)** **(<u>D</u>)** **(<u>G</u>)**  
 
 Young hearts are **(C)** foolish  
 **(C)** They make such mis-**(G)**-takes  

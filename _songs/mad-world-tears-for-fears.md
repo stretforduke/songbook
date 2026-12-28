@@ -38,10 +38,10 @@ When people run in **(A)** circles, it's a very, very
 <span class="label">Chorus</span>  
 
 <span class="label">Instrumental: [join in on kazoo]</span>  
-**(Em)** All around me are fam-**(G)**-iliar faces  
-**(D)** Worn out places, **(A)** worn out faces  
-**(Em)** Bright and early for their **(G)** daily races  
-**(D)** Going nowhere, **(A)** going nowhere  
+**(Em)** <span class="struck">All around me are fam-</span>**(G)**<span class="struck">-iliar faces</span>  
+**(D)** <span class="struck">Worn out places,</span> **(A)** <span class="struck">worn out faces</span>  
+**(Em)** <span class="struck">Bright and early for their</span> **(G)** <span class="struck">daily races</span>  
+**(D)** <span class="struck">Going nowhere,</span> **(A)** <span class="struck">going nowhere</span>  
 
 <span class="label">Chorus</span>  
 

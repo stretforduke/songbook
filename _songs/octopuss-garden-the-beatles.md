@@ -5,8 +5,8 @@ artist: "The Beatles"
 difficulty: Easy
 ---
 <span class="label">Intro:</span>  
-**(C)** I'd like to be **(Am)** under the sea  
-In an **(F)** octopus’ garden in the **(G)** shade  
+**(C)** <span class="struck">I'd like to be</span> **(Am)** <span class="struck">under the sea</span>  
+<span class="struck">In an</span> **(F)** <span class="struck">octopus’ garden in the</span> **(G)** <span class="struck">shade</span>  
 
 **(C)** I'd like to be… **(Am)** under the sea  
 In an **(F)** octopus’ garden in the **(G)** shade  

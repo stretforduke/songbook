@@ -5,8 +5,8 @@ artist: "Buzzcocks"
 difficulty: Hard
 ---
 <span class="label">Intro:</span>  
-You **(Dm)** spurn my natural emotions **(<u>C</u>)**  
-You **(Dm)** make me feel I'm dirt, and **(<u>C</u>)** I'm **(F)** hurt **(F)**  
+<span class="struck">You</span> **(Dm)** <span class="struck">spurn my natural emotions</span> **(<u>C</u>)**  
+<span class="struck">You</span> **(Dm)** <span class="struck">make me feel I'm dirt, and</span> **(<u>C</u>)** <span class="struck">I'm</span> **(F)** <span class="struck">hurt</span> **(F)**  
 
 You **(Dm)** spurn my natural emotions **(<u>C</u>)**  
 You **(Dm)** make me feel I'm dirt, and **(<u>C</u>)** I'm **(F)** hurt **(F)**  

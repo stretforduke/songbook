@@ -39,11 +39,11 @@ And go **(C/)** down-**(Em/)**-town, **(F/)** where all the **(G7/)** lights are
 <span class="label">[key change]</span>  
 **(D/)** (Down-**(A7/)**-town) **(D/)** **(A7/)**  
 
-**(D/)** When you’re a-**(F#m/)**-lone and life is **(G/)** making you **(A7/)** lonely  
-You can **(D//)** always **(F#m/)** go **(G//)** Down-**(A7/)**-town  
-**(D/)** When you’ve got **(F#m/)** worries  
-All the **(G/)** noise and the **(A7/)** hurry  
-Seems to **(D/)** help I **(F#m/)** know **(G/)** Down-**(A7/)**-town  
+**(D/)** <span class="struck">When you’re a-</span>**(F#m/)**<span class="struck">-lone and life is</span> **(G/)** <span class="struck">making you</span> **(A7/)** l<span class="struck">onely</span>  
+<span class="struck">You can</span> **(D//)** <span class="struck">always</span> **(F#m/)** <span class="struck">go</span> **(G//)** Down-**(A7/)**-town  
+**(D/)** <span class="struck">When you’ve got</span> **(F#m/)** <span class="struck">worries </span>  
+<span class="struck">All the</span> **(G/)** <span class="struck">noise and the</span> **(A7/)** <span class="struck">hurry</span>  
+<span class="struck">Seems to</span> **(D/)** <span class="struck">help I</span> **(F#m/)** <span class="struck">know</span> **(G/)** Down-**(A7/)**-town  
 And **(D)** you may find somebody kind to **(Bm)** help and understand you  
 **(D)** Someone who is just like you and **(Bm)** needs a gentle hand  
 To **(A)** guide them along  

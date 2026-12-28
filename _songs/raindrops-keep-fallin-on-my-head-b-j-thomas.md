@@ -32,8 +32,8 @@ But **(F7)** that doesn't mean my eyes will
 Because I'm **(F)** free, no-**(Gm7)**-thing's worryin' **(F)** me  
 
 <span class="label">Instrumental:</span>  
-I **(Fmaj7)** know, the **(Bb)** blues they send to  
-**(C)** Meet me, won't **(Am7)** defeat me  
+<span class="struck">I</span> **(Fmaj7)** <span class="struck">know, the</span> **(Bb)** <span class="struck">blues they send to</span>  
+**(C)** <span class="struck">Meet me, won't</span> **(Am7)** <span class="struck">defeat me</span>  
 
 It **(Am)** won't be long till **(D7)** happiness  
 Steps **(Gm7)** up to greet me **(<u>Bb</u>)**<span class="em">→</span>**(<u>C</u>)** **(<u>Bb</u>)**<span class="em">→</span>**(<u>C</u>)**  

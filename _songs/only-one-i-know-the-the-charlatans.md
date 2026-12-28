@@ -39,10 +39,10 @@ difficulty: Medium
 **(F)** Everybody knows the **(G)** pain **(<u>F</u>)** **(<u>G</u>)**  
 
 <span class="label">Instrumental:</span>  
-**(C)** The only one I know  
-**(Bb)** Has come to **(Eb)** take me away **(F)**  
-**(C)** The only one I know  
-**(Bb)** Is mine when **(Eb)** she stitches me **(F)**  
+**(C)** <span class="struck">The only one I know</span>  
+**(Bb)** <span class="struck">Has come to</span> **(Eb)** <span class="struck">take me away</span> **(F)**  
+**(C)** <span class="struck">The only one I know</span>  
+**(Bb)** <span class="struck">Is mine when</span> **(Eb)** <span class="struck">she stitches me</span> **(F)**  
 
 **(C)** Everyone has been **(Bb)** burned before  
 **(F)** Everybody knows the **(G)** pain  

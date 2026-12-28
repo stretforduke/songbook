@@ -44,6 +44,7 @@ Second line of the **(F/)** first **(C/)** verse
 | 2 beats | `**(C/)**` |
 | 3 beats | `**(C//)**` |
 | Single strum (underlined) | `**(<u>C</u>)**` |
+| Grey crossed-out words (not sung, as in an instrumental) | `<span class="struck">words</span>` |
 | A heading such as Intro or Chorus | `<span class="label">Intro:</span>` |
 | A new verse | Leave an empty line |
 | A box round the chorus | The `<div …>` and `</div>` lines shown above |

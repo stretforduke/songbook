@@ -36,10 +36,10 @@ Un-**(Bb)**-til you came **(G/)** along **(F/)** **(<u>G</u>)**
 <span class="label">Chorus</span>  
 **(<u>G</u>)**  
 <span class="label">Instrumental:</span>  
-Did you **(C)** ever see a man with **(F/)** no **(C/)** heart  
-**(Bb)** Baby, that was **(G)** me  
-Just a **(C)** lonely, lonely man with **(F/)** no **(C/)** heart  
-Un-**(Bb)**-til you set me **(G/)** free **(F/)** **(<u>G</u>)**  
+<span class="struck">Did you</span> **(C)** <span class="struck">ever see a man with</span> **(F/)** <span class="struck">no</span> **(C/)** <span class="struck">heart</span>  
+**(Bb)** <span class="struck">Baby, that was</span> **(G)** <span class="struck">me</span>  
+<span class="struck">Just a</span> **(C)** <span class="struck">lonely, lonely man with</span> **(F/)** <span class="struck">no</span> **(C/)** <span class="struck">heart</span>  
+<span class="struck">Un-</span>**(Bb)**<span class="struck">-til you set me</span> **(G/)** <span class="struck">free</span> **(F/)** **(<u>G</u>)**  
 
 <span class="label">Chorus</span>  
 **(F)** I'm a-**(G)**-live, **(F)** I'm a-**(G)**-live, **(F)** I'm a-**(<u>G</u>)**-live  

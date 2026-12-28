@@ -5,10 +5,10 @@ artist: "Oasis"
 difficulty: Medium
 ---
 <span class="label">Intro:</span>  
-**(Am)** Today is **(C)** gonna be the day  
-That they're **(G)** gonna throw it back to **(D)** you  
-**(Am)** By now you **(C)** should've somehow  
-Rea-**(G)**-lized what you gotta **(D)** do  
+**(Am)** <span class="struck">Today is</span> **(C)** <span class="struck">gonna be the day</span>  
+<span class="struck">That they're</span> **(G)** <span class="struck">gonna throw it back to</span> **(D)** <span class="struck">you</span>  
+**(Am)** <span class="struck">By now you</span> **(C)** <span class="struck">should've somehow</span>  
+<span class="struck">Rea-</span>**(G)**-lized what you gotta **(D)** <span class="struck">do</span>  
 
 **(Am)** Today is **(C)** gonna be the day  
 That they're **(G)** gonna throw it back to **(D)** you  

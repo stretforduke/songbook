@@ -5,8 +5,8 @@ artist: "Ben E King"
 difficulty: Easy
 ---
 <span class="label">Intro:</span>  
-When the **(G)** night has come, **(Em)** and the land is dark  
-And the **(C)** moon is the **(D)** only light we’ll **(G)** see  
+<span class="struck">When the</span> **(G)** <span class="struck">night has come,</span> **(Em)** <span class="struck">and the land is dark</span>  
+<span class="struck">And the</span> **(C)** <span class="struck">moon is the</span> **(D)** <span class="struck">only light we’ll</span> **(G)** <span class="struck">see</span>  
 
 When the **(G)** night has come, **(Em)** and the land is dark  
 And the **(C)** moon is the **(D)** only light we’ll **(G)** see  
@@ -26,10 +26,10 @@ Oh **(C)** stand now, **(D)** stand by me, **(G)** stand by me
 
 
 <span class="label">Instrumental: [join in on kazoo]</span>  
-When the **(G)** night has come, **(Em)** and the land is dark  
-And the **(C)** moon is the **(D)** only light we’ll **(G)** see  
-No I won’t be afraid, no I **(Em)** won’t be afraid  
-Just as **(C)** long as you **(D)** stand, stand by **(G)** me  
+<span class="struck">When the</span> **(G)** <span class="struck">night has come,</span> **(Em)** <span class="struck">and the land is dark</span>  
+<span class="struck">And the</span> **(C)** <span class="struck">moon is the</span> **(D)** <span class="struck">only light we’ll</span> **(G)** <span class="struck">see</span>  
+<span class="struck">No I won’t be afraid, no I</span> **(Em)** <span class="struck">won’t be afraid</span>  
+<span class="struck">Just as</span> **(C)** <span class="struck">long as you</span> **(D)** <span class="struck">stand, stand by</span> **(G)** <span class="struck">me</span>  
 
 Darling, darling, stand by me, oh **(Em)** stand by me  
 Oh **(C)** stand now, **(D)** stand by me, **(G)** stand by me  

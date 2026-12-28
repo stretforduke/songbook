@@ -5,8 +5,8 @@ artist: "The Mindbenders"
 difficulty: Medium
 ---
 <span class="label">Intro:</span>  
-When I'm feeling **(G)** blue, all I have to **(D)** do  
-Is take a look at **(<u>G</u>)** you  
+<span class="struck">When I'm feeling</span> **(G)** <span class="struck">blue, all I have to</span> **(D)** <span class="struck">do</span>  
+<span class="struck">Is take a look at</span> **(<u>G</u>)** <span class="struck">you</span>  
 
 **(N/C)** When I'm feeling **(G)** blue, all I have to **(D)** do  
 Is take a look at **(G)** you, then I'm not so **(D)** blue  
@@ -26,8 +26,8 @@ Got a groovy kind of **(G)** love
 **(D)** We got a groovy kind of **(G)** love **(D)**  
 
 <span class="label">[join in on kazoo]</span>  
-**(N/C)** When I'm feeling **(G)** blue, all I have to **(D)** do  
-Is take a look at **(G)** you, then I'm not so **(D)** blue  
+**(N/C)** <span class="struck">When I'm feeling</span> **(G)** <span class="struck">blue, all I have to</span> **(D)** <span class="struck">do</span>  
+<span class="struck">Is take a look at</span> **(G)** <span class="struck">you, then I'm not so</span> **(D)** <span class="struck">blue</span>  
 
 When I'm in your **(Am)** arms  
 Nothing seems to **(Bm)** matter  

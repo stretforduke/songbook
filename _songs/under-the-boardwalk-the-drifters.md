@@ -5,7 +5,7 @@ artist: "The Drifters"
 difficulty: Medium
 ---
 <span class="label">Intro:</span>  
-On a **(G)** blanket with my ba-**(D)**-by is where I'll **(G)** be  
+<span class="struck">On a</span> **(G)** <span class="struck">blanket with my ba-</span>**(D)**<span class="struck">-by is where I'll</span> **(G)** <span class="struck">be</span>  
 
 Oh when the **(G)** sun beats down  
 And melts the tar up on the **(D)** roof  

@@ -5,12 +5,12 @@ artist: "Rick Astley"
 difficulty: Medium
 ---
 <span class="label">Intro:</span>  
-Never gonna **(Am)** give you **(G)** up  
-Never gonna **(Em)** let you **(Am)** down  
-Never gonna **(F)** run a-**(G)**-round and de-**(C)**-sert you  
-Never gonna **(Am)** make you **(G)** cry  
-Never gonna **(Em)** say good-**(Am)**-bye  
-Never gonna **(Dm)** tell a **(G)** lie and **(C)** hurt you  
+<span class="struck">Never gonna</span> **(Am)** <span class="struck">give you</span> **(G)** <span class="struck">up</span>  
+<span class="struck">Never gonna</span> **(Em)** <span class="struck">let you</span> **(Am)** <span class="struck">down</span>  
+<span class="struck">Never gonna</span> **(F)** <span class="struck">run a-</span>**(G)**<span class="struck">-round and de-</span>**(C)**<span class="struck">-sert you</span>  
+<span class="struck">Never gonna</span> **(Am)** <span class="struck">make you</span> **(G)** <span class="struck">cry</span>  
+<span class="struck">Never gonna</span> **(Em)** <span class="struck">say good-</span>**(Am)**<span class="struck">-bye</span>  
+<span class="struck">Never gonna</span> **(Dm)** <span class="struck">tell a</span> **(G)** <span class="struck">lie and</span> **(C)** <span class="struck">hurt you</span>  
 
 **(Am)** We're no strangers to **(G)** love  
 **(F)** You know the rules and **(G)** so do I  

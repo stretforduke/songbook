@@ -40,10 +40,10 @@ Can he **(A)** walk you home, you must **(D)** tell him no **(D7)**
 <span class="label">Chorus</span>  
 
 <span class="label">Instrumental:</span>  
-**(D)** Baby don't you know I **(A)** love you so?  
-**(A)** Can't you feel it when we **(D)** touch?  
-**(D)** I will never, never **(A)** let you go  
-**(A)** I love you oh so **(D)** much  
+**(D)** <span class="struck">Baby don't you know I</span> **(A)** <span class="struck">love you so?</span>  
+**(A)** <span class="struck">Can't you feel it when we</span> **(D)** <span class="struck">touch?</span>  
+**(D)** <span class="struck">I will never, never</span> **(A)** <span class="struck">let you go</span>  
+**(A)** <span class="struck">I love you oh so</span> **(D)** <span class="struck">much</span>  
 
 <span class="label">Chorus</span>  
 

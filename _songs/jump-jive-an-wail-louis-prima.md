@@ -37,10 +37,10 @@ One **(E7)** good thing about him
 He **(E7)** knows how to jive and **(A)** wail **(A)**  
 
 <span class="label">Instrumental: [join in on kazoo]</span>  
-**(A)** Baby, baby it **(A)** looks like it's gonna **(A)** hail **(A)**  
-**(D7)** Baby, baby it **(D7)** looks like it's gonna **(A)** hail **(A)**  
-You better **(E7)** come inside  
-Let me **(E7)** teach you how to jive and **(A)** wail **(A)**  
+**(A)** <span class="struck">Baby, baby it</span> **(A)** <span class="struck">looks like it's gonna</span> **(A)** <span class="struck">hail</span> **(A)**  
+**(D7)** <span class="struck">Baby, baby it</span> **(D7)** <span class="struck">looks like it's gonna</span> **(A)** <span class="struck">hail</span> **(A)**  
+<span class="struck">You better</span> **(E7)** <span class="struck">come inside</span>  
+<span class="struck">Let me</span> **(E7)** <span class="struck">teach you how to jive and</span> **(A)** <span class="struck">wail</span> **(A)**  
 
 **(A)** Jack and jill went **(A)** up the hill to get a **(A)** pail **(A)**  
 **(D7)** Jack and jill went **(D7)** up the hill to get a **(A)** pail **(A)**  

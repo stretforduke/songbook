@@ -5,8 +5,8 @@ artist: "Bonzo Dog Doo-Dah Band"
 difficulty: Easy
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
-**(G)** I'm the urban spaceman, baby, **(A)** I've got speed  
-**(C)** I've got **(D)** everything I **(G)** need **(G)**  
+**(G)** <span class="struck">I'm the urban spaceman, baby,</span> **(A)** <span class="struck">I've got speed</span>  
+**(C)** <span class="struck">I've got</span> **(D)** <span class="struck">everything I</span> **(G)** <span class="struck">need</span> **(G)**  
 
 **(G)** I'm the urban spaceman, baby, **(A)** I've got speed  
 **(C)** I've got **(D)** everything I **(G)** need **(G)**  
@@ -20,8 +20,8 @@ I'd **(A)** just get up a-**(D)**-gain
 **(C)** I'm **(D)** all a-**(G)**-bout **(G)**  
 
 <span class="label">[join in on kazoo]</span>  
-**(G)** I'm the urban spaceman, baby, **(A)** I've got speed  
-**(C)** I've got **(D)** everything I **(G)** need **(G)**  
+**(G)** <span class="struck">I'm the urban spaceman, baby,</span> **(A)** <span class="struck">I've got speed</span>  
+**(C)** <span class="struck">I've got</span> **(D)** <span class="struck">everything I</span> **(G)** <span class="struck">need</span> **(G)**  
 
 I **(Em)** wake up every morning  
 With a **(C)** smile upon my **(G)** face  
@@ -29,8 +29,8 @@ With a **(C)** smile upon my **(G)** face
 Spills **(A)** out all over the **(D)** place  
 
 <span class="label">[join in on kazoo]</span>  
-**(G)** I'm the urban spaceman, baby, **(A)** I've got speed  
-**(C)** I've got **(D)** everything I **(G)** need **(G)**  
+**(G)** <span class="struck">I'm the urban spaceman, baby,</span> **(A)** <span class="struck">I've got speed</span>  
+**(C)** <span class="struck">I've got</span> **(D)** <span class="struck">everything I</span> **(G)** <span class="struck">need</span> **(G)**  
 
 **(G)** I'm the urban spaceman, I'm in-**(A)**<span class="em">-</span>telligent and clean  
 **(C)** know **(D)** what I **(G)** mean **(G)**  
@@ -44,5 +44,5 @@ I **(Em)** never let my friends down
 **(C)** I **(D)** don't **(G)** exist **(G)**  
 
 <span class="label">Outro: [join in on kazoo]</span>  
-**(G)** I'm the urban spaceman, baby, **(A)** I've got speed  
-**(C)** I've got **(D)** everything I **(G)** need **(<u>D</u>)** **(<u>G</u>)**  
+**(G)** <span class="struck">I'm the urban spaceman, baby,</span> **(A)** <span class="struck">I've got speed</span>  
+**(C)** <span class="struck">I've got</span> **(D)** <span class="struck">everything I</span> **(G)** <span class="struck">need</span> **(<u>D</u>)** **(<u>G</u>)**  

@@ -90,7 +90,7 @@ window.addEventListener('load',function(){
         if(two>lo+1)lo=two;else flow.style.columnCount='';
       }
       var ok=fits(lo);
-      if(!ok||lo<11)small.push(flow.parentNode.id+'='+(ok?lo.toFixed(1):'CUT'));
+      if(!ok||lo<11)small.push(flow.closest('section').id+'='+(ok?lo.toFixed(1):'CUT'));
     });
     var toc=[].filter.call(document.querySelectorAll('.contents'),function(c){return c.scrollWidth>c.clientWidth+1;}).length;
     var broken=[].filter.call(document.images,function(i){return !i.naturalWidth;}).length;

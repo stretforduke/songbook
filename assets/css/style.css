@@ -44,6 +44,7 @@ h1,h2{font-family:var(--head)}
 .song .label{font-weight:700;color:#555;font-style:italic}
 .song .em{font-weight:700}
 .song u{text-decoration:underline;text-underline-offset:.15em}
+.song .struck,.song .struck strong{color:#808080;text-decoration:line-through}
 .chorus{border:1px solid #000;padding:.3em .5em;margin:0 0 .9em;break-inside:avoid}
 .chorus p:last-child{margin:0}
 .chords-side,.chords-end{display:flex;flex-wrap:wrap;gap:.5em}

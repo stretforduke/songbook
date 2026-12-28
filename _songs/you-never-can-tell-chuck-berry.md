@@ -39,14 +39,14 @@ C’est la **(G)** vie say the old folks
 It **(G7)** goes to show you never can **(C)** tell **(C)**  
 
 <span class="label">Instrumental: [join in on kazoo]</span>  
-It was a **(C)** teenage wedding  
-And the old folks wished them well **(C)**  
-You could **(C)** see that Pierre  
-Did truly love the mademoi-**(G)**-selle **(G7)**  
-And now the **(G)** young monsieur  
-And madame have rung the chapel **(G7)** bell **(G7)**  
-C’est la **(G)** vie say the old folks  
-It **(G7)** goes to show you never can **(C)** tell **(C)**  
+<span class="struck">It was a</span> **(C)** <span class="struck">teenage wedding </span>  
+<span class="struck">And the old folks wished them well</span> **(C)**  
+<span class="struck">You could</span> **(C)** <span class="struck">see that Pierre </span>  
+<span class="struck">Did truly love the mademoi-</span>**(G)**<span class="struck">-selle</span> **(G7)**  
+<span class="struck">And now the</span> **(G)** <span class="struck">young monsieur</span>  
+<span class="struck">And madame have rung the chapel</span> **(G7)** <span class="struck">bell</span> **(G7)**  
+<span class="struck">C’est la</span> **(G)** <span class="struck">vie say the old folks</span>  
+<span class="struck">It</span> **(G7)** <span class="struck">goes to show you never can</span> **(C)** <span class="struck">tell</span> **(C)**  
 
 They had a **(C)** teenage wedding  
 And the old folks wished them well **(C)**  

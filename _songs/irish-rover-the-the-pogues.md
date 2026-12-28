@@ -33,14 +33,14 @@ They all **(G)** knew at a glance, when he **(Em/)** took up his **(C/)** stance
 That he **(G/)** sailed in The **(D/)** Irish Ro-**(G)**-ver  
 
 <span class="label">Instrumental: [join in on kazoo]</span>  
-On the **(G)** Fourth of July, eighteen **(C)** hundred and six  
-We set **(G)** sail from the sweet Cobh of **(D)** Cork  
-We were **(G)** sailing away with a **(C)** cargo of bricks  
-For the **(G/)** Grand City **(D/)** Hall in New **(G)** York  
-'Twas a **(G)** wonderful craft, she was **(D)** rigged fore and aft  
-And **(G)** oh, how the wild wind **(D)** drove her  
-She stood **(G)** several blasts, she had **(Em/)** twenty-seven **(C/)** masts  
-And they **(G/)** called her The **(D/)** Irish Ro-**(G)**-ver  
+<span class="struck">On the</span> **(G)** <span class="struck">Fourth of July, eighteen</span> **(C)** <span class="struck">hundred and six</span>  
+<span class="struck">We set</span> **(G)** <span class="struck">sail from the sweet Cobh of</span> **(D)** <span class="struck">Cork</span>  
+<span class="struck">We were</span> **(G)** <span class="struck">sailing away with a</span> **(C)** <span class="struck">cargo of bricks</span>  
+<span class="struck">For the</span> **(G/)** <span class="struck">Grand City</span> **(D/)** <span class="struck">Hall in New</span> **(G)** <span class="struck">York</span>  
+<span class="struck">'Twas a</span> **(G)** <span class="struck">wonderful craft, she was</span> **(D)** <span class="struck">rigged fore and aft</span>  
+<span class="struck">And</span> **(G)** <span class="struck">oh, how the wild wind</span> **(D)** <span class="struck">drove her</span>  
+<span class="struck">She stood</span> **(G)** <span class="struck">several blasts, she had</span> **(Em/)** <span class="struck">twenty-seven</span> **(C/)** <span class="struck">masts</span>  
+<span class="struck">And they</span> **(G/)** <span class="struck">called her The</span> **(D/)** <span class="struck">Irish Ro-</span>**(G)**<span class="struck">-ver</span>  
 
 There **(G)** was Barney McGee, from the banks of the **(C)** Lee  
 There was **(G)** Hogan from County Ty-**(D)**-rone  
@@ -69,11 +69,11 @@ Turned **(<u>G</u>)** nine times around, and the poor **(<u>Em</u>)** old dog wa
 I'm the **(G)** last of The Irish Ro-**(D/)**-ver **(G)**  
 
 <span class="label">Outro: [join in on kazoo]</span>  
-On the **(G)** Fourth of July, eighteen **(C)** hundred and six  
-We set **(G)** sail from the sweet Cobh of **(D)** Cork  
-We were **(G)** sailing away with a **(C)** cargo of bricks  
-For the **(G/)** Grand City **(D/)** Hall in New **(G)** York  
-'Twas a **(G)** wonderful craft, she was **(D)** rigged fore and aft  
-And **(G)** oh, how the wild wind **(D)** drove her  
-She stood **(G)** several blasts, she had **(Em/)** twenty-seven **(C/)** masts  
-And they **(G/)** called her The **(D/)** Irish Ro-**(G)**-ver **(<u>G</u>)**  
+<span class="struck">On the</span> **(G)** <span class="struck">Fourth of July, eighteen</span> **(C)** <span class="struck">hundred and six</span>  
+<span class="struck">We set</span> **(G)** <span class="struck">sail from the sweet Cobh of</span> **(D)** <span class="struck">Cork</span>  
+<span class="struck">We were</span> **(G)** <span class="struck">sailing away with a</span> **(C)** <span class="struck">cargo of bricks</span>  
+<span class="struck">For the</span> **(G/)** <span class="struck">Grand City</span> **(D/)** <span class="struck">Hall in New</span> **(G)** <span class="struck">York</span>  
+<span class="struck">'Twas a</span> **(G)** <span class="struck">wonderful craft, she was</span> **(D)** <span class="struck">rigged fore and aft</span>  
+<span class="struck">And</span> **(G)** <span class="struck">oh, how the wild wind</span> **(D)** <span class="struck">drove her</span>  
+<span class="struck">She stood</span> **(G)** <span class="struck">several blasts, she had</span> **(Em/)** <span class="struck">twenty-seven</span> **(C/)** <span class="struck">masts</span>  
+<span class="struck">And they</span> **(G/)** <span class="struck">called her The</span> **(D/)** <span class="struck">Irish Ro-</span>**(G)**<span class="struck">-ver</span> **(<u>G</u>)**  

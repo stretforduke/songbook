@@ -5,8 +5,8 @@ artist: "Journey"
 difficulty: Medium
 ---
 <span class="label">Intro:</span>  
-**(C)** Just a **(G)** small town girl, **(Am)** livin' in a **(F)** lonely world  
-**(C)** She took the **(G)** midnight train **(Em)** goin' any-**(F)**-where  
+**(C)** <span class="struck">Just a</span> **(G)** <span class="struck">small town girl,</span> **(Am)** <span class="struck">livin' in a</span> **(F)** <span class="struck">lonely world</span>  
+**(C)** <span class="struck">She took the</span> **(G)** <span class="struck">midnight train</span> **(Em)** <span class="struck">goin' any-</span>**(F)**<span class="struck">-where</span>  
 
 **(C)** Just a **(G)** small town girl, **(Am)** livin' in a **(F)** lonely world  
 **(C)** She took the **(G)** midnight train **(Em)** goin' any-**(F)**-where  

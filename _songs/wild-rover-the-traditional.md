@@ -41,9 +41,9 @@ And **(G)** ask them to **(C)** pardon their **(D7)** prodigal **(G)** son **(G)
 And **(G)** when they've ca-**(G)**-ressed me as **(G)** oftimes be-**(C)**-fore **(C)**  
 I **(G)** never will **(C)** play the wild **(D7)** rover no **(G)** more  
 
-<span class="label">Chorus [x2]  
+<span class="label">Chorus [x2]</span>  
 
-Outro:</span>  
+<span class="label">Outro:</span>  
 Will I **(G)** play **(G)** the wild **(C)** rover **(C)**  
 
 <span class="label">[Slow]</span>  

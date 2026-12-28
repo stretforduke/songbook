@@ -5,10 +5,10 @@ artist: "The Foundations"
 difficulty: Hard
 ---
 <span class="label">Intro: [Join in on kazoo]</span>  
-**(N/C)** Why do you **(C)** build me up **(E7)** Buttercup baby  
-Just to **(F)** let me down and **(G)** mess me around  
-And then **(C)** worst of all you **(E7)** never call, baby  
-When you **(F)** say you will but **(G)** I love you still  
+**(N/C)** <span class="struck">Why do you</span> **(C)** <span class="struck">build me up</span> **(E7)** <span class="struck">Buttercup baby</span>  
+<span class="struck">Just to</span> **(F)** <span class="struck">let me down and</span> **(G)** <span class="struck">mess me around</span>  
+<span class="struck">And then</span> **(C)** <span class="struck">worst of all you</span> **(E7)** <span class="struck">never call, baby</span>  
+<span class="struck">When you</span> **(F)** <span class="struck">say you will but</span> **(G)** <span class="struck">I love you still</span>  
 
 <div class="chorus" markdown="1">
 <span class="label">Chorus:</span>  

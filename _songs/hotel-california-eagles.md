@@ -5,10 +5,10 @@ artist: "Eagles"
 difficulty: Medium
 ---
 <span class="label">Intro:</span>  
-**(Am)** On a dark desert highway, **(E7)** cool wind in my hair  
-**(G)** Warm smell of colitas **(D)** rising up through the air  
-**(F)** Up ahead in the distance, **(C)** I saw a shimmering light  
-**(Dm)** My head grew heavy and my sight grew dim, **(E7)** I had to stop for the night  
+**(Am)** <span class="struck">On a dark desert highway,</span> **(E7)** <span class="struck">cool wind in my hair</span>  
+**(G)** <span class="struck">Warm smell of colitas</span> **(D)** <span class="struck">rising up through the air</span>  
+**(F)** <span class="struck">Up ahead in the distance,</span> **(C)** <span class="struck">I saw a shimmering light</span>  
+**(Dm)** <span class="struck">My head grew heavy and my sight grew dim,</span> **(E7)** <span class="struck">I had to stop for the night</span>  
 
 **(Am)** On a dark desert highway, **(E7)** cool wind in my hair  
 **(G)** Warm smell of colitas **(D)** rising up through the air  

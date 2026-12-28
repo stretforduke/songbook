@@ -9,9 +9,9 @@ difficulty: Medium
 **(G/)** **(Em/)** **(D/)** **(C/)**<span class="em">,</span> **(G/)** **(Z/)** **(G/)**  
 
 <span class="label">[join in on kazoo]</span>  
-Long a-**(D)**-go life was **(G)** clean  
-Sex was **(C)** bad and ob-**(G)**-scene  
-And the **(D)** rich were so **(G)** mean  
+<span class="struck">Long a-</span>**(D)**<span class="struck">-go life was</span> **(G)** <span class="struck">clean</span>  
+<span class="struck">Sex was</span> **(C)** <span class="struck">bad and ob-</span>**(G)**<span class="struck">-scene</span>  
+<span class="struck">And the</span> **(D)** <span class="struck">rich were so</span> **(G)** <span class="struck">mean</span>  
 
 Long a-**(D)**-go life was **(G)** clean  
 Sex was **(C)** bad and ob-**(G)**-scene  

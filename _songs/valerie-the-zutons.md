@@ -5,10 +5,10 @@ artist: "The Zutons"
 difficulty: Medium
 ---
 <span class="label">Intro:</span>  
-Well some-**(C)**-times I go out by myself  
-And I look across the **(Dm)** water  
-And I **(C)** think of all the things, what you're doing  
-And in my head I make a **(Dm)** picture  
+<span class="struck">Well some-</span>**(C)**<span class="struck">-times I go out by myself</span>  
+<span class="struck">And I look across the</span> **(Dm)** <span class="struck">water</span>  
+<span class="struck">And I</span> **(C)** <span class="struck">think of all the things, what you're doing</span>  
+<span class="struck">And in my head I make a</span> **(Dm)** <span class="struck">picture</span>  
 
 Well some-**(C)**-times I go out by myself  
 And I look across the **(Dm)** water  

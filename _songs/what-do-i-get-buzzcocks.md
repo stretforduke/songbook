@@ -26,11 +26,11 @@ What do **(F)** I get? **(E7)** Who-oh, what do **(A)** I get? **(A)**
 What do **(F)** I get? **(E7)** Who-oh, what do **(A)** I get? **(A)**  
 
 <span class="label">Instrumental: [join in on kazoo]</span>  
-**(A)** I just want a lover like **(D/)** any **(E7/)** other, what do **(A)** I get? **(A)**  
-**(A)** I only want a friend who'll **(D/)** stay to the **(E7/)** end  
-**(A)** What do I get? **(A)**  
-What do **(F)** I get? **(E7)** Who-oh, what do **(A)** I get? **(A)**  
-What do **(F)** I get? **(E7)** Who-oh, what do **(A)** I get? **(A)**  
+**(A)** <span class="struck">I just want a lover like</span> **(D/)** <span class="struck">any</span> **(E7/)** <span class="struck">other, what do</span> **(A)** <span class="struck">I get?</span> **(A)**  
+**(A)** <span class="struck">I only want a friend who'll</span> **(D/)** <span class="struck">stay to the</span> **(E7/)** <span class="struck">end</span>  
+**(A)** <span class="struck">What do I get?</span> **(A)**  
+<span class="struck">What do</span> **(F)** <span class="struck">I get?</span> **(E7)** <span class="struck">Who-oh, what do</span> **(A)** <span class="struck">I get?</span> **(A)**  
+<span class="struck">What do</span> **(F)** <span class="struck">I get?</span> **(E7)** <span class="struck">Who-oh, what do</span> **(A)** <span class="struck">I get?</span> **(A)**  
 
 **(D)** I only get sleepless **(E7)** nights  
 **(A/)** Alone **(G/)** here in my **(D/)** half empty **(E7/)** bed  

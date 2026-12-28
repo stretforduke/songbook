@@ -5,8 +5,8 @@ artist: "Elvis Presley"
 difficulty: Medium
 ---
 <span class="label">Intro:</span>  
-**(G)** We're caught in a trap, **(C)** I can't walk out  
-**(D)** Because I **(C)** love you too much **(G)** baby  
+**(G)** <span class="struck">We're caught in a trap,</span> **(C)** <span class="struck">I can't walk out</span>  
+**(D)** <span class="struck">Because I</span> **(C)** <span class="struck">love you too much</span> **(G)** <span class="struck">baby</span>  
 
 **(G)** We're caught in a trap, **(C)** I can't walk out  
 **(D)** Because I **(C)** love you too much **(G)** baby  

@@ -46,8 +46,8 @@ You're **(Gm)** walking away with my **(Gm)** heart and my soul
 <span class="label">[key change]</span>  
 
 <span class="label">Instrumental: [join in on kazoo]</span>  
-**(G7)** You're simply the best, **(C)** **(C)** better than **(C)** all the rest **(C)**  
-**(C)** Better than any-**(Am)**-one, **(Am)** anyone I've **(G7)** ever met  
+**(G7)** <span class="struck">You're simply the best,</span> **(C)** **(C)** <span class="struck">better than</span> **(C)** <span class="struck">all the rest</span> **(C)**  
+**(C)** <span class="struck">Better than any-</span>**(Am)**<span class="struck">-one,</span> **(Am)** <span class="struck">anyone I've</span> **(G7)** <span class="struck">ever met</span>  
 
 **(G7)** You're simply the best, **(C)** **(C)** better than **(C)** all the rest **(C)**  
 **(C)** Better than any-**(Am)**-one, **(Am)** anyone I've **(G7)** ever met  

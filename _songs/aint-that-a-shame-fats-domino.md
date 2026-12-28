@@ -26,12 +26,12 @@ Ain't that a sha-**(F)**-me, **(F)** my tears fell like **(C)** rain
 **(F)** You're the one to **(G7)** blame **(G7)**  
 
 <span class="label">Instrumental:</span>  
-**(C)** You made, **(C)** me cry  
-**(C)** When you, said **(C)** goodbye  
+**(C)** <span class="struck">You made,</span> **(C)** <span class="struck">me cry</span>  
+**(C)** <span class="struck">When you, said</span> **(C)** <span class="struck">goodbye</span>  
 
-**(F)** Ain't that a sha-**(F)**-me, **(F)** my tears fell like **(C)** rain  
-**(C7)** Ain't that a sha-**(F)**-me  
-**(F)** You're the one to **(G7)** blame **(G7)**  
+**(F)** <span class="struck">Ain't that a sha-</span>**(F)**<span class="struck">-me,</span> **(F)** <span class="struck">my tears fell like</span> **(C)** <span class="struck">rain</span>  
+**(C7)** <span class="struck">Ain't that a sha-</span>**(F)**<span class="struck">-me</span>  
+**(F)** <span class="struck">You're the one to</span> **(G7)** <span class="struck">blame</span> **(G7)**  
 
 You made, **(<u>C</u>)** **(<u>C</u>)** me cry **(<u>C</u>)** **(<u>C</u>)**  
 When you, **(<u>C</u>)** **(<u>C</u>)** said goodbye  

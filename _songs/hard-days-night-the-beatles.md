@@ -35,10 +35,10 @@ I find the **(D7)** thing that you do
 Will make me **(G)** feel **(C)** all **(G)** right  
 
 <span class="label">Instrumental:</span>  
-It's been a **(G/)** hard **(C/)** day's **(G)** night  
-And I've been **(F)** working like a **(G)** dog  
-It's been a **(G/)** hard **(C/)** day's **(G)** night  
-I should be **(F)** sleeping like a **(G)** log  
+<span class="struck">It's been a</span> **(G/)** <span class="struck">hard</span> **(C/)** <span class="struck">day's</span> **(G)** <span class="struck">night</span>  
+<span class="struck">And I've been</span> **(F)** <span class="struck">working like a</span> **(G)** <span class="struck">dog</span>  
+<span class="struck">It's been a</span> **(G/)** <span class="struck">hard</span> **(C/)** <span class="struck">day's</span> **(G)** <span class="struck">night</span>  
+<span class="struck">I should be</span> **(F)** <span class="struck">sleeping like a</span> **(G)** <span class="struck">log</span>  
 
 So why on **(C)** earth should I moan  
 Cause when I **(D7)** get you alone  

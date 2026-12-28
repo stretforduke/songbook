@@ -36,9 +36,9 @@ I **(D7)** must have my ba-**(G7)**-nana
 **(G7)** I like **(G7)** bananas **(G7)** because they have no **(C/)** bones! **(Gaug/)**  
 
 <span class="label">Instrumental:</span>  
-**(C/)** I don't **(Gaug/)** like your **(C)** peaches,  
-**(D7)** They are full of stones **(D7)**  
-**(G7)** I like **(G7)** bananas **(G7)** because they have no **(C/)** bones! **(C7/)**  
+**(C/)** <span class="struck">I don't </span>**(Gaug/)** <span class="struck">like your</span> **(C)** <span class="struck">peaches,</span>  
+**(D7)** <span class="struck">They are full of stones </span>**(D7)**  
+**(G7)** <span class="struck">I like </span>**(G7)** <span class="struck">bananas </span>**(G7)** <span class="struck">because they have no </span>**(C/)** <span class="struck">bones!</span> **(C7/)**  
 
 <span class="label">Bridge</span>  
 

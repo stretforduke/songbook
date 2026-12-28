@@ -29,11 +29,11 @@ When I **(Dsus4/)** walk out that **(D/)** door
 **(F/)** Oh, how I **(G/)** want to bre-**(C)**-eak free **(<u>C</u>)**  
 
 <span class="label">Instrumental:</span>  
-**(N/C)** I've fallen in **(C)** love **(C)**  
-I've fallen in **(C)** love for the first time  
-And **(C)** this time I know it's for **(F)** real **(F)**  
-I've fallen in **(C)** love, yeah **(C)**  
-God **(G)** knows **(F)** God knows I've fallen in **(C)** love **(<u>C</u>)**  
+**(N/C)** <span class="struck">I've fallen in</span> **(C)** <span class="struck">love</span> **(C)**  
+<span class="struck">I've fallen in</span> **(C)** <span class="struck">love for the first time</span>  
+<span class="struck">And </span>**(C)** <span class="struck">this time I know it's for</span> **(F)** <span class="struck">real</span> **(F)**  
+<span class="struck">I've fallen in</span> **(C)** <span class="struck">love, yeah</span> **(C)**  
+<span class="struck">God</span> **(G)** <span class="struck">knows </span>**(F)** <span class="struck">God knows I've fallen in</span> **(C)** <span class="struck">love</span> **(<u>C</u>)**  
 **(N/C)** But life still goes **(C)** on **(C)**  
 I can't get used to **(C)** living without… living without  
 Living with-**(C)**-out you… by my **(F)** side **(F)**  

@@ -31,11 +31,11 @@ Whoa Ce-**(D/)**-cil-**(A/)**-ia, I'm **(D/)** down on my **(A/)** knees
 I'm **(D/)** begging you **(A/)** please to come **(E7)** home  
 
 <span class="label">[kazoo or whistle solo]</span>  
-**(A)** Celia, you're **(D/)** breaking my **(A/)** heart  
-You're **(D/)** shaking my **(A/)** confidence **(E7)** daily  
-Oh Ce-**(D/)**-cil-**(A/)**-ia,   
-I'm **(D/)** down on my **(A/)** knees  
-I'm **(D/)** begging you **(A/)** please to come **(E7)** home  
+**(A)** <span class="struck">Celia, you're</span> **(D/)** <span class="struck">breaking my</span> **(A/)** <span class="struck">heart</span>  
+<span class="struck">You're</span> **(D/)** <span class="struck">shaking my</span> **(A/)** <span class="struck">confidence</span> **(E7)** <span class="struck">daily</span>  
+<span class="struck">Oh Ce-</span>**(D/)**<span class="struck">-cil-</span>**(A/)**<span class="struck">-ia,   
+I'm</span> **(D/)** <span class="struck">down on my</span> **(A/)** <span class="struck">knees</span>  
+<span class="struck">I'm</span> **(D/)** <span class="struck">begging you</span> **(A/)** <span class="struck">please to come</span> **(E7)** <span class="struck">home</span>  
 
 Jubi-**(D/)**-la-**(A/)**-tion, she **(D/)** loves me a-**(A/)**-gain  
 I **(D/)** fall on the **(A/)** floor and I'm **(E7)** laughing  

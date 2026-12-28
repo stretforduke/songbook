@@ -36,10 +36,10 @@ So **(G)** open up your beach um-**(D)**-brella
 <span class="label">Chorus</span>  
 
 <span class="label">Instrumental: [join in on kazoo]</span>  
-You’re **(A)** everywhere and nowhere baby  
-**(D)** That’s where you’re at  
-**(G)** Going down the bumpy **(D)** hillside  
-**(A)** In your hippy **(E7)** hat  
+<span class="struck">You’re</span> **(A)** <span class="struck">everywhere and nowhere baby</span>  
+**(D)** <span class="struck">That’s where you’re at</span>  
+**(G)** <span class="struck">Going down the bumpy</span> **(D)** <span class="struck">hillside</span>  
+**(A)** <span class="struck">In your hippy</span> **(E7)** <span class="struck">hat</span>  
 
 And it’s…  
 <span class="label">Chorus x 2</span>  

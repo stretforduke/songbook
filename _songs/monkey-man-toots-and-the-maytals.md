@@ -8,10 +8,10 @@ difficulty: Easy
 **(<u>G</u>)** **(<u>G</u>)**<span class="em">,</span> **(<u>G</u>)** **(<u>G</u>)** **(<u>G</u>)**<span class="em">,</span> **(<u>C</u>)** **(<u>D</u>)**<span class="em">,</span> **(<u>G</u>)** **(<u>G</u>)** **(<u>G</u>)**  
 **(<u>G</u>)** **(<u>G</u>)**<span class="em">,</span> **(<u>G</u>)** **(<u>G</u>)** **(<u>G</u>)**<span class="em">,</span> **(<u>C</u>)** **(<u>C</u>)** **(<u>C</u>)** **(<u>C</u>)**<span class="em">,</span> **(<u>D</u>)** **(<u>D</u>)**<span class="em">,</span> **(<u>G</u>)**  
 
-Aye aye **(G)** aye, aye aye aye, tell you baby  
-You **(C)** huggin up the **(D)** big monkey **(G)** man  
-Aye aye **(G)** aye, aye aye aye, tell you baby  
-You **(C)** huggin up the **(D)** big monkey **(G)** man  
+<span class="struck">Aye aye</span> **(G)** <span class="struck">aye, aye aye aye, tell you baby</span>  
+<span class="struck">You</span> **(C)** <span class="struck">huggin up the</span> **(D)** <span class="struck">big monkey</span> **(G)** <span class="struck">man</span>  
+<span class="struck">Aye aye</span> **(G)** <span class="struck">aye, aye aye aye, tell you baby</span>  
+<span class="struck">You</span> **(C)** <span class="struck">huggin up the</span> **(D)** <span class="struck">big monkey</span> **(G)** <span class="struck">man</span>  
 
 Aye aye **(G)** aye, aye aye aye, tell you baby  
 You **(C)** huggin up the **(D)** big monkey **(G)** man  

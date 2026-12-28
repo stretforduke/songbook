@@ -5,9 +5,9 @@ artist: "Cher"
 difficulty: Medium
 ---
 <span class="label">Intro:</span>  
-**(C)** Do you bel-**(G)**-ieve in life after **(Dm)** love? **(F)**  
-I can **(C)** feel something in-**(G)**-side me say  
-I **(Dm)** really don't think you're **(Am)** strong enough, no  
+**(C)** <span class="struck">Do you bel-</span>**(G)**<span class="struck">-ieve in life after</span> **(Dm)**<span class="struck"> love?</span> **(F)**  
+<span class="struck">I can</span> **(C)** <span class="struck">feel something in-</span>**(G)**<span class="struck">-side me say</span>  
+<span class="struck">I</span> **(Dm)** <span class="struck">really don't think you're</span> **(Am)** <span class="struck">strong enough, no</span>  
 
 **(C)** No matter how **(Cmaj7)** hard I try  
 **(Em)** You keep pushing **(Em)** me aside  

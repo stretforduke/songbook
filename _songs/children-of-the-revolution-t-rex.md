@@ -25,10 +25,10 @@ But you **(C)** won't fool the **(F)** children of the revo-**(Dm)**-lution
 No you **(C)** won't fool the **(F)** children of the revo-**(Dm)**-lution   
 No no **(<u>A</u>)** no (-2-3-4-1-2-3-4)  
 **(A)** <span class="label">[riff</span> <span class="em">x2]</span>  
-**(A)** Well you can terraplane **(<u>A7</u>)**<span class="em">-</span>**(<u>A</u>)** **(<u>A7</u>)**<span class="em">-</span>**(<u>A</u>)**   
-**(A)** In the falling rain **(<u>A7</u>)**<span class="em">-</span>**(<u>A</u>)** **(<u>A7</u>)**<span class="em">-</span>**(<u>A</u>)**  
-**(A)** I drive a Rolls Royce **(<u>A7</u>)**<span class="em">-</span>**(<u>A</u>)** **(<u>A7</u>)**<span class="em">-</span>**(<u>A</u>)**  
-**(A)** 'cos it's good for my voice  
+**(A)** <span class="struck">Well you can terraplane</span> **(<u>A7</u>)**<span class="em">-</span>**(<u>A</u>)** **(<u>A7</u>)**<span class="em">-</span>**(<u>A</u>)**   
+**(A)** <span class="struck">In the falling rain</span> **(<u>A7</u>)**<span class="em">-</span>**(<u>A</u>)** **(<u>A7</u>)**<span class="em">-</span>**(<u>A</u>)**  
+**(A)** <span class="struck">I drive a Rolls Royce</span> **(<u>A7</u>)**<span class="em">-</span>**(<u>A</u>)** **(<u>A7</u>)**<span class="em">-</span>**(<u>A</u>)**  
+**(A)** <span class="struck">'cos it's good for my voice</span>  
 
 But you **(C)** won't fool the **(F)** children of the revo-**(Dm)**-lution   
 No you **(C)** won't fool the **(F)** children of the revo-**(Dm)**-lution   

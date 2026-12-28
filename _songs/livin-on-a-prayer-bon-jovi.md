@@ -42,10 +42,10 @@ For **(C)** love, we'll **(D)** give it a shot!
 **(C)** livin' on a prayer  
 
 <span class="label">Instrumental: [join in on kazoo]</span>  
-**(Em)** Whoa-**(C)**-ah, we're **(D)** half way there  
-**(G)** Woah **(C)** oh, **(D)** livin' on a prayer  
-**(Em)** Take my **(C)** hand, we'll **(D)** make it I swear  
-**(G)** Whoah **(C)** oh, **(D)** livin' on a prayer  
+**(Em)** <span class="struck">Whoa-</span>**(C)**<span class="struck">-ah, we're</span> **(D)** <span class="struck">half way there</span>  
+**(G)** <span class="struck">Woah</span> **(C)** <span class="struck">oh,</span> **(D)** <span class="struck">livin' on a prayer</span>  
+**(Em)** <span class="struck">Take my</span> **(C)** <span class="struck">hand, we'll</span> **(D)** <span class="struck">make it I swear</span>  
+**(G)** <span class="struck">Whoah</span> **(C)** <span class="struck">oh,</span> **(D)** <span class="struck">livin' on a prayer</span>  
 
 **(Em)** Oooohh, we gotta **(C)** hold **(D)** on ready or **(Em)** not  
 You **(C)** live for the fight when it's **(D)** all that you've got  

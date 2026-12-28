@@ -5,8 +5,8 @@ artist: "Adam And the Ants"
 difficulty: Hard
 ---
 <span class="label">Intro:</span>  
-**(C)** Stand and del-**(G)**-iver, your **(F)** money or your life! **(C/)** **(G/)**  
-**(C)** Try and use a **(G)** mirror, no **(F)** bullet or a knife! **(C/)** **(G/)**  
+**(C)** <span class="struck">Stand and del-</span>**(G)**<span class="struck">-iver, your</span> **(F)** <span class="struck">money or your life!</span> **(C/)** **(G/)**  
+**(C)** <span class="struck">Try and use a</span> **(G)** <span class="struck">mirror, no</span> **(F)** <span class="struck">bullet or a knife!</span> **(C/)** **(G/)**  
 
 **(C)** I'm the dandy highwayman, who **(G)** you're too scared to mention  
 **(F)** I spend my cash on looking flash **(C/)** and grabbing **(G/)** your attention  

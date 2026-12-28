@@ -32,11 +32,11 @@ Makes me **(C)** stop before I be-**(A7)**-gin
 Because I've **(Dm7)** got you **(G7)** under my **(C)** skin **(C)** **(C)** **(C)**  
 
 <span class="label">Instrumental: [join in on kazoo]</span>  
-I've **(Dm7)** got you **(G)** under my **(C)** skin **(C)**  
-I've **(Dm7)** got you **(G)** deep in the **(C)** heart of me **(C)**  
-So **(Dm7)** deep in my heart **(G7)**  
-That you're really a **(Cmaj7)** part of me **(Am7)**  
-I've **(Dm7)** got you **(G)** under my **(C)** skin **(C)**  
+<span class="struck">I've</span> **(Dm7)** <span class="struck">got you</span> **(G)** <span class="struck">under my</span> **(C)** <span class="struck">skin</span> **(C)**  
+<span class="struck">I've</span> **(Dm7)** <span class="struck">got you</span> **(G)** <span class="struck">deep in the</span> **(C)** <span class="struck">heart of me</span> **(C)**  
+<span class="struck">So</span> **(Dm7)** <span class="struck">deep in my heart</span> **(G7)**  
+<span class="struck">That you're really a</span> **(Cmaj7)** <span class="struck">part of me</span> **(Am7)**  
+<span class="struck">I've</span> **(Dm7)** <span class="struck">got you</span> **(G)** <span class="struck">under my</span> **(C)** <span class="struck">skin</span> **(C)**  
 
 I'd **(Dm7)** sacrifice anything **(G)** come what might  
 For the **(Cmaj7)** sake of having you **(C)** near  

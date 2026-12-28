@@ -34,9 +34,9 @@ And the **(G)** load, **(D)** doesn't weigh me **(Em)** down at **(Eb)** all
 **(G)** He ain't heavy **(Am7)** **(D7)** he's my **(G)** brother **(D)**  
 
 <span class="label">Instrumental: [join in on kazoo]</span>  
-With many a **(C)** winding turn  
-**(Am7)** That **(D)** leads us to **(Em)** who knows **(F)** where  
-Who knows **(Am7)** where **(D)**  
+<span class="struck">With many a</span> **(C)** <span class="struck">winding turn</span>  
+**(Am7)** <span class="struck">That</span> **(D)** <span class="struck">leads us to</span> **(Em)** <span class="struck">who knows</span> **(F)** <span class="struck">where</span>  
+<span class="struck">Who knows</span> **(Am7)** <span class="struck">where</span> **(D)**  
 
 **(D)** He's my **(G)** brother **(D)** **(Em)** **(D/)** **(D7/)**  
 He ain't **(G)** heavy **(D)**, he's my **(Cmaj7)** brother **(<u>G</u>)**  

@@ -48,10 +48,10 @@ No-**(D7)**-thing much to **(D7)** shout about
 <span class="label">Chorus</span>  
 
 <span class="label">Instrumental:</span>  
-**(A)** Oh, we **(A)** weren't supposed to be, **(E)** we learnt too **(E)** much at school  
-Now **(F#m)** we can't help but **(F#m)** see  
-That the **(D)** future that you've got **(D)** mapped out is  
-No-**(D7)**-thing much to **(D7)** shout about  
+**(A)** <span class="struck">Oh, we</span> **(A)** <span class="struck">weren't supposed to be</span>, **(E)** <span class="struck">we learnt too</span> **(E)** <span class="struck">much at school</span>  
+<span class="struck">Now</span> **(F#m)** <span class="struck">we can't help but</span> **(F#m)** <span class="struck">see</span>  
+<span class="struck">That the</span> **(D)** <span class="struck">future that you've got</span> **(D)** <span class="struck">mapped out is</span>  
+<span class="struck">No-</span>**(D7)**<span class="struck">-thing much to</span> **(D7)** <span class="struck">shout about</span>  
 
 **(A)** Brothers, sis-**(A)**-ters can't you **(E)** see  
 The futures **(E)** owned by you and **(F#m)** me  

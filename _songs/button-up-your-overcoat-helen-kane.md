@@ -34,12 +34,12 @@ Oh **(Gm7)** take **(C7)** good **(Gm7)** care of your-**(C7)**<span class="em">
 You be-**(F)**<span class="em">-</span>long to me **(C7)**  
 
 <span class="label">Instrumental: [join in on kazoo]</span>  
-**(F)** Button up your **(F)** overcoat **(G7)** when the wind is **(G7)** free  
-**(Gm7/)** Take **(C7/)** good **(Gm7/)** care of your-**(C7/)**-self  
-You be-**(F)**-long to me **(Gm7/)** **(C7+5/)**  
-**(F)** Eat an apple **(F)** every day **(G7)** get to bed by **(G7)** three  
-Oh **(Gm7/)** take **(C7/)** good **(Gm7/)** care of your-**(C7/)**-self  
-You be-**(F)**-long to me  
+**(F)** <span class="struck">Button up your</span> **(F)** <span class="struck">overcoat</span> **(G7)** <span class="struck">when the wind is</span> **(G7)** <span class="struck">free</span>  
+**(Gm7/)** <span class="struck">Take</span> **(C7/)** <span class="struck">good</span> **(Gm7/)** <span class="struck">care of your-</span>**(C7/)**<span class="struck">-self</span>  
+<span class="struck">You be</span>-**(F)**<span class="struck">-long to me</span> **(Gm7/)** **(C7+5/)**  
+**(F)** <span class="struck">Eat an apple</span> **(F)** <span class="struck">every day</span> **(G7)** <span class="struck">get to bed by</span> **(G7)** <span class="struck">three</span>  
+<span class="struck">Oh</span> **(Gm7/)** <span class="struck">take</span> **(C7/)** <span class="struck">good</span> **(Gm7/)** <span class="struck">care of your-</span>**(C7/)**<span class="struck">-self</span>  
+<span class="struck">You be-</span>**(F)**<span class="struck">-long to me</span>  
 
 **(F/)** Don’t **(F7/)** sit on **(Bb)** hornet’s tails **(Bb)** oo-oo  
 **(F)** Or on nails **(F)** oo-oo  

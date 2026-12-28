@@ -5,8 +5,8 @@ artist: "The Specials"
 difficulty: Medium
 ---
 <span class="label">Intro: [Join in on kazoo]</span>  
-**(C)** Stop your messing **(Am)** around **(F)** (ah-**(G)**-ah-ah)  
-**(C)** Stop your messing **(Am)** around **(F)** (ah-**(G)**-ah-ah)  
+**(C)** <span class="struck">Stop your messing</span> **(Am)** <span class="struck">around</span> **(F)** <span class="struck">(ah-</span>**(G)**<span class="struck">-ah-ah)</span>  
+**(C)** <span class="struck">Stop your messing</span> **(Am)** <span class="struck">around</span> **(F)** <span class="struck">(ah-</span>**(G)**<span class="struck">-ah-ah)</span>  
 
 **(C)** Stop your messing **(Am)** around **(F)** (ah-**(G)**-ah-ah)  
 **(C)** Better think of your **(Am)** future **(F)** (ah-**(G)**-ah-ah)  

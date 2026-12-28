@@ -5,10 +5,10 @@ artist: "The Cure"
 difficulty: Medium
 ---
 <span class="label">Intro:</span>  
-**(D)** I don't care if **(G)** Monday’s blue  
-**(D)** Tuesday’s grey and **(A)** Wednesday too  
-**(Bm)** Thursday I don't **(G)** care about you  
-It's **(D)** Friday I’m in **(A)** love  
+**(D)** <span class="struck">I don't care if</span> **(G)** <span class="struck">Monday’s blue</span>  
+**(D)** <span class="struck">Tuesday’s grey and</span> **(A)** <span class="struck">Wednesday too</span>  
+**(Bm)** <span class="struck">Thursday I don't</span> **(G)** <span class="struck">care about you</span>  
+<span class="struck">It's</span> **(D)** <span class="struck">Friday I’m in</span> **(A)** <span class="struck">love</span>  
 
 **(D)** I don't care if **(G)** Monday’s blue  
 **(D)** Tuesday’s grey and **(A)** Wednesday too  
@@ -54,7 +54,7 @@ It's **(D)** Friday I’m in **(A)** love
 **(Bm)** Thursday doesn't **(G)** even start  
 It's **(D)** Friday I’m in **(A)** love  
 
-**(D)** I don't care if **(G)** Monday’s blue  
-**(D)** Tuesday’s grey and **(A)** Wednesday too  
-**(Bm)** Thursday I don't **(G)** care about you  
-It's **(D)** Friday I’m in **(A)** love **(D)**  
+**(D)** <span class="struck">I don't care if</span> **(G)** <span class="struck">Monday’s blue</span>  
+**(D)** <span class="struck">Tuesday’s grey and</span> **(A)** <span class="struck">Wednesday too</span>  
+**(Bm)** <span class="struck">Thursday I don't</span> **(G)** <span class="struck">care about you</span>  
+<span class="struck">It's</span> **(D)** <span class="struck">Friday I’m in</span> **(A)** <span class="struck">love</span> **(D)**  

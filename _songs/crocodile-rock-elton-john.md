@@ -5,10 +5,10 @@ artist: "Elton John"
 difficulty: Medium
 ---
 <span class="label">Intro:</span>  
-**(G)** I remember when rock was **(G)** young  
-Me and **(Bm)** Suzie had so much **(Bm)** fun  
-Holding **(C)** hands and skimming **(C)** stones  
-Had an **(D)** old gold Chevy and a **(D)** place of my own  
+**(G)** <span class="struck">I remember when rock was</span> **(G)** <span class="struck">young</span>  
+<span class="struck">Me and</span> **(Bm)** <span class="struck">Suzie had so much</span> **(Bm)** <span class="struck">fun</span>  
+<span class="struck">Holding</span> **(C)** <span class="struck">hands and skimming</span> **(C)** <span class="struck">stones</span>  
+<span class="struck">Had an</span> **(D)** <span class="struck">old gold Chevy and a</span> **(D)** <span class="struck">place of my own</span>  
 
 **(G)** I remember when rock was **(G)** young  
 Me and **(Bm)** Suzie had so much **(Bm)** fun  

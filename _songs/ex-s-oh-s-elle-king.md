@@ -5,8 +5,8 @@ artist: "Elle King"
 difficulty: Hard
 ---
 <span class="label">Intro:</span>  
-Well, **(Em/)** I had me a **(B/)** boy, turned him **(Em/)** into a **(B/)** man  
-I **(Em/)** showed him all the **(B/)** things that he **(Em/)** didn't under-**(B/)**-stand  
+<span class="struck">Well,</span> **(Em/)** <span class="struck">I had me a</span> **(B/)** <span class="struck">boy, turned him</span> **(Em/)** <span class="struck">into a</span> **(B/)** <span class="struck">man</span>  
+<span class="struck">I</span> **(Em/)** <span class="struck">showed him all the</span> **(B/)** <span class="struck">things that he</span> **(Em/)** <span class="struck">didn't under-</span>**(B/)**<span class="struck">-stand</span>  
 
 Well, **(Em/)** I had me a **(B/)** boy, turned him **(Em/)** into a **(B/)** man  
 I **(Em/)** showed him all the **(B/)** things that he **(Em/)** didn't under-**(B/)**-stand  

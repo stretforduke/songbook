@@ -5,9 +5,9 @@ artist: "The Beatles"
 difficulty: Hard
 ---
 <span class="label">Intro:</span>  
-**(A)** Lady Ma-**(D)**-donna, **(A)** children at your **(D)** feet  
-**(A)** Wonder how you **(D)** manage  
-To **(<u>F</u>)** make **(<u>G</u>)** ends **(A)** meet?  
+**(A)** <span class="struck">Lady Ma-</span>**(D)**<span class="struck">-donna,</span> **(A)** <span class="struck">children at your</span> **(D)** <span class="struck">feet</span>  
+**(A)** <span class="struck">Wonder how you</span> **(D)** <span class="struck">manage</span>  
+<span class="struck">To</span> **(<u>F</u>)** <span class="struck">make</span> **(<u>G</u>)** <span class="struck">ends</span> **(A)** <span class="struck">meet?</span>  
 
 **(A)** Lady Ma-**(D)**-donna, **(A)** children at your **(D)** feet  
 **(A)** Wonder how you **(D)** manage  

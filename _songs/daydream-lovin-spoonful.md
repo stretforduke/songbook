@@ -27,10 +27,10 @@ difficulty: Medium
 **(D7)** A pie in the face for being a **(G7)** sleepin’ bull dog  
 
 <span class="label">Instrumental: [whistle or kazoo]</span>  
-**(C)** What a day for a **(A7)** daydream  
-**(Dm)** What a day for a **(G7)** daydreamin’ boy  
-**(C)** And I’m lost in a **(A7)** daydream  
-**(Dm)** Dreaming ‘bout my **(G7)** bundle of joy  
+**(C)** <span class="struck">What a day for a</span> **(A7)** <span class="struck">daydream</span>  
+**(Dm)** <span class="struck">What a day for a</span> **(G7)** <span class="struck">daydreamin’ boy</span>  
+**(C)** <span class="struck">And I’m lost in a</span> **(A7)** <span class="struck">daydream</span>  
+**(Dm)** <span class="struck">Dreaming ‘bout my</span> **(G7)** <span class="struck">bundle of joy</span>  
 **(F)** And you can be **(D7)** sure that if you’re **(C)** feeling **(A7)** right  
 **(F)** A daydream will **(D7)** last along **(C)** into the **(A7)** night  
 **(F)** Tomorrow at **(D7)** breakfast you may **(C)** prick up your **(A7)** ears  

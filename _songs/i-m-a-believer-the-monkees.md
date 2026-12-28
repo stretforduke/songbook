@@ -31,8 +31,8 @@ I couldn't **(F)** leave her If I **(D)** tried **(D)**
 **(C)** When I needed **(G)** sunshine I got **(D)** rain **(<u>D</u>)**  
 <span class="label">Chorus</span>  
 
-**(G)** I thought love was **(D)** only true in **(G)** fairy tales **(G)**  
-**(G)** Meant for someone **(D)** else but not for **(G)** me **(G)**  
+**(G)** <span class="struck">I thought love was</span> **(D)** <span class="struck">only true in </span>**(G)** <span class="struck">fairy tales</span> **(G)**  
+**(G)** <span class="struck">Meant for someone</span> **(D)** <span class="struck">else but not for </span>**(G)** <span class="struck">me</span> **(G)**  
 **(C)** Love was out to **(G)** get me **(C)**  
 That's the way it **(G)** seemed   
 **(C)** Disappointment **(G)** haunted all my **(D)** dreams **(<u>D</u>)**  

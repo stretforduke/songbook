@@ -5,10 +5,10 @@ artist: "Robert Palmer"
 difficulty: Medium
 ---
 <span class="label">Intro: 2-3-4-1-2</span>  
-**(<u>A</u>)** The **(<u>A</u>)** lights are **(A)** on, but you’re not **(A)** home  
-Your **(G)** mind is not your **(G)** own  
-Your heart **(D)** sweats, your body **(D)** shakes  
-Another **(A)** kiss is what it **(A)** takes  
+**(<u>A</u>)** <span class="struck">The</span> **(<u>A</u>)** <span class="struck">lights are</span> **(A)** <span class="struck">on, but you’re not</span> **(A)** <span class="struck">home</span>  
+<span class="struck">Your</span> **(G)** <span class="struck">mind is not your</span> **(G)** <span class="struck">own</span>  
+<span class="struck">Your heart</span> **(D)** <span class="struck">sweats, your body</span> **(D)** <span class="struck">shakes</span>  
+<span class="struck">Another</span> **(A)** <span class="struck">kiss is what it</span> **(A)** <span class="struck">takes</span>  
 
 The **(A)** lights are **(A)** on, but you’re not **(A)** home   
 Your **(G)** mind is not your **(G)** own  
@@ -47,10 +47,10 @@ You **(G)** might as well face it, you're a-**(G)**<span class="em">-</span>ddic
 You **(D)** might as well face it, you're a-**(D)**<span class="em">-</span>ddicted to love  
 You **(A)** might as well face it, you're a-**(A)**<span class="em">-</span>ddicted to love  
 
-**(<u>A</u>)** The **(<u>A</u>)** lights are **(A)** on, but you’re not **(A)** home,   
-Your **(G)** mind is not your **(G)** own  
-Your heart **(D)** sweats, your body **(D)** shakes  
-Another **(A)** kiss is what it **(A)** takes  
+**(<u>A</u>)** <span class="struck">The</span> **(<u>A</u>)** <span class="struck">lights are</span> **(A)** <span class="struck">on, but you’re not</span> **(A)** <span class="struck">home,</span>   
+<span class="struck">Your</span> **(G)** <span class="struck">mind is not your</span> **(G)** <span class="struck">own</span>  
+<span class="struck">Your heart</span> **(D)** <span class="struck">sweats, your body</span> **(D)** <span class="struck">shakes</span>  
+<span class="struck">Another</span> **(A)** <span class="struck">kiss is what it</span> **(A)** <span class="struck">takes</span>  
 
 The **(A)** lights are **(A)** on, but you’re not **(A)** home  
 Your **(G)** mind is not your **(G)** own  

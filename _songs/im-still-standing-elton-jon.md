@@ -38,11 +38,11 @@ You'd be a **(G)** clown by now
 <span class="label">Chorus</span>  
 
 <span class="label">Instrumental: [join in on kazoo]</span>  
-**(G)** You could never know **(C)** what it's like  
-Your **(D)** blood, like winter, freezes **(G)** just like ice  
-And there's a **(Em)** cold, lonely light that **(C)** shines from **(D)** you  
-You'll **(Em)** wind up like the wreck you **(C)** hide  
-Behind that **(G)** mask you use **(G)**  
+**(G)** <span class="struck">You could never know</span> **(C)** <span class="struck">what it's like</span>  
+<span class="struck">Your</span> **(D)** <span class="struck">blood, like winter, freezes</span> **(G)** <span class="struck">just like ice</span>  
+<span class="struck">And there's a</span> **(Em)** <span class="struck">cold, lonely light that</span> **(C)** <span class="struck">shines from</span> **(D)** <span class="struck">you</span>  
+<span class="struck">You'll</span> **(Em)** <span class="struck">wind up like the wreck you</span> **(C)** <span class="struck">hide </span>  
+<span class="struck">Behind that</span> **(G)** <span class="struck">mask you use</span> **(G)**  
 
 <span class="label">Chorus</span>  
 

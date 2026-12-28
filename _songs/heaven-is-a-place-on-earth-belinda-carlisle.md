@@ -15,11 +15,11 @@ They **(F#m/)** say in **(D/)** Heaven **(E/)** love comes **(F#m/)** first
 
 
 <span class="label">Instrumental: [join in on kazoo]</span>  
-Ooh, **(D/)** baby, do you **(E/)** know what that's **(F#m/)** worth?  
-**(A/)** Ooh, **(D/)** Heaven is a **(E/)** place on **(F#m/)** Earth  
-They **(F#m/)** say in **(D/)** Heaven **(E/)** love comes **(F#m/)** first  
-**(A/)** We'll make **(D/)** Heaven a **(E/)** place on **(F#m/)** Earth  
-**(A/)** Ooh, **(D/)** Heaven is a **(E/)** place on **(F#m)** Earth **(F#m)**  
+<span class="struck">Ooh,</span> **(D/)** <span class="struck">baby, do you</span> **(E/)** <span class="struck">know what that's</span> **(F#m/)** <span class="struck">worth?</span>  
+**(A/)** <span class="struck">Ooh,</span> **(D/)** <span class="struck">Heaven is a</span> **(E/)** <span class="struck">place on</span> **(F#m/)** <span class="struck">Earth</span>  
+<span class="struck">They</span> **(F#m/)** <span class="struck">say in</span> **(D/)** <span class="struck">Heaven</span> **(E/)** <span class="struck">love comes</span> **(F#m/)** <span class="struck">first</span>  
+**(A/)** <span class="struck">We'll make</span> **(D/)** <span class="struck">Heaven a</span> **(E/)** <span class="struck">place on</span> **(F#m/)** <span class="struck">Earth</span>  
+**(A/)** <span class="struck">Ooh,</span> **(D/)** <span class="struck">Heaven is a</span> **(E/)** <span class="struck">place on</span> **(F#m)** <span class="struck">Earth</span> **(F#m)**  
 
 When the **(A)** night falls **(E)** down, I **(D)** wait for you, and you **(E)** come around  
 And the **(A)** world's a-**(E)**-live  
@@ -55,11 +55,11 @@ They **(F#m/)** say in **(D/)** Heaven **(E/)** love comes **(F#m/)** first
 But I'm **(Am/)** not a-**(Bm/)**-fraid **(C/)** any-**(D/)**-more  
 
 <span class="label">Instrumental: [join in on kazoo]</span>  
-**(F#m/)** Ooh, **(D/)** baby, do you **(E/)** know what that's **(F#m/)** worth?  
-**(A/)** Ooh, **(D/)** Heaven is a **(E/)** place on **(F#m/)** Earth  
-They **(F#m/)** say in **(D/)** Heaven **(E/)** love comes **(F#m/)** first  
-**(A/)** We'll make **(D/)** Heaven a **(E/)** place on **(F#m/)** Earth  
-**(A/)** Ooh, **(D/)** Heaven is a **(E/)** place on  
+**(F#m/)** <span class="struck">Ooh,</span> **(D/)** <span class="struck">baby, do you</span> **(E/)** <span class="struck">know what that's</span> **(F#m/)** <span class="struck">worth?</span>  
+**(A/)** <span class="struck">Ooh,</span> **(D/)** <span class="struck">Heaven is a</span> **(E/)** <span class="struck">place on</span> **(F#m/)** <span class="struck">Earth</span>  
+<span class="struck">They</span> **(F#m/)** <span class="struck">say in</span> **(D/)** <span class="struck">Heaven</span> **(E/)** <span class="struck">love comes</span> **(F#m/)** <span class="struck">first</span>  
+**(A/)** <span class="struck">We'll make</span> **(D/)** <span class="struck">Heaven a</span> **(E/)** <span class="struck">place on</span> **(F#m/)** <span class="struck">Earth</span>  
+**(A/)** <span class="struck">Ooh,</span> **(D/)** <span class="struck">Heaven is a</span> **(E/)** <span class="struck">place on</span>  
 
 <span class="label">Chorus</span>  
 

@@ -5,10 +5,10 @@ artist: "Simon and Garfunkel"
 difficulty: Medium
 ---
 <span class="label">Intro:</span>  
-We'd **(E7)** like to know a little bit about you for our files  
-**(A7)** We'd like to help you learn to help yourself  
-**(D)** Look around you **(G)** all you see are **(C)** sympathectic **(Am)** eyes  
-**(E7)** Stroll around the grounds un-**(D)**-til you feel at home  
+<span class="struck">We'd</span> **(E7)** <span class="struck">like to know a little bit about you for our files</span>  
+**(A7)** <span class="struck">We'd like to help you learn to help yourself</span>  
+**(D)** <span class="struck">Look around you</span> **(G)** <span class="struck">all you see are</span> **(C)** <span class="struck">sympathectic</span> **(Am)** <span class="struck">eyes</span>  
+**(E7)** <span class="struck">Stroll around the grounds un-</span>**(D)**<span class="struck">-til you feel at home</span>  
 
 And here's to **(G)** you, Mrs **(Em)** Robinson  
 **(G)** Jesus loves you **(Em)** more than you will **(C)** know **(Am7)**  

@@ -5,8 +5,8 @@ artist: "Lindisfarne"
 difficulty: Hard
 ---
 <span class="label">Intro:</span>  
-**(G)** Hey Mister **(D)** Dream-Seller, **(Em)** where have you **(D)** been  
-Tell me, **(C)** Have you **(D)** dreams I can **(G)** see? **(G)**  
+**(G)** <span class="struck">Hey Mister</span> **(D)** <span class="struck">Dream-Seller,</span> **(Em)** <span class="struck">where have you</span> **(D)** <span class="struck">been</span>  
+<span class="struck">Tell me,</span> **(C)** <span class="struck">Have you</span> **(D)** <span class="struck">dreams I can</span> **(G)** <span class="struck">see?</span> **(G)**  
 
 **(G)** Hey Mister **(D)** Dream-Seller, **(Em)** where have you **(D)** been  
 Tell me, **(C)** Have you **(D)** dreams I can **(G)** see? **(D)**  

@@ -35,9 +35,9 @@ You just **(Am)** keep **(G)** me hanging **(F)** on
 You just **(Am)** keep **(G)** me hanging **(F)** on  
 
 <span class="label">Instrumental: [join in on kazoo]</span>  
-You just **(Am)** keep **(G)** me hanging **(F)** on  
-You just **(Am)** keep **(G)** me hanging **(F)** on  
-You just **(Am)** keep **(G)** me hanging **(F)** on  
+<span class="struck">You just</span> **(Am)** <span class="struck">keep</span> **(G)** <span class="struck">me hanging</span> **(F)** <span class="struck">on</span>  
+<span class="struck">You just</span> **(Am)** <span class="struck">keep</span> **(G)** <span class="struck">me hanging</span> **(F)** <span class="struck">on</span>  
+<span class="struck">You just</span> **(Am)** <span class="struck">keep</span> **(G)** <span class="struck">me hanging</span> **(F)** <span class="struck">on</span>  
 
 **(Em)** You’re going to **(Bb)** reap, just what you **(F)** sow **(C)**  
 **(Em)** You’re going to **(Bb)** reap, just what you **(F)** sow **(C)**  
@@ -45,5 +45,5 @@ You just **(Am)** keep **(G)** me hanging **(F)** on
 **(Em)** You’re going to **(Bb)** reap, just what you **(F)** sow **(C)**  
 
 <span class="label">Outro:</span>  
-**(Em)** You’re going to **(Bb)** reap, just what you **(F)** sow **(C)**  
-**(Em)** You’re going to **(Bb)** reap, just what you **(F)** sow **(C)**  
+**(Em)** <span class="struck">You’re going to</span> **(Bb)** <span class="struck">reap, just what you</span> **(F)** <span class="struck">sow</span> **(C)**  
+**(Em)** <span class="struck">You’re going to</span> **(Bb)** <span class="struck">reap, just what you</span> **(F)** <span class="struck">sow</span> **(C)**  
