@@ -1,0 +1,13 @@
+title: Stretford Uke Songbook
+description: Free weekly ukulele jam – songbook
+# For GitHub Pages project sites set baseurl to "/<repo-name>"
+baseurl: ""
+url: ""
+collections:
+  songs:
+    output: true
+    permalink: /songs/:name/
+defaults:
+  - scope: {path: "", type: songs}
+    values: {layout: song}
+exclude: [Gemfile, Gemfile.lock, README.md, CLAUDE.md, tools, source, vendor, node_modules]

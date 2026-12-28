@@ -1,0 +1,11 @@
+_site/
+.jekyll-cache/
+.sass-cache/
+Gemfile.lock
+.bundle/
+vendor/
+source/
+.DS_Store
+CLAUDE.md
+conversion-log.md
+convert.py

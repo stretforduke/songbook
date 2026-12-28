@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 92" role="img" aria-label="Gmaj7 ukulele chord">
+<text x="32.0" y="14" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-weight="700" font-size="13" fill="#222">Gmaj7</text>
+<rect x="12" y="24" width="39" height="2" fill="#222"/>
+<line x1="12" y1="26" x2="51" y2="26" stroke="#222" stroke-width="1"/>
+<line x1="12" y1="39" x2="51" y2="39" stroke="#222" stroke-width="1"/>
+<line x1="12" y1="52" x2="51" y2="52" stroke="#222" stroke-width="1"/>
+<line x1="12" y1="65" x2="51" y2="65" stroke="#222" stroke-width="1"/>
+<line x1="12" y1="78" x2="51" y2="78" stroke="#222" stroke-width="1"/>
+<line x1="12" y1="91" x2="51" y2="91" stroke="#222" stroke-width="1"/>
+<line x1="12" y1="26" x2="12" y2="91" stroke="#222" stroke-width="1"/>
+<line x1="25" y1="26" x2="25" y2="91" stroke="#222" stroke-width="1"/>
+<line x1="38" y1="26" x2="38" y2="91" stroke="#222" stroke-width="1"/>
+<line x1="51" y1="26" x2="51" y2="91" stroke="#222" stroke-width="1"/>
+<circle cx="12" cy="21" r="3" fill="none" stroke="#222"/>
+<circle cx="25" cy="45.5" r="4.6" fill="#222"/>
+<circle cx="38" cy="45.5" r="4.6" fill="#222"/>
+<circle cx="51" cy="45.5" r="4.6" fill="#222"/>
+</svg>

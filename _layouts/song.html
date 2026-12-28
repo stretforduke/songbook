@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+{% include head.html %}
+<body class="song-view">
+{% assign sorted = site.songs | sort: "number" %}
+{% for s in sorted %}{% if s.url == page.url %}{% assign i = forloop.index0 %}{% endif %}{% endfor %}
+{% assign prev_i = i | minus: 1 %}{% assign next_i = i | plus: 1 %}
+<header class="song-bar">
+  <a class="home" href="{{ '/' | relative_url }}" aria-label="All songs"><img src="{{ '/assets/brand/favicon-64.png' | relative_url }}" alt="" width="44" height="44"></a>
+  <h1><span class="num">{{ page.number }}</span> {{ page.title }} <span class="by">– {{ page.artist }}</span> <span class="badge {{ page.difficulty | downcase }}">{{ page.difficulty }}</span></h1>
+  <a class="help" href="{{ '/instructions/' | relative_url }}">Instructions</a>
+  <form class="jump" action="{{ '/' | relative_url }}" role="search">
+    <input name="q" type="text" inputmode="numeric" pattern="[0-9]*" enterkeyhint="go" placeholder="No." aria-label="Go to song number">
+    <button>Go</button>
+  </form>
+  <nav class="turn">
+    {% if i > 0 %}{% assign p = sorted[prev_i] %}<a href="{{ p.url | relative_url }}" aria-label="Previous: {{ p.title }}">‹</a>{% endif %}
+    {% if next_i < sorted.size %}{% assign n = sorted[next_i] %}<a href="{{ n.url | relative_url }}" aria-label="Next: {{ n.title }}">›</a>{% endif %}
+  </nav>
+</header>
+{% capture boxes %}{% for c in page.chords %}{% assign f = c | replace: "#", "sharp" | replace: "*", "star" | replace: "+", "plus" %}<img src="{{ '/assets/chords/' | append: f | append: '.svg' | relative_url }}" alt="{{ c | split: "~" | first }}" width="64" height="92">{% endfor %}{% endcapture %}
+<main class="sheet">
+  <div class="flow" id="flow">
+    <div class="song">{{ content }}</div>
+    <div class="chords-end" aria-label="Chords used in this song">{{ boxes }}</div>
+  </div>
+  <aside class="chords-side" aria-label="Chords used in this song">{{ boxes }}</aside>
+</main>
+<script src="{{ '/assets/js/fit.js' | relative_url }}"></script>
+</body>
+</html>

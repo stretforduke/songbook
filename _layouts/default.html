@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+{% include head.html %}
+<body>
+<header class="site-header">
+  <a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/assets/brand/favicon-64.png' | relative_url }}" alt="" width="40" height="40">{{ site.title }}</a>
+  <nav>
+    <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Songs</a>
+    <a href="{{ '/chords/' | relative_url }}"{% if page.url == '/chords/' %} aria-current="page"{% endif %}>Chords</a>
+    <a href="{{ '/instructions/' | relative_url }}"{% if page.url == '/instructions/' %} aria-current="page"{% endif %}>Instructions</a>
+  </nav>
+</header>
+<main>{{ content }}</main>
+<footer class="site-footer">Stretford Uke · free weekly ukulele jam · <a href="https://stretforduke.wordpress.com">stretforduke.wordpress.com</a></footer>
+</body>
+</html>
