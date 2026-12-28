@@ -1,12 +1,13 @@
 // Player screen: the songbook in a frame, turned to whatever the leader has chosen.
 // The frame keeps the connection (and the screen) alive while songs change.
 import { watchSong, watchConnection } from './live-db.js';
+import keepAwake from './awake.js';
 
 const root = document.getElementById('live'), frame = document.getElementById('frame'),
       wait = document.getElementById('wait'), follow = document.getElementById('follow'),
       offline = document.getElementById('offline'), awake = document.getElementById('awake');
 const base = root.dataset.base;                       // "/songbook"
-let leader = null, browsing = false, lock = null;
+let leader = null, browsing = false;
 
 const path = slug => `${base}/songs/${slug}/`;
 const current = () => { try { return frame.contentWindow.location.pathname; } catch (e) { return ''; } };
@@ -44,16 +45,4 @@ document.getElementById('browse').addEventListener('click', () => {
   browsing = true; show(base + '/'); update();
 });
 
-// Stop the iPad going to sleep mid-song
-async function keepAwake() {
-  if (!('wakeLock' in navigator) || document.visibilityState !== 'visible') return;
-  try {
-    lock = await navigator.wakeLock.request('screen');
-    awake.hidden = true;
-    lock.addEventListener('release', () => { lock = null; });
-  } catch (e) { awake.hidden = false; }          // some browsers want a tap first
-}
-awake.addEventListener('click', keepAwake);
-wait.addEventListener('click', keepAwake);
-document.addEventListener('visibilitychange', () => { if (!lock) keepAwake(); });
-keepAwake();
+keepAwake(awake);
