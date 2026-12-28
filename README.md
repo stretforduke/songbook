@@ -11,6 +11,11 @@ Jekyll site for the Stretford Uke songbook, made for GitHub Pages. It has all 36
 ## Editing
 Songs are edited here on GitHub. See [EDITING.md](EDITING.md), which also explains how to publish new PDFs.
 
+## Leading a jam
+- Players open [`/live/`](https://stretforduke.github.io/songbook/live/) (the QR code is on the leader page) and their screens follow the leader.
+- Leaders open [`/lead/`](https://stretforduke.github.io/songbook/lead/), sign in with Google and pick a song.
+- The current song is held in a Firebase Realtime Database (project `stretford-uke-songbook`). Who can lead is set by the email addresses in its **Rules** tab, not in this repository.
+
 ## How publishing works
 - Every change to `main` rebuilds the website (`.github/workflows/site.yml`). Pages is set to deploy from GitHub Actions.
 - **Actions → Publish songbook PDFs → Run workflow** builds both PDFs, publishes them as a [release](https://github.com/stretforduke/songbook/releases) and updates the home page links (`.github/workflows/pdf.yml`).

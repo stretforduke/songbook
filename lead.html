@@ -1,0 +1,29 @@
+---
+layout: default
+title: Lead the jam
+permalink: /lead/
+---
+<h1>Lead the jam</h1>
+<p><button id="signin" class="btn">Sign in with Google</button>
+  <span id="who"></span> <button id="signout" class="btn" hidden>Sign out</button></p>
+<p id="note" role="alert"></p>
+<p id="offline" hidden>Reconnecting…</p>
+<div id="controls" hidden>
+  <div class="now">
+    <p>On screen: <strong id="now">…</strong></p>
+    <button id="prev" class="btn">‹ Previous</button>
+    <button id="next" class="btn">Next ›</button>
+    <button id="clear" class="btn">Clear screens</button>
+  </div>
+  <input id="q" type="search" placeholder="Song number, title or artist…" aria-label="Search songs">
+  {% assign sorted = site.songs | sort: "number" %}
+  <ul class="song-list lead-list" id="list">
+  {% for s in sorted %}<li data-slug="{{ s.slug }}" data-n="{{ s.number }}" data-text="{{ s.title | downcase | escape }} {{ s.artist | downcase | escape }}" data-label="{{ s.number }}. {{ s.title | escape }} – {{ s.artist | escape }}"><button><span class="num">{{ s.number }}</span> <strong>{{ s.title }}</strong> <span class="artist">{{ s.artist }}</span></button></li>
+  {% endfor %}</ul>
+</div>
+<details class="join">
+  <summary>QR code for players</summary>
+  <img src="{{ '/assets/brand/join-qr.png' | relative_url }}" alt="QR code for the join page" width="300" height="300">
+  <p>stretforduke.github.io{{ site.baseurl }}/live/</p>
+</details>
+<script type="module" src="{{ '/assets/js/lead.js' | relative_url }}"></script>

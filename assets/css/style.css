@@ -71,3 +71,25 @@ body.fit{height:100vh;height:100dvh;display:flex;flex-direction:column;overflow:
 .riff th,.riff td{border:1px solid #999;padding:.1em 0;text-align:center;overflow-wrap:anywhere;line-height:1.3}
 .riff th{width:12%;text-align:left;padding-left:.2em}
 .riff strong{font-size:.8em;letter-spacing:-.03em}
+
+/* Live jam: player screen */
+[hidden]{display:none!important}
+body.live{height:100vh;height:100dvh;overflow:hidden}
+.live iframe{display:block;width:100%;height:100%;border:0}
+#wait{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1rem;text-align:center;padding:1rem}
+#wait img{max-width:60%;height:auto}
+.live-tools{position:fixed;right:.8rem;bottom:.8rem;display:flex;gap:.5rem;align-items:center}
+.live-tools button,#wait button,.btn{font:inherit;min-height:44px;padding:0 1rem;border:1px solid #000;border-radius:999px;background:#fff;color:#000;cursor:pointer}
+.live-tools #follow{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:700}
+.live-tools span,#offline{background:#fff0c9;border-radius:6px;padding:.3rem .7rem}
+/* Live jam: leader screen */
+.btn:disabled{opacity:.4}
+.now{position:sticky;top:0;background:#fff;padding:.3rem 0 .6rem;border-bottom:2px solid #000}
+.now p{margin:.3rem 0}
+#q{width:100%;margin:.7rem 0}
+.lead-list button{font:inherit;text-align:left;width:100%;min-height:44px;background:none;border:0;cursor:pointer;color:var(--ink)}
+.lead-list li{padding:0}
+.lead-list li.on{background:#fff0c9}
+#note{color:var(--accent);font-weight:700}
+.join{margin-top:2rem}
+.join img{display:block;max-width:100%;height:auto;image-rendering:pixelated}

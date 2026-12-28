@@ -1,0 +1,22 @@
+---
+title: Join the jam
+permalink: /live/
+---
+<!DOCTYPE html>
+<html lang="en">
+{% include head.html %}
+<body class="live" id="live" data-base="{{ site.baseurl }}">
+  <div id="wait">
+    <img src="{{ '/assets/brand/logo.png' | relative_url }}" alt="Stretford Uke" width="260" height="260">
+    <p>Waiting for the leader to pick a song…</p>
+    <button id="browse">Browse the songbook</button>
+  </div>
+  <iframe id="frame" title="Song" src="about:blank" hidden></iframe>
+  <div class="live-tools">
+    <span id="offline" hidden>Reconnecting…</span>
+    <button id="awake" hidden>Keep screen on</button>
+    <button id="follow" hidden>Follow the leader</button>
+  </div>
+  <script type="module" src="{{ '/assets/js/live.js' | relative_url }}"></script>
+</body>
+</html>

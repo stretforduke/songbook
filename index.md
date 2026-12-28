@@ -4,6 +4,7 @@ title: Songs
 ---
 <img class="logo" src="{{ '/assets/brand/logo.png' | relative_url }}" alt="Stretford Uke" width="220" height="220">
 <h1>Songs</h1>
+<p><a href="{{ '/live/' | relative_url }}">Join the jam</a>: follow along on your own screen.</p>
 <p class="download">Download the songbook, {{ site.data.pdf.edition }} (PDF):
   <a href="{{ site.data.pdf.landscape }}" download>landscape</a> ·
   <a href="{{ site.data.pdf.portrait }}" download>portrait</a></p>
