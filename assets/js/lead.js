@@ -1,11 +1,19 @@
 // Leader screen: sign in, then tap a song to put it on everyone's screen.
-import { watchSong, watchConnection, showSong, leaderAuth } from './live-db.js';
+import { watchSong, watchConnection, showSong, sending, serverNow, watchPlays, recordPlay, leaderAuth } from './live-db.js';
+import songFrame from './frame.js';
 import keepAwake from './awake.js';
 
+window.started = true;
 const $ = id => document.getElementById(id);
-const items = [...document.querySelectorAll('#list li')];
-const frame = $('frame'), picker = $('picker'), base = document.body.dataset.base;
-let now = null, user = null, picking = true;
+const list = $('list');
+const items = [...list.children];                      // always in song number order
+const bySlug = new Map(items.map(li => [li.dataset.slug, li]));
+const frame = $('frame'), picker = $('picker'), stage = $('stage'), base = document.body.dataset.base;
+const PLAYED_AFTER = 60000;       // a song counts once it has been up this long, so skipping past does not
+const TONIGHT = 12 * 60 * 60 * 1000;
+let now = null, user = null, picking = true, plays = null, stopPlays = null, choice = null;
+
+function note(text) { $('note').textContent = text || ''; }
 
 // The song list covers the leader's own view of the song; it is open whenever there is no song
 function layout() {
@@ -14,42 +22,111 @@ function layout() {
   $('songs').textContent = open && now && user ? 'Back to song' : 'Songs';
   $('songs').disabled = !now || !user;
 }
-function mirror() {
-  const url = now ? `${base}/songs/${now}/` : 'about:blank';
-  if (frame.contentWindow.location.href !== new URL(url, location).href) frame.contentWindow.location.replace(url);
-}
-// The song's own arrows and number box would move only this screen, so hide them
-frame.addEventListener('load', () => {
-  const body = frame.contentDocument && frame.contentDocument.body;
-  if (!body || !body.classList.contains('song-view')) return;
-  body.classList.add('led');
+
+// ---- The leader's own view of the song ----
+function loading(on) { stage.classList.toggle('loading', on); }
+const loader = songFrame(frame, doc => {
+  doc.body.classList.add('led');     // the song's own arrows would move only this screen
   frame.contentWindow.dispatchEvent(new Event('resize'));
+  setTimeout(() => loading(false), 150);
 });
-$('songs').addEventListener('click', () => { picking = !picking; layout(); });
+let mirrored = null;
+function mirror() {
+  if (now === mirrored) return;
+  mirrored = now;
+  loading(!!now);
+  if (now) loader.show(`${base}/songs/${now}/`);
+  else { loader.stop(); frame.contentWindow.location.replace('about:blank'); }
+}
 keepAwake($('awake'));
 
-function note(text) { $('note').textContent = text || ''; }
+// ---- Choosing songs ----
 function send(slug) {
   if (!user) return note('Sign in first.');
   note('');
+  $('dice').hidden = true;
   picking = !slug; layout();
-  showSong(slug).catch(e => note(/denied/i.test(e.message)
-    ? `${user.email} is not allowed to lead.` : 'Could not change the song: ' + e.message));
+  if (slug && slug === now) return;
+  showSong(slug, () => note('Not sent yet: players will get it when the connection returns.'))
+    .then(() => note(''))
+    .catch(e => note(/denied/i.test(e.message)
+      ? `${user.email} is not allowed to lead.` : 'Could not change the song: ' + e.message));
 }
 const index = () => items.findIndex(li => li.dataset.slug === now);
 
-watchSong(slug => {
+// ---- Play log ----
+let shown = null, timer;
+function logPlay(p) {
+  if (!user || !plays || plays[p.at]) return;
+  recordPlay(p.song, p.at).catch(() => {});   // the other leader may have logged it already
+}
+function schedule(delay) {
+  clearTimeout(timer);
+  if (!shown) return;
+  if (delay === undefined) delay = Math.max(0, PLAYED_AFTER - (serverNow() - shown.at));
+  timer = setTimeout(() => { if (sending()) schedule(5000); else logPlay(shown); }, delay);
+}
+function track(song, at) {
+  const next = song ? { song, at } : null;
+  // our own change comes back a moment later with the database's exact time
+  const same = shown && next && shown.song === song && Math.abs(at - shown.at) < 10000;
+  if (shown && !same && (next ? next.at : serverNow()) - shown.at >= PLAYED_AFTER) logPlay(shown);
+  shown = next;
+  schedule();
+}
+
+function counts() {
+  const tally = new Map();
+  for (const p of Object.values(plays || {})) {
+    const t = tally.get(p.song) || { n: 0, last: 0 };
+    t.n++; t.last = Math.max(t.last, p.at);
+    tally.set(p.song, t);
+  }
+  return tally;
+}
+function arrange() {
+  const tally = counts(), n = li => (tally.get(li.dataset.slug) || { n: 0 }).n, by = $('sort').value;
+  for (const li of items) {
+    const t = tally.get(li.dataset.slug);
+    li.querySelector('.count').textContent = t
+      ? `${t.n}× · last ${new Date(t.last).toLocaleDateString('en-GB', { day: 'numeric', month: 'short' })}` : '';
+  }
+  const sorted = [...items];
+  if (by === 'most') sorted.sort((a, b) => n(b) - n(a));
+  if (by === 'least') sorted.sort((a, b) => n(a) - n(b));
+  list.append(...sorted);
+}
+$('sort').addEventListener('change', arrange);
+
+// ---- Random song: suggested to the leader first, so it can be re-rolled ----
+function suggest() {
+  const recent = new Set(Object.values(plays || {}).filter(p => serverNow() - p.at < TONIGHT).map(p => p.song));
+  const others = items.filter(li => li.dataset.slug !== now && li !== choice);
+  const fresh = others.filter(li => !recent.has(li.dataset.slug));
+  const pool = fresh.length ? fresh : others;
+  choice = pool[Math.floor(Math.random() * pool.length)];
+  $('pick').textContent = choice.dataset.label;
+  $('level').textContent = choice.dataset.level;
+  $('dice').hidden = false;
+}
+$('random').addEventListener('click', suggest);
+$('again').addEventListener('click', suggest);
+$('take').addEventListener('click', () => send(choice.dataset.slug));
+$('nope').addEventListener('click', () => { $('dice').hidden = true; });
+
+watchSong((slug, at) => {
   if (slug !== now) picking = !slug;
   now = slug;
-  mirror(); layout();
+  mirror(); layout(); track(slug, at);
   const i = index();
   items.forEach((li, n) => li.classList.toggle('on', n === i));
-  $('now').textContent = i < 0 ? 'Nothing: players see the waiting screen' : items[i].dataset.label;
+  $('now').textContent = i < 0 ? 'Nothing: players see the waiting screen' : bySlug.get(slug).dataset.label;
   $('prev').disabled = i <= 0;
   $('next').disabled = i < 0 || i >= items.length - 1;
 }, () => note('Cannot read the current song. Check the database rules.'));
 watchConnection(ok => { $('offline').hidden = ok; });
 
+$('songs').addEventListener('click', () => { picking = !picking; layout(); });
 items.forEach(li => li.querySelector('button').addEventListener('click', () => send(li.dataset.slug)));
 $('prev').addEventListener('click', () => send(items[index() - 1].dataset.slug));
 $('next').addEventListener('click', () => send(items[index() + 1].dataset.slug));
@@ -64,8 +141,8 @@ $('q').addEventListener('input', () => {
 $('q').addEventListener('keydown', e => {          // number, then Enter, shows it
   if (e.key !== 'Enter') return;
   e.preventDefault();
-  const shown = items.filter(li => !li.hidden);
-  if ($('q').value.trim() && shown.length) { send(shown[0].dataset.slug); $('q').select(); }
+  const first = [...list.children].find(li => !li.hidden);
+  if ($('q').value.trim() && first) { send(first.dataset.slug); $('q').select(); }
 });
 
 leaderAuth().then(auth => {
@@ -73,7 +150,12 @@ leaderAuth().then(auth => {
     user = u;
     $('who').textContent = u ? `Signed in as ${u.email}` : '';
     $('signin').hidden = !!u; $('signout').hidden = !u; $('controls').hidden = !u;
-    for (const id of ['prev', 'next', 'clear']) $(id).hidden = !u;
+    for (const id of ['prev', 'next', 'random', 'clear']) $(id).hidden = !u;
+    if (stopPlays) { stopPlays(); stopPlays = null; }
+    plays = null;
+    if (u) stopPlays = watchPlays(p => { plays = p; arrange(); schedule(); },
+      () => note(`No play log: check ${u.email} is a leader and the database rules include "plays".`));
+    else { $('dice').hidden = true; arrange(); }
     layout();
   });
   $('signin').addEventListener('click', () => auth.signIn().catch(e => note('Sign-in failed: ' + e.code)));

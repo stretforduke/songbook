@@ -1,0 +1,22 @@
+{
+  "rules": {
+    "live": {
+      ".read": true,
+      ".write": "auth != null && auth.token.email_verified === true && (auth.token.email === 'FIRST@gmail.com' || auth.token.email === 'SECOND@gmail.com')",
+      ".validate": "newData.hasChildren(['song', 'at'])",
+      "song": { ".validate": "newData.isString() && newData.val().length < 200" },
+      "at": { ".validate": "newData.val() === now" },
+      "$other": { ".validate": false }
+    },
+    "plays": {
+      ".read": "auth != null && auth.token.email_verified === true && (auth.token.email === 'FIRST@gmail.com' || auth.token.email === 'SECOND@gmail.com')",
+      "$play": {
+        ".write": "auth != null && auth.token.email_verified === true && (auth.token.email === 'FIRST@gmail.com' || auth.token.email === 'SECOND@gmail.com') && (!data.exists() || !newData.exists())",
+        ".validate": "newData.hasChildren(['song', 'at'])",
+        "song": { ".validate": "newData.isString() && newData.val().length < 200" },
+        "at": { ".validate": "newData.isNumber() && newData.val() <= now" },
+        "$other": { ".validate": false }
+      }
+    }
+  }
+}

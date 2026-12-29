@@ -10,24 +10,30 @@ permalink: /lead/
     <button id="songs" class="btn" disabled>Songs</button>
     <button id="prev" class="btn" hidden disabled aria-label="Previous song">‹</button>
     <button id="next" class="btn" hidden disabled aria-label="Next song">›</button>
+    <button id="random" class="btn" hidden>Random</button>
     <p>On screen: <strong id="now">…</strong></p>
     <span id="offline" hidden>Reconnecting…</span>
     <button id="awake" class="btn" hidden>Keep screen on</button>
     <button id="clear" class="btn" hidden>Clear screens</button>
   </header>
-  <div class="stage">
+  <p id="note" role="alert"></p>
+  <div class="stage" id="stage">
     <iframe id="frame" title="Current song" src="about:blank"></iframe>
     <div id="picker">
       <p><a href="{{ '/' | relative_url }}">← Songbook</a></p>
       <h1>Lead the jam</h1>
       <p><button id="signin" class="btn">Sign in with Google</button>
         <span id="who"></span> <button id="signout" class="btn" hidden>Sign out</button></p>
-      <p id="note" role="alert"></p>
       <div id="controls" hidden>
         <input id="q" type="search" placeholder="Song number, title or artist…" aria-label="Search songs">
+        <label>Order <select id="sort">
+          <option value="number">Song number</option>
+          <option value="most">Most played</option>
+          <option value="least">Least played</option>
+        </select></label>
         {% assign sorted = site.songs | sort: "number" %}
         <ul class="song-list lead-list" id="list">
-        {% for s in sorted %}<li data-slug="{{ s.slug }}" data-n="{{ s.number }}" data-text="{{ s.title | downcase | escape }} {{ s.artist | downcase | escape }}" data-label="{{ s.number }}. {{ s.title | escape }} – {{ s.artist | escape }}"><button><span class="num">{{ s.number }}</span> <strong>{{ s.title }}</strong> <span class="artist">{{ s.artist }}</span></button></li>
+        {% for s in sorted %}<li data-slug="{{ s.slug }}" data-level="{{ s.difficulty }}" data-n="{{ s.number }}" data-text="{{ s.title | downcase | escape }} {{ s.artist | downcase | escape }}" data-label="{{ s.number }}. {{ s.title | escape }} – {{ s.artist | escape }}"><button><span class="num">{{ s.number }}</span> <strong>{{ s.title }}</strong> <span class="artist">{{ s.artist }}</span> <span class="count"></span></button></li>
         {% endfor %}</ul>
       </div>
       <details class="join">
@@ -36,7 +42,15 @@ permalink: /lead/
         <p>stretforduke.github.io{{ site.baseurl }}/live/</p>
       </details>
     </div>
+    <div id="dice" role="dialog" aria-label="Random song" hidden>
+      <p>How about…</p>
+      <p><strong id="pick"></strong><br><span id="level"></span></p>
+      <p><button id="take" class="btn">Show everyone</button>
+        <button id="again" class="btn">Another</button>
+        <button id="nope" class="btn">Cancel</button></p>
+    </div>
   </div>
+  <script>setTimeout(function(){if(!window.started&&navigator.onLine)location.reload()},20000)</script>
   <script type="module" src="{{ '/assets/js/lead.js' | relative_url }}"></script>
 </body>
 </html>

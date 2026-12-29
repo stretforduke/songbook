@@ -17,6 +17,7 @@ permalink: /live/
     <button id="awake" hidden>Keep screen on</button>
     <button id="follow" hidden>Follow the leader</button>
   </div>
+  <script>setTimeout(function(){if(!window.started&&navigator.onLine)location.reload()},20000)</script>
   <script type="module" src="{{ '/assets/js/live.js' | relative_url }}"></script>
 </body>
 </html>

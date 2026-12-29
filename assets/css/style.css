@@ -94,6 +94,14 @@ body.lead-view{height:100vh;height:100dvh;display:flex;flex-direction:column;ove
 .led .jump,.led .turn,.led .help{display:none}
 .led .song-bar .home{pointer-events:none}
 @media(max-width:600px){.lead-bar p{order:9;flex-basis:100%}.lead-bar{flex-wrap:wrap}}
+#note{margin:0;padding:.4rem .8rem;background:#fde2e2;color:#8a0f14}
+#note:empty{display:none}
+.stage.loading iframe{visibility:hidden}
+.stage.loading::before{content:"Loading song…";position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+#dice{position:absolute;top:1rem;left:50%;transform:translateX(-50%);width:min(92%,28rem);background:#fff;border:2px solid #000;border-radius:12px;box-shadow:0 8px 30px rgba(0,0,0,.25);padding:0 1rem;text-align:center;z-index:2}
+#dice strong{font-size:1.3rem}
+#sort{font:inherit;min-height:44px;margin-bottom:.5rem}
+.count{float:right;opacity:.6;font-size:.85em}
 .lead-list button{font:inherit;text-align:left;width:100%;min-height:44px;background:none;border:0;cursor:pointer;color:var(--ink)}
 .lead-list li{padding:0}
 .lead-list li.on{background:#fff0c9}
