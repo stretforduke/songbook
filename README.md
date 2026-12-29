@@ -20,7 +20,7 @@ Songs are edited here on GitHub. See [EDITING.md](EDITING.md), which also explai
 
 ## How publishing works
 - Every change to `main` rebuilds the website (`.github/workflows/site.yml`). Pages is set to deploy from GitHub Actions.
-- **Actions → Publish songbook PDFs → Run workflow** builds the PDFs, publishes them as a [release](https://github.com/stretforduke/songbook/releases) and updates the Downloads page (`.github/workflows/pdf.yml`).
+- **Actions → Publish songbook PDFs → Run workflow** rebuilds the PDFs of the songbooks that changed (or one, or all), publishes them as a [release](https://github.com/stretforduke/songbook/releases) and updates the Downloads page (`.github/workflows/pdf.yml`).
 
 ## Run locally
     git pull

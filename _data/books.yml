@@ -1,4 +1,5 @@
 # The songbooks. A song lists the ids it belongs to in "books:". This is the order of the buttons.
+# A new songbook also needs adding to the "options" list in .github/workflows/pdf.yml.
 - id: main
   name: Main
 - id: christmas

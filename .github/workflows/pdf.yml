@@ -2,6 +2,12 @@ name: Publish songbook PDFs
 
 on:
   workflow_dispatch:       # the "Run workflow" button on the Actions tab
+    inputs:
+      books:
+        description: Which songbooks to rebuild
+        type: choice
+        default: changed
+        options: [changed, all, main, christmas, halloween, madchester, movie]   # keep in step with _data/books.yml
 
 concurrency:
   group: pdf
@@ -21,18 +27,23 @@ jobs:
           ruby-version: '3.3'
           bundler-cache: true
       - name: Build the PDFs
+        env:
+          BOOKS: ${{ inputs.books }}
         run: |
           DATE=$(TZ=Europe/London date +%F)
           echo "DATE=$DATE" >> "$GITHUB_ENV"
-          CHROME=$(command -v google-chrome) python3 tools/make_pdf.py "$DATE"
+          CHROME=$(command -v google-chrome) python3 tools/make_pdf.py "$BOOKS" "$DATE"
       - name: Publish the release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          shopt -s nullglob
+          files=(downloads/*"$DATE"*.pdf)
+          if [ ${#files[@]} -eq 0 ]; then echo "Nothing to publish"; exit 0; fi
           if gh release view "$DATE" >/dev/null 2>&1; then
-            gh release upload "$DATE" downloads/*"$DATE"*.pdf --clobber
+            gh release upload "$DATE" "${files[@]}" --clobber
           else
-            gh release create "$DATE" downloads/*"$DATE"*.pdf --target main \
+            gh release create "$DATE" "${files[@]}" --target main \
               --title "Songbook, $(TZ=Europe/London date '+%-d %B %Y')" \
               --notes "Printable songbooks, landscape and portrait."
           fi
@@ -40,7 +51,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add _data/pdf.yml
+          git add _data/pdf.json
           if ! git diff --cached --quiet; then
             git commit -m "Songbook PDFs for $DATE"
             git pull --rebase

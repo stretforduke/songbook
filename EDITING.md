@@ -61,9 +61,12 @@ The PDFs don't change every time you edit. When you're ready:
 
 1. Open the **Actions** tab.
 2. Click **Publish songbook PDFs** on the left.
-3. Click **Run workflow**, then the green **Run workflow** button.
+3. Click **Run workflow**. Leave the list on **changed** to rebuild only the songbooks you have altered, or pick **all** or one songbook.
+4. Click the green **Run workflow** button.
 
-After about ten minutes the Downloads page links to the new PDFs of every songbook, dated today. Running it again on the same day replaces that day's files.
+After a few minutes the Downloads page links to the new PDFs, dated today. Songbooks that weren't rebuilt keep their old date. Running it again on the same day replaces that day's files.
+
+Don't delete old releases: a songbook that hasn't changed still links to one.
 
 ## If something goes wrong
 A red cross on the **Actions** tab means nothing new was published, and the website still shows the last good version. Click the failed run to see which file and what to fix, such as two songs with the same number.
