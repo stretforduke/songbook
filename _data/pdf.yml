@@ -1,4 +1,6 @@
 # written by tools/make_pdf.py
 edition: 28 December 2026
-landscape: https://github.com/stretforduke/songbook/releases/download/2026-12-28/stretford-uke-songbook-2026-12-28-landscape.pdf
-portrait: https://github.com/stretforduke/songbook/releases/download/2026-12-28/stretford-uke-songbook-2026-12-28-portrait.pdf
+books:
+  main:
+    landscape: https://github.com/stretforduke/songbook/releases/download/2026-12-28/stretford-uke-songbook-2026-12-28-landscape.pdf
+    portrait: https://github.com/stretforduke/songbook/releases/download/2026-12-28/stretford-uke-songbook-2026-12-28-portrait.pdf

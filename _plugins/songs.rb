@@ -29,3 +29,19 @@ Jekyll::Hooks.register :site, :post_read do |site|
     end
   end
 end
+
+# A printable page for every songbook, landscape and portrait. tools/make_pdf.py turns them into PDFs.
+module Songbook
+  class PrintPages < Jekyll::Generator
+    def generate(site)
+      site.data['books'].each do |book|
+        %w[landscape portrait].each do |orientation|
+          page = Jekyll::PageWithoutAFile.new(site, site.source, "print/#{book['id']}-#{orientation}", 'index.html')
+          page.data.merge!('layout' => 'print', 'title' => "Printable #{book['name']} songbook (#{orientation})",
+                           'orientation' => orientation, 'book' => book['id'], 'book_name' => book['name'])
+          site.pages << page
+        end
+      end
+    end
+  end
+end

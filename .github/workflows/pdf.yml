@@ -20,7 +20,7 @@ jobs:
         with:
           ruby-version: '3.3'
           bundler-cache: true
-      - name: Build both PDFs
+      - name: Build the PDFs
         run: |
           DATE=$(TZ=Europe/London date +%F)
           echo "DATE=$DATE" >> "$GITHUB_ENV"
@@ -34,9 +34,9 @@ jobs:
           else
             gh release create "$DATE" downloads/*"$DATE"*.pdf --target main \
               --title "Songbook, $(TZ=Europe/London date '+%-d %B %Y')" \
-              --notes "Printable songbook, landscape and portrait."
+              --notes "Printable songbooks, landscape and portrait."
           fi
-      - name: Point the home page at the new PDFs
+      - name: Point the downloads page at the new PDFs
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

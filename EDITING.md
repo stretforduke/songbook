@@ -63,7 +63,7 @@ The PDFs don't change every time you edit. When you're ready:
 2. Click **Publish songbook PDFs** on the left.
 3. Click **Run workflow**, then the green **Run workflow** button.
 
-After about five minutes the home page links to the new PDFs, dated today. Running it again on the same day replaces that day's files.
+After about ten minutes the Downloads page links to the new PDFs of every songbook, dated today. Running it again on the same day replaces that day's files.
 
 ## If something goes wrong
 A red cross on the **Actions** tab means nothing new was published, and the website still shows the last good version. Click the failed run to see which file and what to fix, such as two songs with the same number.
