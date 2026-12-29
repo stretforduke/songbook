@@ -7,6 +7,7 @@ import glob, html, json, os, re, sys
 # One chord inside a bracket: name, then optional bass note, "-Z" mark and beat slashes.
 TOKEN = re.compile(r'^([A-G][#b]?(?:maj|Maj|M|m|sus|s|dim|aug|add|\+|-)*[0-9]*(?:(?:sus|s|add|maj|b|#|\+)[0-9]+)*\*?)(/[A-G][#b]?)?(?:-Z)?[/~.…]*$')
 MARKS = ('N/C','Z','-Z','…Z','X')     # not chords, but styled like them
+NOTES = 'C C# D Eb E F F# G Ab A Bb B'.split()
 
 def tokens(inner):
     """Chord tokens in a bracket, or None if the bracket holds ordinary words."""
@@ -103,6 +104,14 @@ def main():
             open(f'assets/chords/{chord_file(name)}.svg','w',encoding='utf-8').write(chord_svg(c,frets))
             boxes.append(name)
         songs[stem]=boxes
+    # every key of every kind of chord in use, for changing key on screen
+    kinds={re.sub(r'^[A-G][#b]?','',c.split('~')[0]).rstrip('*') for used in songs.values() for c in used}
+    for kind in sorted({'sus4' if k=='sus' else k for k in kinds}):
+        for note in NOTES:
+            c=note+kind
+            if c not in fingerings:
+                print(f'::warning file=_data/chords.yml::No chord box for {c}, needed when changing key'); continue
+            open(f'assets/chords/{chord_file(c)}.svg','w',encoding='utf-8').write(chord_svg(c,fingerings[c]))
     if errors:
         print('\n'.join(errors)); sys.exit(f'{len(errors)} problem(s) in the song files; nothing published.')
     json.dump(songs,open('_data/songchords.json','w',encoding='utf-8'),ensure_ascii=False)

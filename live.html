@@ -6,6 +6,7 @@ permalink: /live/
 <html lang="en">
 {% include head.html %}
 <body class="live waiting" data-base="{{ site.baseurl }}">
+  <link rel="stylesheet" href="{{ '/assets/css/key.css' | relative_url }}">
   <div id="wait">
     <img src="{{ '/assets/brand/logo.png' | relative_url }}" alt="Stretford Uke" width="260" height="260">
     <p>Waiting for the leader to pick a song…</p>
@@ -17,6 +18,7 @@ permalink: /live/
     <button id="awake" class="btn" hidden>Keep screen on</button>
   </div>
   <script src="{{ '/assets/js/fit.js' | relative_url }}"></script>
+  <script src="{{ '/assets/js/transpose.js' | relative_url }}"></script>
   <script src="{{ '/assets/js/live.js' | relative_url }}"></script>
 </body>
 </html>

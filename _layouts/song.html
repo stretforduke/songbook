@@ -2,10 +2,16 @@
 <html lang="en">
 {% include head.html %}
 <body class="song-view">
+<link rel="stylesheet" href="{{ '/assets/css/key.css' | relative_url }}">
 <!-- the live page copies from this header to the first script -->
 <header class="song-bar">
   <a class="home" href="{{ '/' | relative_url }}" aria-label="All songs"><img src="{{ '/assets/brand/favicon-64.png' | relative_url }}" alt="" width="44" height="44"></a>
   <h1><span class="num">{{ page.number }}</span> {{ page.title }} <span class="by">– {{ page.artist }}</span> <span class="badge {{ page.difficulty | downcase }}">{{ page.difficulty }}</span></h1>
+  <span class="key-change" role="group" aria-label="Change key">
+    <button type="button" data-step="-1" aria-label="Key down">−</button>
+    <button type="button" class="key-now" data-step="0" title="Back to the original key">Key</button>
+    <button type="button" data-step="1" aria-label="Key up">+</button>
+  </span>
   <a class="help" href="{{ '/instructions/' | relative_url }}">Instructions</a>
   <form class="jump" action="{{ '/' | relative_url }}" role="search">
     <input name="q" type="text" inputmode="numeric" pattern="[0-9]*" enterkeyhint="go" placeholder="No." aria-label="Go to song number">
@@ -25,6 +31,7 @@
   <aside class="chords-side" aria-label="Chords used in this song">{{ boxes }}</aside>
 </main>
 <script src="{{ '/assets/js/fit.js' | relative_url }}"></script>
+<script src="{{ '/assets/js/transpose.js' | relative_url }}"></script>
 <script src="{{ '/assets/js/jam.js' | relative_url }}" data-live="{{ '/live/' | relative_url }}"></script>
 </body>
 </html>

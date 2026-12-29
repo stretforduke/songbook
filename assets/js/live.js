@@ -9,7 +9,7 @@
   var body = document.body, base = body.getAttribute('data-base'),
       stage = document.getElementById('stage'), wait = document.getElementById('wait'),
       offline = document.getElementById('offline'), awake = document.getElementById('awake');
-  var shown = null, want = null, loading = null, asking = 0, failures = 0, offset = 0;
+  var shown = null, want = null, shownKey = 0, wantKey = 0, loading = null, asking = 0, failures = 0, offset = 0;
 
   try { sessionStorage.setItem('jam', '1'); } catch (e) {}   // other pages offer the way back
 
@@ -41,12 +41,17 @@
     window.scrollTo(0, 0);
     var images = stage.getElementsByTagName('img'), i;
     for (i = 0; i < images.length; i++) images[i].onload = window.fitSong;
-    window.fitSong();
+    shownKey = wantKey;
+    window.setKey(wantKey);                          // also fits the song to the screen
   }
 
   function render() {
     if (!want) { loading = null; if (shown) waiting(); return; }
-    if (want === shown || want === loading) return;
+    if (want === shown) {
+      if (shownKey !== wantKey) window.setKey(shownKey = wantKey);
+      return;
+    }
+    if (want === loading) return;
     var slug = loading = want;
     request('GET', base + '/songs/' + slug + '/', function (x) {
       if (loading !== slug) return;                  // the leader has moved on
@@ -67,6 +72,7 @@
       offline.hidden = true;
       var current = v && /^[a-z0-9-]+$/.test(v.song) && Date.now() + offset - v.at < MAX_AGE;
       want = current ? v.song : null;
+      wantKey = current && typeof v.shift === 'number' && Math.abs(v.shift) <= 6 ? v.shift | 0 : 0;
       render();
     });
   }

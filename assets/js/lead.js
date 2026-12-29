@@ -1,5 +1,5 @@
 // Leader screen: sign in, then tap a song to put it on everyone's screen.
-import { watchSong, watchConnection, showSong, sending, serverNow, watchPlays, recordPlay, leaderAuth } from './live-db.js';
+import { watchSong, watchConnection, showSong, showKey, sending, serverNow, watchPlays, recordPlay, leaderAuth } from './live-db.js';
 import songFrame from './frame.js';
 import keepAwake from './awake.js';
 
@@ -11,7 +11,7 @@ const bySlug = new Map(items.map(li => [li.dataset.slug, li]));
 const frame = $('frame'), picker = $('picker'), stage = $('stage'), base = document.body.dataset.base;
 const PLAYED_AFTER = 60000;       // a song counts once it has been up this long, so skipping past does not
 const TONIGHT = 12 * 60 * 60 * 1000;
-let now = null, user = null, picking = true, plays = null, stopPlays = null, choice = null;
+let now = null, nowAt = null, shift = 0, user = null, picking = true, plays = null, stopPlays = null, choice = null;
 
 function note(text) { $('note').textContent = text || ''; }
 
@@ -27,12 +27,16 @@ function layout() {
 function loading(on) { stage.classList.toggle('loading', on); }
 const loader = songFrame(frame, doc => {
   doc.body.classList.add('led');     // the song's own arrows would move only this screen
-  frame.contentWindow.dispatchEvent(new Event('resize'));
+  frame.contentWindow.setKey(shift);
   setTimeout(() => loading(false), 150);
 });
 let mirrored = null;
 function mirror() {
-  if (now === mirrored) return;
+  if (now === mirrored) {                              // same song: perhaps only the key changed
+    const win = frame.contentWindow;
+    if (now && !stage.classList.contains('loading') && win.setKey) win.setKey(shift);
+    return;
+  }
   mirrored = now;
   loading(!!now);
   if (now) loader.show(`${base}/songs/${now}/`);
@@ -70,6 +74,27 @@ function arrows() {
   $('prev').disabled = !neighbour(-1);
   $('next').disabled = !neighbour(1);
 }
+
+// ---- Key, for everyone ----
+function keyLabel() {
+  $('keynow').textContent = shift ? `Key ${shift > 0 ? '+' : '−'}${Math.abs(shift)}` : 'Key';
+  $('key').classList.toggle('shifted', !!shift);
+  for (const id of ['keydown', 'keynow', 'keyup']) $(id).disabled = !now;
+}
+function changeKey(to) {
+  if (!user || !now || to === shift) return;
+  if (sending()) return note('Still sending the last change.');
+  note('');
+  to = ((to % 12) + 12) % 12;
+  if (to > 6) to -= 12;
+  showKey(now, nowAt, to, () => note('Not sent yet: players will get it when the connection returns.'))
+    .then(() => note(''))
+    .catch(e => note(/denied/i.test(e.message)
+      ? 'Could not change key. The database rules need updating.' : 'Could not change key: ' + e.message));
+}
+$('keydown').addEventListener('click', () => changeKey(shift - 1));
+$('keyup').addEventListener('click', () => changeKey(shift + 1));
+$('keynow').addEventListener('click', () => changeKey(0));
 
 // ---- Play log ----
 let shown = null, timer;
@@ -131,10 +156,10 @@ $('again').addEventListener('click', suggest);
 $('take').addEventListener('click', () => send(choice.dataset.slug));
 $('nope').addEventListener('click', () => { $('dice').hidden = true; });
 
-watchSong((slug, at) => {
+watchSong((slug, at, key) => {
   if (slug !== now) picking = !slug;
-  now = slug;
-  mirror(); layout(); track(slug, at);
+  now = slug; nowAt = at; shift = key;
+  mirror(); layout(); track(slug, at); keyLabel();
   const current = bySlug.get(slug);
   items.forEach(li => li.classList.toggle('on', li === current));
   $('now').textContent = current ? current.dataset.label : 'Nothing: players see the waiting screen';
@@ -168,7 +193,7 @@ leaderAuth().then(auth => {
     user = u;
     $('who').textContent = u ? `Signed in as ${u.email}` : '';
     $('signin').hidden = !!u; $('signout').hidden = !u; $('controls').hidden = !u;
-    for (const id of ['prev', 'next', 'random', 'clear']) $(id).hidden = !u;
+    for (const id of ['prev', 'next', 'random', 'key', 'clear']) $(id).hidden = !u;
     if (stopPlays) { stopPlays(); stopPlays = null; }
     plays = null;
     if (u) stopPlays = watchPlays(p => { plays = p; arrange(); schedule(); },

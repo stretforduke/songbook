@@ -1,0 +1,12 @@
+/* Changing key. Kept apart from style.css so that it does not alter the printed songbooks. */
+.key-change{display:-webkit-flex;display:flex}
+.key-change button{font:inherit;min-width:44px;min-height:44px;border:1px solid #999;border-radius:6px;background:#fff;color:#000;cursor:pointer}
+.key-change button+button{margin-left:.2rem}
+.shifted .key-now{background:#fff0c9;font-weight:700}
+/* players follow the leader's key: only show it, when it has been changed */
+.live .key-change button{display:none}
+.live .key-change.shifted .key-now{display:block;pointer-events:none}
+/* the leader changes key from the bar above the song */
+.led .key-change{display:none}
+.lead-bar .key-change button{border-color:#000}
+@media(max-width:1000px){.lead-bar{flex-wrap:wrap}.lead-bar p{order:9;flex-basis:100%}}

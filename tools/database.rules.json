@@ -5,7 +5,8 @@
       ".write": "auth != null && auth.token.email_verified === true && (auth.token.email === 'FIRST@gmail.com' || auth.token.email === 'SECOND@gmail.com')",
       ".validate": "newData.hasChildren(['song', 'at'])",
       "song": { ".validate": "newData.isString() && newData.val().length < 200" },
-      "at": { ".validate": "newData.val() === now" },
+      "at": { ".validate": "newData.val() === now || (newData.val() === data.val() && newData.parent().child('song').val() === data.parent().child('song').val())" },
+      "shift": { ".validate": "newData.isNumber() && newData.val() >= -6 && newData.val() <= 6" },
       "$other": { ".validate": false }
     },
     "plays": {

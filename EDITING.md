@@ -54,7 +54,7 @@ Second line of the **(F/)** first **(C/)** verse
 
 Don't start a line with `-`, `#` or `*` on its own, or with spaces.
 
-Chord boxes are drawn for you. If you use a chord the songbook has never had, add its fingering to [`_data/chords.yml`](_data/chords.yml).
+Chord boxes are drawn for you, in every key. If you use a chord the songbook has never had, add its fingering to [`_data/chords.yml`](_data/chords.yml).
 
 ## Publish new PDFs
 The PDFs don't change every time you edit. When you're ready:

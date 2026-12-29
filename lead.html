@@ -6,11 +6,17 @@ permalink: /lead/
 <html lang="en">
 {% include head.html %}
 <body class="lead-view" data-base="{{ site.baseurl }}">
+  <link rel="stylesheet" href="{{ '/assets/css/key.css' | relative_url }}">
   <header class="lead-bar">
     <button id="songs" class="btn" disabled>Songs</button>
     <button id="prev" class="btn" hidden disabled aria-label="Previous song">‹</button>
     <button id="next" class="btn" hidden disabled aria-label="Next song">›</button>
     <button id="random" class="btn" hidden>Random</button>
+    <span class="key-change" id="key" role="group" aria-label="Key for everyone" hidden>
+      <button type="button" id="keydown" aria-label="Key down for everyone">−</button>
+      <button type="button" id="keynow" class="key-now" title="Back to the original key">Key</button>
+      <button type="button" id="keyup" aria-label="Key up for everyone">+</button>
+    </span>
     <p>On screen: <strong id="now">…</strong></p>
     <span id="offline" hidden>Reconnecting…</span>
     <button id="awake" class="btn" hidden>Keep screen on</button>

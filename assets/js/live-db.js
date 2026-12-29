@@ -20,11 +20,12 @@ let offset = 0;
 export const serverNow = () => Date.now() + offset;
 
 let latest = null, heard = 0, pending = 0, listener = null;
-const key = v => v ? `${v.song}@${v.at}` : '';
+const key = v => v ? `${v.song}@${v.at}:${v.shift || 0}` : '';
+const semitones = v => Number.isInteger(v.shift) && Math.abs(v.shift) <= 6 ? v.shift : 0;
 function apply(v) {
   latest = v;
   const ok = v && /^[a-z0-9-]+$/.test(v.song) && serverNow() - v.at < MAX_AGE;
-  if (listener) listener(ok ? v.song : null, ok ? v.at : null);
+  if (listener) listener(ok ? v.song : null, ok ? v.at : null, ok ? semitones(v) : 0);
 }
 
 // The library can wait up to 5 minutes between tries, and a sleeping iPad can leave a
@@ -57,7 +58,7 @@ function wake() {
   check();
 }
 
-// done(slug or null, time it was chosen) on every change; fail() if the database refuses
+// done(slug or null, time it was chosen, key change in semitones) on every change; fail() if the database refuses
 export function watchSong(done, fail) {
   listener = done;
   onValue(ref(db, 'live'), snap => { heard++; apply(snap.val()); }, fail);
@@ -83,11 +84,19 @@ export function watchConnection(done) {
 export const sending = () => pending > 0;
 // slow() is called if the change has not reached the database after a few seconds.
 // It is kept and sent when the connection returns.
-export function showSong(slug, slow) {
+function write(value, slow) {
   pending++;
   const timer = setTimeout(() => { reconnect(); if (slow) slow(); }, 4000);
-  return set(ref(db, 'live'), slug ? { song: slug, at: serverTimestamp() } : null)
+  return set(ref(db, 'live'), value)
     .finally(() => { pending--; clearTimeout(timer); });
+}
+
+export function showSong(slug, slow) {
+  return write(slug ? { song: slug, at: serverTimestamp() } : null, slow);
+}
+// Change key for everyone. The time the song was chosen stays the same, so it is not a new play.
+export function showKey(song, at, shift, slow) {
+  return write(shift ? { song, at, shift } : { song, at }, slow);
 }
 
 // The play log: one entry per song played, named by the time it was chosen
