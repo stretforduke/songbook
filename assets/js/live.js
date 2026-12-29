@@ -1,60 +1,100 @@
-// Player screen: the songbook in a frame, turned to whatever the leader has chosen.
-// The frame keeps the connection (and the screen) alive while songs change.
-import { watchSong, watchConnection } from './live-db.js';
-import songFrame from './frame.js';
-import keepAwake from './awake.js';
+// Player screen: asks which song the leader has chosen and puts it on this page.
+// Some players have old iPads, so this is deliberately old-style JavaScript (iOS 9):
+// no modules, arrow functions, fetch or Firebase library. Keep it that way.
+(function () {
+  var DB = 'https://stretford-uke-songbook-default-rtdb.europe-west1.firebasedatabase.app/live.json';
+  var EVERY = 2500;                      // how often to ask, in milliseconds
+  var MAX_AGE = 4 * 60 * 60 * 1000;      // last week's song is not shown at this week's jam
 
-window.started = true;
-const root = document.getElementById('live'), frame = document.getElementById('frame'),
-      wait = document.getElementById('wait'), follow = document.getElementById('follow'),
+  var body = document.body, base = body.getAttribute('data-base'),
+      stage = document.getElementById('stage'), wait = document.getElementById('wait'),
       offline = document.getElementById('offline'), awake = document.getElementById('awake');
-const base = root.dataset.base;                       // "/songbook"
-let leader = null, browsing = false;
+  var shown = null, want = null, loading = null, asking = 0, failures = 0, offset = 0;
 
-const path = slug => `${base}/songs/${slug}/`;
-const loader = songFrame(frame, hook);
+  try { sessionStorage.setItem('jam', '1'); } catch (e) {}   // other pages offer the way back
 
-function update() {
-  if (!browsing) {
-    frame.hidden = !leader;
-    wait.hidden = !!leader;
-    if (leader) loader.show(path(leader));
-    else loader.stop();
+  function request(method, url, done) {
+    var x = new XMLHttpRequest();
+    x.open(method, url);
+    x.timeout = 8000;
+    x.onreadystatechange = function () {
+      if (x.readyState === 4) done(x.status === 200 ? x : null);
+    };
+    x.send();
   }
-  follow.hidden = !browsing;
-  follow.textContent = leader ? 'Follow the leader' : 'Back to waiting';
-}
-function wander() {
-  browsing = true;
-  loader.stop();
-  update();
-}
-// Only the player's own taps on links mean "I am looking around for myself"
-function hook(doc) {
-  if (doc.hooked) return;
-  doc.hooked = true;
-  doc.addEventListener('click', e => { if (e.target.closest('a[href]')) wander(); }, true);
-  doc.addEventListener('submit', wander, true);
-}
-frame.addEventListener('load', () => {
-  let doc, at;
-  try { doc = frame.contentDocument; at = frame.contentWindow.location.pathname; } catch (e) { return; }
-  if (!doc) return;
-  hook(doc);
-  if (browsing && leader && at === path(leader)) { browsing = false; update(); }
-});
 
-watchSong(slug => {
-  leader = slug;
-  update();
-}, () => { offline.hidden = false; offline.textContent = 'Cannot reach the leader'; });
-watchConnection(ok => { offline.hidden = ok; });
+  function waiting() {
+    shown = null;
+    stage.innerHTML = '';
+    body.className = 'live waiting';
+    body.style.height = '';
+    wait.hidden = false;
+  }
 
-follow.addEventListener('click', () => { browsing = false; update(); });
-document.getElementById('browse').addEventListener('click', () => {
-  wander();
-  frame.hidden = false; wait.hidden = true;
-  frame.contentWindow.location.replace(base + '/');
-});
+  function place(slug, html) {
+    var from = html.indexOf('<header class="song-bar">'), to = html.indexOf('<script', from);
+    if (from < 0 || to < 0) return;                  // not a song page: try again next time
+    stage.innerHTML = html.slice(from, to);
+    shown = slug;
+    wait.hidden = true;
+    body.className = 'live song-view';
+    window.scrollTo(0, 0);
+    var images = stage.getElementsByTagName('img'), i;
+    for (i = 0; i < images.length; i++) images[i].onload = window.fitSong;
+    window.fitSong();
+  }
 
-keepAwake(awake);
+  function render() {
+    if (!want) { loading = null; if (shown) waiting(); return; }
+    if (want === shown || want === loading) return;
+    var slug = loading = want;
+    request('GET', base + '/songs/' + slug + '/', function (x) {
+      if (loading !== slug) return;                  // the leader has moved on
+      loading = null;
+      if (x && want === slug) place(slug, x.responseText);
+    });
+  }
+
+  function ask() {
+    if (document.hidden || Date.now() - asking < 9000) return;
+    asking = Date.now();
+    request('GET', DB, function (x) {
+      asking = 0;
+      var v = null;
+      try { if (x) v = JSON.parse(x.responseText); else throw 0; }
+      catch (e) { if (++failures >= 3) offline.hidden = false; return; }
+      failures = 0;
+      offline.hidden = true;
+      var current = v && /^[a-z0-9-]+$/.test(v.song) && Date.now() + offset - v.at < MAX_AGE;
+      want = current ? v.song : null;
+      render();
+    });
+  }
+  function wake() { asking = 0; ask(); }
+
+  // Use the web server's clock, so an iPad with the wrong time still follows
+  request('HEAD', location.pathname, function (x) {
+    var date = x && Date.parse(x.getResponseHeader('Date'));
+    if (date) offset = date - Date.now();
+    wake();
+  });
+  setInterval(ask, EVERY);
+  document.addEventListener('visibilitychange', wake);
+  window.addEventListener('online', wake);
+  window.addEventListener('pageshow', wake);
+
+  // Stop the screen sleeping, where the browser can (newer devices only)
+  var lock = null;
+  function keepAwake() {
+    if (lock || !navigator.wakeLock || document.hidden) return;
+    lock = true;
+    navigator.wakeLock.request('screen').then(function (l) {
+      lock = l;
+      awake.hidden = true;
+      l.addEventListener('release', function () { lock = null; });
+    }, function () { lock = null; awake.hidden = false; });
+  }
+  document.addEventListener('click', keepAwake);
+  document.addEventListener('visibilitychange', keepAwake);
+  keepAwake();
+})();

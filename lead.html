@@ -50,7 +50,7 @@ permalink: /lead/
         <button id="nope" class="btn">Cancel</button></p>
     </div>
   </div>
-  <script>setTimeout(function(){if(!window.started&&navigator.onLine)location.reload()},20000)</script>
+  <script>setTimeout(function(){if(!window.started)document.getElementById('note').textContent='This page has not loaded. Check your connection and reload. Leading needs iPadOS 13.4 or later.'},15000)</script>
   <script type="module" src="{{ '/assets/js/lead.js' | relative_url }}"></script>
 </body>
 </html>

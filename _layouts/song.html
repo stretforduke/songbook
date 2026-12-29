@@ -5,6 +5,7 @@
 {% assign sorted = site.songs | sort: "number" %}
 {% for s in sorted %}{% if s.url == page.url %}{% assign i = forloop.index0 %}{% endif %}{% endfor %}
 {% assign prev_i = i | minus: 1 %}{% assign next_i = i | plus: 1 %}
+<!-- the live page copies from this header to the first script -->
 <header class="song-bar">
   <a class="home" href="{{ '/' | relative_url }}" aria-label="All songs"><img src="{{ '/assets/brand/favicon-64.png' | relative_url }}" alt="" width="44" height="44"></a>
   <h1><span class="num">{{ page.number }}</span> {{ page.title }} <span class="by">– {{ page.artist }}</span> <span class="badge {{ page.difficulty | downcase }}">{{ page.difficulty }}</span></h1>
@@ -27,5 +28,6 @@
   <aside class="chords-side" aria-label="Chords used in this song">{{ boxes }}</aside>
 </main>
 <script src="{{ '/assets/js/fit.js' | relative_url }}"></script>
+<script src="{{ '/assets/js/jam.js' | relative_url }}" data-live="{{ '/live/' | relative_url }}"></script>
 </body>
 </html>

@@ -1,6 +1,6 @@
 (function(){
   var q=document.getElementById('q'),items=[].slice.call(document.querySelectorAll('#list li')),
-      chips=document.querySelectorAll('.chips button'),none=document.getElementById('none'),d='all';
+      chips=[].slice.call(document.querySelectorAll('.chips button')),none=document.getElementById('none'),d='all';
   function isNumber(t){return /^\d+$/.test(t);}
   function exact(t){return items.filter(function(li){return li.dataset.n===String(Number(t));})[0];}
   function run(){
@@ -17,11 +17,12 @@
     if(t&&li)location.assign(li.querySelector('a').href);
   }
   q.addEventListener('input',run);
-  q.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();open();}});
+  q.addEventListener('keydown',function(e){if(e.key==='Enter'||e.keyCode===13){e.preventDefault();open();}});
   chips.forEach(function(b){b.addEventListener('click',function(){
     chips.forEach(function(c){c.classList.remove('on')});b.classList.add('on');d=b.dataset.d;run();});});
   // song pages send their "go to number" box here as ?q=
-  var from=new URLSearchParams(location.search).get('q');
+  var from=/[?&]q=([^&]*)/.exec(location.search);
+  from=from&&decodeURIComponent(from[1].replace(/\+/g,' '));
   if(from){q.value=from;run();if(isNumber(from.trim())&&exact(from.trim())){
     history.replaceState(null,'',location.pathname);open();}}
 })();

@@ -5,19 +5,18 @@ permalink: /live/
 <!DOCTYPE html>
 <html lang="en">
 {% include head.html %}
-<body class="live" id="live" data-base="{{ site.baseurl }}">
+<body class="live waiting" data-base="{{ site.baseurl }}">
   <div id="wait">
     <img src="{{ '/assets/brand/logo.png' | relative_url }}" alt="Stretford Uke" width="260" height="260">
     <p>Waiting for the leader to pick a song…</p>
-    <button id="browse">Browse the songbook</button>
+    <p><a class="btn" href="{{ '/' | relative_url }}">Browse the songbook</a></p>
   </div>
-  <iframe id="frame" title="Song" src="about:blank" hidden></iframe>
+  <div id="stage"></div>
   <div class="live-tools">
     <span id="offline" hidden>Reconnecting…</span>
-    <button id="awake" hidden>Keep screen on</button>
-    <button id="follow" hidden>Follow the leader</button>
+    <button id="awake" class="btn" hidden>Keep screen on</button>
   </div>
-  <script>setTimeout(function(){if(!window.started&&navigator.onLine)location.reload()},20000)</script>
-  <script type="module" src="{{ '/assets/js/live.js' | relative_url }}"></script>
+  <script src="{{ '/assets/js/fit.js' | relative_url }}"></script>
+  <script src="{{ '/assets/js/live.js' | relative_url }}"></script>
 </body>
 </html>

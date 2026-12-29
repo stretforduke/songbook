@@ -1,24 +1,47 @@
 // On tablets and larger, pick the biggest text size at which the whole song fits the screen.
+// Old-style JavaScript, and sizes set in pixels, so that it works on old iPads.
 (function(){
-  var flow=document.getElementById('flow'),root=document.body,
-      big=window.matchMedia('(min-width:700px) and (min-height:500px)'),MIN=12,MAX=28,timer;
-  function fits(px){
-    flow.style.fontSize=px+'px';
-    return flow.scrollWidth<=flow.clientWidth+1&&flow.scrollHeight<=flow.clientHeight+1;
+  var root=document.body,big=window.matchMedia('(min-width:700px) and (min-height:500px)'),
+      MIN=12,MAX=28,timer;
+  function inside(el,box){
+    if(!el||!el.offsetHeight)return true;
+    var r=el.getBoundingClientRect();
+    return r.right<=box.right+1&&r.bottom<=box.bottom+1;
   }
   function fit(){
-    root.classList.toggle('fit',big.matches);
-    flow.style.fontSize='';
+    var flow=document.getElementById('flow');
+    root.classList.remove('fit');
+    root.style.height='';
+    if(!flow)return;
+    var main=flow.parentNode,song=flow.querySelector('.song');
+    flow.style.fontSize=flow.style.height=main.style.height='';
     if(!big.matches)return;
+    root.classList.add('fit');
+    root.style.height=window.innerHeight+'px';
+    var height=window.innerHeight-main.getBoundingClientRect().top,
+        style=window.getComputedStyle(main);
+    main.style.height=height+'px';
+    flow.style.height=(height-parseFloat(style.paddingTop)-parseFloat(style.paddingBottom))+'px';
+    function fits(px){
+      flow.style.fontSize=px+'px';
+      var box=flow.getBoundingClientRect();
+      return flow.scrollWidth<=flow.clientWidth+1&&flow.scrollHeight<=flow.clientHeight+1
+        &&inside(song.lastElementChild,box)&&inside(flow.querySelector('.chords-end'),box);
+    }
+    if(!fits(MIN)){ // too long: scroll instead
+      root.classList.remove('fit');
+      root.style.height=flow.style.fontSize=flow.style.height=main.style.height='';
+      return;
+    }
     var lo=MIN,hi=MAX;
-    if(!fits(MIN)){root.classList.remove('fit');flow.style.fontSize='';return;} // too long: scroll instead
     while(hi-lo>0.25){var mid=(lo+hi)/2;if(fits(mid))lo=mid;else hi=mid;}
     fits(lo);
-    flow.dataset.size=lo.toFixed(1);
+    flow.setAttribute('data-size',lo.toFixed(1));
   }
   function later(){clearTimeout(timer);timer=setTimeout(fit,100);}
+  window.fitSong=fit;
   fit();
   window.addEventListener('load',fit);
   window.addEventListener('resize',later);
-  if(document.fonts)document.fonts.ready.then(fit);
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
 })();
