@@ -20,17 +20,15 @@
   }
   q.addEventListener('input',run);
   q.addEventListener('keydown',function(e){if(e.key==='Enter'||e.keyCode===13){e.preventDefault();open();}});
-  function chips(id,attr,current,choose){
-    var buttons=[].slice.call(document.querySelectorAll('#'+id+' button'));
-    buttons.forEach(function(button){
-      button.classList.toggle('on',button.getAttribute(attr)===current);
-      button.addEventListener('click',function(){
-        buttons.forEach(function(c){c.classList.remove('on')});button.classList.add('on');
-        choose(button.getAttribute(attr));run();});
-    });
+  function menu(id,current,choose){
+    var select=document.getElementById(id);
+    select.value=current;
+    if(select.selectedIndex<0)select.selectedIndex=0;   // a remembered book that no longer exists
+    select.addEventListener('change',function(){choose(select.value);run();});
+    return select.value;
   }
-  chips('books','data-b',b,function(v){b=v;try{sessionStorage.setItem('book',v);}catch(e){}});
-  chips('levels','data-d',d,function(v){d=v;});
+  b=menu('books',b,function(v){b=v;try{sessionStorage.setItem('book',v);}catch(e){}});
+  d=menu('levels',d,function(v){d=v;});
   run();
   // song pages send their "go to number" box here as ?q=
   var from=/[?&]q=([^&]*)/.exec(location.search);

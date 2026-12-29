@@ -2,17 +2,20 @@
 layout: default
 title: Songs
 ---
-<img class="logo" src="{{ '/assets/brand/logo.png' | relative_url }}" alt="Stretford Uke" width="220" height="220">
-<h1>Songs</h1>
-<p><a href="{{ '/live/' | relative_url }}">Join the jam</a>: follow along on your own screen.</p>
-<p><a href="{{ '/downloads/' | relative_url }}">Download the songbooks</a> as PDFs.</p>
-<div class="controls">
+<h1 class="sr-only">Songs</h1>
+<a class="jam-banner" href="{{ '/live/' | relative_url }}">
+  <span class="text"><strong>Join the jam</strong><span>Follow the leader on your own screen</span></span>
+  <span class="go" aria-hidden="true">›</span>
+</a>
+<div class="finder">
   <input id="q" type="search" placeholder="Song number, title or artist…" aria-label="Search songs" autofocus>
-  <div class="chips" id="books" role="group" aria-label="Songbook">
-    {% for b in site.data.books %}<button data-b="{{ b.id }}"{% if forloop.first %} class="on"{% endif %}>{{ b.name }}</button>{% endfor %}<button data-b="all">All</button>
-  </div>
-  <div class="chips" id="levels" role="group" aria-label="Difficulty">
-    <button data-d="all" class="on">All levels</button><button data-d="easy">Easy</button><button data-d="medium">Medium</button><button data-d="hard">Hard</button>
+  <div class="filters">
+    <select id="books" aria-label="Songbook">
+      {% for b in site.data.books %}<option value="{{ b.id }}">{{ b.name }} songbook</option>{% endfor %}<option value="all">All songbooks</option>
+    </select>
+    <select id="levels" aria-label="Difficulty">
+      <option value="all">All levels</option><option value="easy">Easy</option><option value="medium">Medium</option><option value="hard">Hard</option>
+    </select>
   </div>
 </div>
 <ul class="song-list" id="list">
