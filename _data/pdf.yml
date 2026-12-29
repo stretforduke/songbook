@@ -1,6 +1,18 @@
 # written by tools/make_pdf.py
-edition: 28 December 2026
+edition: 29 December 2026
 books:
   main:
-    landscape: https://github.com/stretforduke/songbook/releases/download/2026-12-28/stretford-uke-songbook-2026-12-28-landscape.pdf
-    portrait: https://github.com/stretforduke/songbook/releases/download/2026-12-28/stretford-uke-songbook-2026-12-28-portrait.pdf
+    landscape: https://github.com/stretforduke/songbook/releases/download/2026-12-29/stretford-uke-songbook-2026-12-29-landscape.pdf
+    portrait: https://github.com/stretforduke/songbook/releases/download/2026-12-29/stretford-uke-songbook-2026-12-29-portrait.pdf
+  christmas:
+    landscape: https://github.com/stretforduke/songbook/releases/download/2026-12-29/stretford-uke-christmas-songbook-2026-12-29-landscape.pdf
+    portrait: https://github.com/stretforduke/songbook/releases/download/2026-12-29/stretford-uke-christmas-songbook-2026-12-29-portrait.pdf
+  halloween:
+    landscape: https://github.com/stretforduke/songbook/releases/download/2026-12-29/stretford-uke-halloween-songbook-2026-12-29-landscape.pdf
+    portrait: https://github.com/stretforduke/songbook/releases/download/2026-12-29/stretford-uke-halloween-songbook-2026-12-29-portrait.pdf
+  madchester:
+    landscape: https://github.com/stretforduke/songbook/releases/download/2026-12-29/stretford-uke-madchester-songbook-2026-12-29-landscape.pdf
+    portrait: https://github.com/stretforduke/songbook/releases/download/2026-12-29/stretford-uke-madchester-songbook-2026-12-29-portrait.pdf
+  movie:
+    landscape: https://github.com/stretforduke/songbook/releases/download/2026-12-29/stretford-uke-movie-songbook-2026-12-29-landscape.pdf
+    portrait: https://github.com/stretforduke/songbook/releases/download/2026-12-29/stretford-uke-movie-songbook-2026-12-29-portrait.pdf
