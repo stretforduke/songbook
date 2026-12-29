@@ -2,9 +2,6 @@
 <html lang="en">
 {% include head.html %}
 <body class="song-view">
-{% assign sorted = site.songs | sort: "number" %}
-{% for s in sorted %}{% if s.url == page.url %}{% assign i = forloop.index0 %}{% endif %}{% endfor %}
-{% assign prev_i = i | minus: 1 %}{% assign next_i = i | plus: 1 %}
 <!-- the live page copies from this header to the first script -->
 <header class="song-bar">
   <a class="home" href="{{ '/' | relative_url }}" aria-label="All songs"><img src="{{ '/assets/brand/favicon-64.png' | relative_url }}" alt="" width="44" height="44"></a>
@@ -15,11 +12,11 @@
     <button>Go</button>
   </form>
   <nav class="turn">
-    {% if i > 0 %}{% assign p = sorted[prev_i] %}<a href="{{ p.url | relative_url }}" aria-label="Previous: {{ p.title }}">‹</a>{% endif %}
-    {% if next_i < sorted.size %}{% assign n = sorted[next_i] %}<a href="{{ n.url | relative_url }}" aria-label="Next: {{ n.title }}">›</a>{% endif %}
+    {% if page.prev_song %}<a href="{{ '/songs/' | append: page.prev_song.key | append: '/' | relative_url }}" aria-label="Previous: {{ page.prev_song.title | escape }}">‹</a>{% endif %}
+    {% if page.next_song %}<a href="{{ '/songs/' | append: page.next_song.key | append: '/' | relative_url }}" aria-label="Next: {{ page.next_song.title | escape }}">›</a>{% endif %}
   </nav>
 </header>
-{% capture boxes %}{% for c in site.data.songchords[page.slug] %}{% assign f = c | replace: "#", "sharp" | replace: "*", "star" | replace: "+", "plus" %}<img src="{{ '/assets/chords/' | append: f | append: '.svg' | relative_url }}" alt="{{ c | split: "~" | first }}" width="64" height="92">{% endfor %}{% endcapture %}
+{% capture boxes %}{% for c in site.data.songchords[page.key] %}{% assign f = c | replace: "#", "sharp" | replace: "*", "star" | replace: "+", "plus" %}<img src="{{ '/assets/chords/' | append: f | append: '.svg' | relative_url }}" alt="{{ c | split: "~" | first }}" width="64" height="92">{% endfor %}{% endcapture %}
 <main class="sheet">
   <div class="flow" id="flow">
     <div class="song">{{ content | replace: "<br />", "" }}</div>

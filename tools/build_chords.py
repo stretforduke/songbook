@@ -55,13 +55,26 @@ def read_fingerings():
 
 def main():
     fingerings=read_fingerings(); os.makedirs('assets/chords',exist_ok=True)
-    errors=[]; numbers={}; songs={}
+    errors=[]; numbers={}; songs={}; keys={}
+    books=re.findall(r'^- id: (\w+)',open('_data/books.yml',encoding='utf-8').read(),re.M)
     for path in sorted(glob.glob('_songs/*.md')):
         def error(msg): errors.append(f'::error file={path}::{msg}')
         text=open(path,encoding='utf-8').read()
         m=re.match(r'^---\s*\n(.*?)\n---\s*\n(.*)$',text,re.S)
         if not m: error('The block between the two --- lines at the top is missing'); continue
         front=dict(re.findall(r'^(\w+):[ \t]*(.*?)[ \t]*$',m[1],re.M))
+        name=re.match(r'^(\d+)-(.+)\.md$',os.path.basename(path))
+        if not name: error('The file name must start with the song number, like 012-title-artist.md'); continue
+        stem=name[2]
+        if stem in keys: error(f'Same file name after the number as {keys[stem]}. Change one of them')
+        keys[stem]=path
+        listed=re.match(r'^\[(.*)\]$',front.get('books',''))
+        listed=[b.strip() for b in listed[1].split(',') if b.strip()] if listed else []
+        if not listed: error(f'"books:" is missing. For example  books: [main]  (choose from {", ".join(books)})')
+        for b in listed:
+            if b not in books: error(f'books: there is no songbook called {b}. Choose from {", ".join(books)}')
+        if front.get('number','').isdigit() and int(front['number'])!=int(name[1]):
+            error(f'number: is {front["number"]} but the file name starts {name[1]}')
         for key in ('number','title','artist','difficulty'):
             if not front.get(key): error(f'"{key}:" is missing from the top of the file')
         number=front.get('number','')
@@ -86,11 +99,10 @@ def main():
             frets=special or fingerings.get(c)
             if not frets:
                 print(f'::warning file={path}::No chord box for {c}. Add it to _data/chords.yml'); continue
-            stem=os.path.basename(path)[:-3]
             name=f'{c}~{stem}' if special else c
             open(f'assets/chords/{chord_file(name)}.svg','w',encoding='utf-8').write(chord_svg(c,frets))
             boxes.append(name)
-        songs[os.path.basename(path)[:-3]]=boxes
+        songs[stem]=boxes
     if errors:
         print('\n'.join(errors)); sys.exit(f'{len(errors)} problem(s) in the song files; nothing published.')
     json.dump(songs,open('_data/songchords.json','w',encoding='utf-8'),ensure_ascii=False)

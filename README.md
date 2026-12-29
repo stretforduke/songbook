@@ -6,7 +6,7 @@ Jekyll site for the Stretford Uke songbook, made for GitHub Pages. It has all 36
 - Every song has a number. Type it in the search box, or in the **No.** box on any song.
 - On a tablet each song is sized to fit the screen, in two columns in landscape. Phones scroll, as do a few very long songs.
 - The **Instructions** page explains the chord markings.
-- The home page has PDFs of the whole book, A4 landscape and portrait, with the same song numbers.
+- The home page has PDFs of the Main songbook, A4 landscape and portrait, with the same song numbers.
 
 ## Editing
 Songs are edited here on GitHub. See [EDITING.md](EDITING.md), which also explains how to publish new PDFs.
@@ -29,6 +29,8 @@ Songs are edited here on GitHub. See [EDITING.md](EDITING.md), which also explai
     bundle exec jekyll serve          # http://localhost:4000/songbook/
 
 ## Layout
-- `_songs/`: one markdown file per song (the master copy)
+- `_songs/`: one markdown file per song (the master copy), named `number-title-artist.md`
+- `_data/books.yml`: the songbooks. The printed PDFs contain the Main songbook.
+- `_plugins/songs.rb`: alphabetical order, web addresses without the number, previous/next
 - `_data/chords.yml`: chord fingerings
 - `_layouts/`, `_includes/`, `assets/`: page design, scripts and branding

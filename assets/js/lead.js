@@ -6,7 +6,7 @@ import keepAwake from './awake.js';
 window.started = true;
 const $ = id => document.getElementById(id);
 const list = $('list');
-const items = [...list.children];                      // always in song number order
+const items = [...list.children];                      // always in A to Z order
 const bySlug = new Map(items.map(li => [li.dataset.slug, li]));
 const frame = $('frame'), picker = $('picker'), stage = $('stage'), base = document.body.dataset.base;
 const PLAYED_AFTER = 60000;       // a song counts once it has been up this long, so skipping past does not
@@ -52,7 +52,24 @@ function send(slug) {
     .catch(e => note(/denied/i.test(e.message)
       ? `${user.email} is not allowed to lead.` : 'Could not change the song: ' + e.message));
 }
-const index = () => items.findIndex(li => li.dataset.slug === now);
+// The chosen songbook limits the list, Random and the arrows. A song number finds any song.
+const inBook = li => $('book').value === 'all' || li.dataset.books.split(' ').includes($('book').value);
+function filter() {
+  const t = $('q').value.trim().toLowerCase();
+  items.forEach(li => {
+    li.hidden = /^\d+$/.test(t) ? li.dataset.n !== String(Number(t)) : !(inBook(li) && li.dataset.text.includes(t));
+  });
+}
+function neighbour(step) {          // the previous or next song, A to Z
+  const all = items.filter(inBook);
+  const list = all.some(li => li.dataset.slug === now) ? all : items;
+  const i = list.findIndex(li => li.dataset.slug === now);
+  return i < 0 ? null : list[i + step] || null;
+}
+function arrows() {
+  $('prev').disabled = !neighbour(-1);
+  $('next').disabled = !neighbour(1);
+}
 
 // ---- Play log ----
 let shown = null, timer;
@@ -101,7 +118,7 @@ $('sort').addEventListener('change', arrange);
 // ---- Random song: suggested to the leader first, so it can be re-rolled ----
 function suggest() {
   const recent = new Set(Object.values(plays || {}).filter(p => serverNow() - p.at < TONIGHT).map(p => p.song));
-  const others = items.filter(li => li.dataset.slug !== now && li !== choice);
+  const others = items.filter(li => inBook(li) && li.dataset.slug !== now && li !== choice);
   const fresh = others.filter(li => !recent.has(li.dataset.slug));
   const pool = fresh.length ? fresh : others;
   choice = pool[Math.floor(Math.random() * pool.length)];
@@ -118,26 +135,27 @@ watchSong((slug, at) => {
   if (slug !== now) picking = !slug;
   now = slug;
   mirror(); layout(); track(slug, at);
-  const i = index();
-  items.forEach((li, n) => li.classList.toggle('on', n === i));
-  $('now').textContent = i < 0 ? 'Nothing: players see the waiting screen' : bySlug.get(slug).dataset.label;
-  $('prev').disabled = i <= 0;
-  $('next').disabled = i < 0 || i >= items.length - 1;
+  const current = bySlug.get(slug);
+  items.forEach(li => li.classList.toggle('on', li === current));
+  $('now').textContent = current ? current.dataset.label : 'Nothing: players see the waiting screen';
+  arrows();
 }, () => note('Cannot read the current song. Check the database rules.'));
 watchConnection(ok => { $('offline').hidden = ok; });
 
 $('songs').addEventListener('click', () => { picking = !picking; layout(); });
 items.forEach(li => li.querySelector('button').addEventListener('click', () => send(li.dataset.slug)));
-$('prev').addEventListener('click', () => send(items[index() - 1].dataset.slug));
-$('next').addEventListener('click', () => send(items[index() + 1].dataset.slug));
+$('prev').addEventListener('click', () => send(neighbour(-1).dataset.slug));
+$('next').addEventListener('click', () => send(neighbour(1).dataset.slug));
 $('clear').addEventListener('click', () => send(null));
 
-$('q').addEventListener('input', () => {
-  const t = $('q').value.trim().toLowerCase();
-  items.forEach(li => {
-    li.hidden = /^\d+$/.test(t) ? li.dataset.n !== String(Number(t)) : !li.dataset.text.includes(t);
-  });
+$('q').addEventListener('input', filter);
+try { $('book').value = sessionStorage.getItem('leadBook') || 'main'; } catch (e) {}
+$('book').addEventListener('change', () => {
+  try { sessionStorage.setItem('leadBook', $('book').value); } catch (e) {}
+  choice = null; $('dice').hidden = true;
+  filter(); arrows();
 });
+filter();
 $('q').addEventListener('keydown', e => {          // number, then Enter, shows it
   if (e.key !== 'Enter') return;
   e.preventDefault();

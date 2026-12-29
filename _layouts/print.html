@@ -30,7 +30,7 @@
 .side.many{grid-template-columns:15mm 15mm}
 .side img{width:15mm;height:auto}
 </style>
-{% assign sorted = site.songs | sort: "number" %}
+{% assign sorted = site.data.ordered | where_exp: "s", "s.books contains 'main'" %}
 <section class="page cover">
   <img src="{{ '/assets/brand/logo.png' | relative_url }}" alt="Stretford Uke">
   <h1>Songbook</h1>
@@ -59,13 +59,13 @@
 {% for s in sorted %}
 <section class="page song-sheet" id="song-{{ s.number }}">
   <h1>{{ s.title }} – {{ s.artist }} ({{ s.difficulty }})</h1>
-  {% capture boxes %}{% for c in site.data.songchords[s.slug] %}{% assign f = c | replace: "#", "sharp" | replace: "*", "star" | replace: "+", "plus" %}<img src="{{ '/assets/chords/' | append: f | append: '.svg' | relative_url }}" alt="" width="64" height="92">{% endfor %}{% endcapture %}
+  {% capture boxes %}{% for c in site.data.songchords[s.key] %}{% assign f = c | replace: "#", "sharp" | replace: "*", "star" | replace: "+", "plus" %}<img src="{{ '/assets/chords/' | append: f | append: '.svg' | relative_url }}" alt="" width="64" height="92">{% endfor %}{% endcapture %}
   <div class="body">
     <div class="flow" style="flex:1">
       <div class="song">{{ s.content | replace: "<br />", "" }}</div>
       {% if page.orientation != "portrait" %}<div class="chords-end">{{ boxes }}</div>{% endif %}
     </div>
-    {% if page.orientation == "portrait" %}<div class="side{% if site.data.songchords[s.slug].size > 11 %} many{% endif %}">{{ boxes }}</div>{% endif %}
+    {% if page.orientation == "portrait" %}<div class="side{% if site.data.songchords[s.key].size > 11 %} many{% endif %}">{{ boxes }}</div>{% endif %}
   </div>
   <footer>{{ s.number }}<a href="#contents-{{ forloop.index0 | divided_by: rows }}" title="Back to contents"><img src="{{ '/assets/brand/favicon-64.png' | relative_url }}" alt="Back to contents"></a></footer>
 </section>

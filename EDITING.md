@@ -11,15 +11,16 @@ The website updates in a few minutes.
 
 ## Add a song
 1. Open the [`_songs`](_songs) folder, then **Add file** → **Create new file**.
-2. Name it after the song and artist, in small letters with hyphens, ending `.md`, for example `wonderwall-oasis.md`.
+2. Name it with the song number, then the song and artist, in small letters with hyphens, ending `.md`, for example `448-wonderwall-oasis.md`.
 3. Copy this in and change it:
 
 ```
 ---
-number: 368
+number: 448
 title: "Song Title"
 artist: "Artist Name"
 difficulty: Easy
+books: [main]
 ---
 <span class="label">Intro:</span> **(C)** **(G)**
 
@@ -34,7 +35,9 @@ Second line of the **(F/)** first **(C/)** verse
 **(<u>C</u>)**
 ```
 
-- **number** must not be used by another song. Take the next one after the highest, and never renumber existing songs.
+- **number** must not be used by another song, and must match the start of the file name. The files are listed in number order, so take the next one after the last. Never renumber existing songs.
+- **books** says which songbooks the song is in: `main`, `christmas`, `halloween`, `madchester`, `movie`. List more than one like this: `books: [main, movie]`.
+- Songs are shown in alphabetical order on the website, whatever their number.
 - **difficulty** is `Easy`, `Medium` or `Hard`.
 
 ## Writing the words and chords

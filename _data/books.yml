@@ -1,0 +1,11 @@
+# The songbooks. A song lists the ids it belongs to in "books:". This is the order of the buttons.
+- id: main
+  name: Main
+- id: christmas
+  name: Christmas
+- id: halloween
+  name: Halloween
+- id: madchester
+  name: Madchester
+- id: movie
+  name: Movie

@@ -1,13 +1,15 @@
 (function(){
   var q=document.getElementById('q'),items=[].slice.call(document.querySelectorAll('#list li')),
-      chips=[].slice.call(document.querySelectorAll('.chips button')),none=document.getElementById('none'),d='all';
+      none=document.getElementById('none'),d='all',b='main';
+  try{b=sessionStorage.getItem('book')||b;}catch(e){}
   function isNumber(t){return /^\d+$/.test(t);}
   function exact(t){return items.filter(function(li){return li.dataset.n===String(Number(t));})[0];}
   function run(){
     var t=q.value.trim().toLowerCase(),shown=0;
     items.forEach(function(li){
-      // a number finds that song only, whatever the difficulty filter says
-      var ok=isNumber(t)?li===exact(t):li.dataset.text.indexOf(t)>-1&&(d==='all'||li.dataset.d===d);
+      // a number finds that song only, whatever the filters say
+      var ok=isNumber(t)?li===exact(t):li.dataset.text.indexOf(t)>-1&&(d==='all'||li.dataset.d===d)
+        &&(b==='all'||(' '+li.dataset.b+' ').indexOf(' '+b+' ')>-1);
       li.hidden=!ok; if(ok)shown++;
     });
     none.hidden=shown>0;
@@ -18,8 +20,18 @@
   }
   q.addEventListener('input',run);
   q.addEventListener('keydown',function(e){if(e.key==='Enter'||e.keyCode===13){e.preventDefault();open();}});
-  chips.forEach(function(b){b.addEventListener('click',function(){
-    chips.forEach(function(c){c.classList.remove('on')});b.classList.add('on');d=b.dataset.d;run();});});
+  function chips(id,attr,current,choose){
+    var buttons=[].slice.call(document.querySelectorAll('#'+id+' button'));
+    buttons.forEach(function(button){
+      button.classList.toggle('on',button.getAttribute(attr)===current);
+      button.addEventListener('click',function(){
+        buttons.forEach(function(c){c.classList.remove('on')});button.classList.add('on');
+        choose(button.getAttribute(attr));run();});
+    });
+  }
+  chips('books','data-b',b,function(v){b=v;try{sessionStorage.setItem('book',v);}catch(e){}});
+  chips('levels','data-d',d,function(v){d=v;});
+  run();
   // song pages send their "go to number" box here as ?q=
   var from=/[?&]q=([^&]*)/.exec(location.search);
   from=from&&decodeURIComponent(from[1].replace(/\+/g,' '));
