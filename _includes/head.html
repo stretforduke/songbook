@@ -5,5 +5,11 @@
   <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
   <link rel="icon" type="image/png" href="{{ '/assets/brand/favicon-64.png' | relative_url }}">
   <link rel="apple-touch-icon" href="{{ '/assets/brand/icon-180.png' | relative_url }}">
-  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">{% unless page.layout == "print" %}
+  <link rel="manifest" href="{{ '/manifest.webmanifest' | relative_url }}">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Stretford Uke">
+  <meta name="theme-color" content="#ffffff">
+  <script defer src="{{ '/assets/js/app.js' | relative_url }}"></script>{% endunless %}
 </head>

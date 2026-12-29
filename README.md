@@ -15,6 +15,7 @@ Songs are edited here on GitHub. See [EDITING.md](EDITING.md), which also explai
 - Players open [`/live/`](https://stretforduke.github.io/songbook/live/) (the QR code is on the leader page) and their screens follow the leader.
 - Leaders open [`/lead/`](https://stretforduke.github.io/songbook/lead/), sign in with Google and pick a song, or tap **Random** for a suggestion (it avoids songs played in the last 12 hours).
 - Players can use old iPads: the player pages avoid anything newer than iOS 9. Leading needs iPadOS 13.4 or later.
+- On phones the song controls are behind **⋯**. For full screen, use **Share → Add to Home Screen**.
 - **− Key +** on a song page changes its key on that screen. In a jam, the leader's **Key** buttons change it for everyone.
 - A song is logged as played once it has been up for a minute with a leader page open. Order the leader's list by **Most played** or **Least played**.
 - The current song is held in a Firebase Realtime Database (project `stretford-uke-songbook`). Who can lead is set by the email addresses in its **Rules** tab, not in this repository; `tools/database.rules.json` is a copy of the rules without them. The play log is under `plays`, where entries can be deleted.

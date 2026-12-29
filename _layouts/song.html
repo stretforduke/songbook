@@ -6,7 +6,9 @@
 <!-- the live page copies from this header to the first script -->
 <header class="song-bar">
   <a class="home" href="{{ '/' | relative_url }}" aria-label="All songs"><img src="{{ '/assets/brand/favicon-64.png' | relative_url }}" alt="" width="44" height="44"></a>
-  <h1><span class="num">{{ page.number }}</span> {{ page.title }} <span class="by">– {{ page.artist }}</span> <span class="badge {{ page.difficulty | downcase }}">{{ page.difficulty }}</span></h1>
+  <h1><span class="line first"><span class="num">{{ page.number }}</span> {{ page.title }}</span> <span class="line"><span class="by"><span class="dash">– </span>{{ page.artist }}</span> <span class="badge {{ page.difficulty | downcase }}">{{ page.difficulty }}</span><span class="key-badge"></span></span></h1>
+  <button type="button" class="more" aria-label="Song menu" aria-expanded="false">⋯</button>
+  <div class="song-menu">
   <span class="key-change" role="group" aria-label="Change key">
     <button type="button" data-step="-1" aria-label="Key down">−</button>
     <button type="button" class="key-now" data-step="0" title="Back to the original key">Key</button>
@@ -21,6 +23,8 @@
     {% if page.prev_song %}<a href="{{ '/songs/' | append: page.prev_song.key | append: '/' | relative_url }}" aria-label="Previous: {{ page.prev_song.title | escape }}">‹</a>{% endif %}
     {% if page.next_song %}<a href="{{ '/songs/' | append: page.next_song.key | append: '/' | relative_url }}" aria-label="Next: {{ page.next_song.title | escape }}">›</a>{% endif %}
   </nav>
+  <a class="all" href="{{ '/' | relative_url }}">All songs</a>
+  </div>
 </header>
 {% capture boxes %}{% for c in site.data.songchords[page.key] %}{% assign f = c | replace: "#", "sharp" | replace: "*", "star" | replace: "+", "plus" %}<img src="{{ '/assets/chords/' | append: f | append: '.svg' | relative_url }}" alt="{{ c | split: "~" | first }}" width="64" height="92">{% endfor %}{% endcapture %}
 <main class="sheet">

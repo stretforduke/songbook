@@ -67,9 +67,11 @@
   }
 
   function label() {
-    var box = document.querySelector('.key-change');
+    var box = document.querySelector('.key-change'), badge = document.querySelector('.key-badge');
     if (!box) return;
-    box.querySelector('.key-now').textContent = shift ? 'Key ' + (shift > 0 ? '+' : '\u2212') + Math.abs(shift) : 'Key';
+    var text = shift ? 'Key ' + (shift > 0 ? '+' : '\u2212') + Math.abs(shift) : '';
+    if (badge) badge.textContent = text;                 // phones show the key beside the title
+    box.querySelector('.key-now').textContent = text || 'Key';
     box.classList.toggle('shifted', !!shift);
   }
 
