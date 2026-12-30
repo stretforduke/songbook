@@ -4,6 +4,7 @@ title: "Thriller"
 artist: "Michael Jackson"
 difficulty: Hard
 books: [halloween]
+added: 2026-10-08
 ---
 <span class="label">Intro:</span> Thr-**(<u>Em</u>)**-ill-**(<u>Em</u>)**-er, thr-**(<u>G</u>)**-ill-**(<u>A7</u>)**-er **(<u>Em</u>)** night  
 

@@ -4,6 +4,7 @@ title: "Blockbuster"
 artist: "The Sweet"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span>  
 **(D)** **(<u>Dsus4</u>)**<span class="em">,</span> **(D)** **(<u>Dsus4</u>)**<span class="em">,</span> **(D)** **(<u>Dsus4</u>)**<span class="em">,</span> **(D)** **(<u>Dsus4</u>)**  

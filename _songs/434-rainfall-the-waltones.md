@@ -4,6 +4,7 @@ title: "Rainfall"
 artist: "The Waltones"
 difficulty: Easy
 books: [madchester]
+added: 2020-02-20
 ---
 <span class="label">Intro:</span> **(G)**  **(G)** **(G)**  **(G)**<span class="em">,</span> **(G)**  **(G)**  **(G)**  **(G)** <span class="label">[x2]</span>  
 

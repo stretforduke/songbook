@@ -4,6 +4,7 @@ title: "Everybody Needs Somebody to Love"
 artist: "Solomon Burke"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(C/)** **(F/)** **(Bb/)** **(F/)** <span class="label">[x4]</span>  
 

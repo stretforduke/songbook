@@ -4,6 +4,7 @@ title: "Eight Days A Week"
 artist: "The Beatles"
 difficulty: Easy
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(C)** **(D7)** **(F)** **(C)**  
 

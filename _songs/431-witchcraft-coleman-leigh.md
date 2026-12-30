@@ -4,6 +4,7 @@ title: "Witchcraft"
 artist: "Coleman & Leigh"
 difficulty: Hard
 books: [halloween]
+added: 2026-10-08
 ---
 **(D)** **(D)** **(D)** **(D)**    
 **(D)** Those fingers **(D)** in my hair  

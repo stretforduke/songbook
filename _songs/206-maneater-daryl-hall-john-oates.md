@@ -4,6 +4,7 @@ title: "Maneater"
 artist: "Daryl Hall & John Oates"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(Am)** **(Am)** **(G)** **(G)** **(F)** **(F)** **(G)** **(G)** <span class="label">[x2]</span>  
 

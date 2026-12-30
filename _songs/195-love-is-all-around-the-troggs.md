@@ -4,6 +4,7 @@ title: "Love Is All Around"
 artist: "The Troggs"
 difficulty: Easy
 books: [main, movie]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(F)** **(Gm)** **(Bb)** **(C)** <span class="label">[x2]</span>  
 

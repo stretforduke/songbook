@@ -4,6 +4,7 @@ title: "What’s New Pussycat?"
 artist: "Tom Jones"
 difficulty: Hard
 books: [movie]
+added: 2020-03-14
 ---
 <div class="chorus" markdown="1">
 <span class="label">Chorus:</span>  

@@ -4,6 +4,7 @@ title: "It’s a Marshmallow World"
 artist: "Darlene Love"
 difficulty: Medium
 books: [christmas]
+added: 2024-12-08
 ---
 **(D)** **(G)** **(D)** **(A7)**  
 **(D)** It's a marshmallow world in the **(D)**  winter  

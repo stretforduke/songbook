@@ -4,6 +4,7 @@ title: "All I Have to Do Is Dream"
 artist: "Everly Brothers"
 difficulty: Medium
 books: [main]
+added: 2026-12-30
 ---
 **(D/)** Dree-ee-ee-ee-**(Bm/)**-eam **(G/)** dream, dream, **(A/)** dre-eam  
 **(D/)** Dree-ee-ee-ee-**(Bm/)**-eam **(G/)** dream, dream, **(A/)** dream  

@@ -4,6 +4,7 @@ title: "I Wanna Be Like You"
 artist: "R. M. Sherman and R. B. Sherman"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(Am)** **(Am)** **(Am)**<span class="em">,</span> **(<u>Am</u>)** **(<u>E7</u>)**  
 

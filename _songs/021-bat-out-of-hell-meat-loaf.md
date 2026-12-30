@@ -4,6 +4,7 @@ title: "Bat Out of Hell"
 artist: "Meat Loaf"
 difficulty: Medium
 books: [main, halloween]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(C)** **(F)** **(C)** **(F)**  
 

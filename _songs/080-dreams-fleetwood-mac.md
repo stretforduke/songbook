@@ -4,6 +4,7 @@ title: "Dreams"
 artist: "Fleetwood Mac"
 difficulty: Easy
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(F)** **(G)** <span class="label">[x4]</span>  
 

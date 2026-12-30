@@ -2,7 +2,7 @@
 """Check the song files and work out the chord boxes. The website and PDF builds run this first.
 
 Writes _data/songchords.json and assets/chords/*.svg (both generated, not committed)."""
-import glob, html, json, os, re, sys
+import datetime, glob, html, json, os, re, sys
 
 # One chord inside a bracket: name, then optional bass note, "-Z" mark and beat slashes.
 TOKEN = re.compile(r'^([A-G][#b]?(?:maj|Maj|M|m|sus|s|dim|aug|add|\+|-)*[0-9]*(?:(?:sus|s|add|maj|b|#|\+)[0-9]+)*\*?)(/[A-G][#b]?)?(?:-Z)?[/~.…]*$')
@@ -85,6 +85,14 @@ def main():
             numbers[number]=path
         if front.get('difficulty') and front['difficulty'] not in ('Easy','Medium','Hard'):
             error('difficulty: must be Easy, Medium or Hard')
+        added=front.get('added','')
+        if not added:
+            print(f'::warning file={path}::"added:" is missing, so the date this song was added is not known. For example  added: {datetime.date.today()}')
+        else:
+            try:
+                if not re.fullmatch(r'\d{4}-\d\d-\d\d',added): raise ValueError
+                datetime.date.fromisoformat(added)
+            except ValueError: error(f'added: must be a date like 2026-12-30 (year-month-day), not {added}')
         title=front.get('title','').strip('"')
         body=re.sub(r'<[^>]+>|\*\*|\\','',m[2])
         used=[]

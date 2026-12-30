@@ -4,6 +4,7 @@ title: "Brimful of Asha"
 artist: "Cornershop"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(A)** **(E/)** **(D/)** <span class="label">[x4]</span>  
 

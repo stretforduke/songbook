@@ -4,6 +4,7 @@ title: "Hungry Like the Wolf"
 artist: "Duran Duran"
 difficulty: Medium
 books: [main, halloween]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(E)** **(E)** **(E)** **(E)**  
 

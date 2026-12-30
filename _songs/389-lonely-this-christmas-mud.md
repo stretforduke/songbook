@@ -4,6 +4,7 @@ title: "Lonely This Christmas"
 artist: "Mud"
 difficulty: Easy
 books: [christmas]
+added: 2024-12-08
 ---
 <span class="label">Intro:</span> **(A)** **(A)** **(F#m)** **(F#m)** **(D)** **(D)** **(E7)** **(E7)**  
 

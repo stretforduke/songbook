@@ -4,6 +4,7 @@ title: "Delilah"
 artist: "Tom Jones"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 **(Am)** **(E7)** **(Am)** **(E7)**  

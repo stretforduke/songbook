@@ -4,6 +4,7 @@ title: "Jingle Bells"
 artist: "JS Pierpoint"
 difficulty: Easy
 books: [christmas]
+added: 2024-12-08
 ---
 <span class="label">Intro:</span>  
 **(F)** <span class="struck">Oh, what fun it</span> **(C)** <span class="struck">is to ride</span>  

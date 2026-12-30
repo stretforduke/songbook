@@ -4,6 +4,7 @@ title: "Come on Eileen"
 artist: "Dexy’s Midnight Runners"
 difficulty: Hard
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 **(C/)** **(G/)**<span class="em">,</span> **(C/)** **(F/)**<span class="em">,</span> **(Fm/)** **(C/)** **(G)** <span class="label">[x2]</span>  

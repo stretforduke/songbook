@@ -4,6 +4,7 @@ title: "Girl Like You, A"
 artist: "Edwyn Collins"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 **(Bm)** **(Em/)** **(A/)**<span class="em">,</span> **(Bm)** **(Em/)** **(Bm/)** <span class="label">[x2]</span>  

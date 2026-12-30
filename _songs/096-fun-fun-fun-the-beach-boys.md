@@ -4,6 +4,7 @@ title: "Fun, Fun, Fun"
 artist: "The Beach Boys"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(A)** **(A)** **(D)** **(D)**<span class="em">,</span> **(G)** **(G)** **(D)** **(D)**<span class="em">,</span> **(A)** **(G)** **(D)** **(A)**  
 

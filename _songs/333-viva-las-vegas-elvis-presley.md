@@ -4,6 +4,7 @@ title: "Viva Las Vegas"
 artist: "Elvis Presley"
 difficulty: Easy
 books: [main, movie]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(G)** **(G)** **(G)** **(G)**  
 

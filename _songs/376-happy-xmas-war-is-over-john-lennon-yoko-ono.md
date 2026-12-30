@@ -4,6 +4,7 @@ title: "Happy Xmas (War Is Over)"
 artist: "John Lennon & Yoko Ono"
 difficulty: Medium
 books: [christmas]
+added: 2024-12-08
 ---
 So this is **(G)** Christmas, and what have you **(Am)** done?  
 Another year **(D)** over, a new one just **(G)** begun  

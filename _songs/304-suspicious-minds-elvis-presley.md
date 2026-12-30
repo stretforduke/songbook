@@ -4,6 +4,7 @@ title: "Suspicious Minds"
 artist: "Elvis Presley"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span>  
 **(G)** <span class="struck">We're caught in a trap,</span> **(C)** <span class="struck">I can't walk out</span>  

@@ -4,6 +4,7 @@ title: "Never Gonna Give You Up"
 artist: "Rick Astley"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span>  
 <span class="struck">Never gonna</span> **(Am)** <span class="struck">give you</span> **(G)** <span class="struck">up</span>  

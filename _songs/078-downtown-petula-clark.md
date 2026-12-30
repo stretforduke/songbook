@@ -4,6 +4,7 @@ title: "Downtown"
 artist: "Petula Clark"
 difficulty: Hard
 books: [main]
+added: 2026-02-23
 ---
 **(C)**<span class="em">,</span> **(F/)** **(G7/)**<span class="em">,</span> **(C)**<span class="em">,</span> **(F/)** **(G7/)**  
 **(C/)** When you’re a-**(Em/)**-lone and life is **(F/)** making you **(G7/)** lonely  

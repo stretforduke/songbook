@@ -4,6 +4,7 @@ title: "I Fought the Law"
 artist: "Bobby Fuller Four"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(D)** **(G/)** **(D/)**<span class="em">,</span> **(D)** **(<u>A</u>)** **(<u>G</u>)** **(<u>F#m</u>)** **(<u>D</u>)**  
 

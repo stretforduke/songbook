@@ -4,6 +4,7 @@ title: "When Doves Cry"
 artist: "Prince"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(<u>F</u>)** **(Am/)** **(<u>G</u>)**<span class="em">,</span> **(F/)** **(<u>Am</u>)** **(<u>G</u>)** <span class="label">[x4]</span>  
 

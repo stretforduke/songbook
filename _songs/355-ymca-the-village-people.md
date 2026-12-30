@@ -4,6 +4,7 @@ title: "YMCA"
 artist: "The Village People"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 **(C)** Young man, there’s no need to feel down, I said  
 **(Am)** Young man, pick yourself off the ground, I said  

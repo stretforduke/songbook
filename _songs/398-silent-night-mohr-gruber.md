@@ -4,6 +4,7 @@ title: "Silent Night"
 artist: "Mohr & Gruber"
 difficulty: Easy
 books: [christmas]
+added: 2024-12-08
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 **(D)** <span class="struck">Sleep in</span> **(D7)** <span class="struck">heavenly</span> **(G)** <span class="struck">peace</span> **(Em)**  

@@ -4,6 +4,7 @@ title: "(Don’t Fear) The Reaper"
 artist: "Blue Öyster Cult"
 difficulty: Hard
 books: [halloween]
+added: 2026-10-08
 ---
 <span class="label">Intro:</span> **(Am/)** **(G/)** **(F/)** **(G/)** <span class="label">[x2]</span>  
 

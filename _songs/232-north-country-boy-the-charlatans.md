@@ -4,6 +4,7 @@ title: "North Country Boy"
 artist: "The Charlatans"
 difficulty: Medium
 books: [main, madchester]
+added: 2026-02-23
 ---
 <span class="label">Intro: [riff for A cord throughout]</span>  
 **(A)**<span class="em">-</span>**(A)**<span class="em">-</span>**(A)**<span class="em">-</span>**(Asus4)** <span class="label">[x4]</span>  

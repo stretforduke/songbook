@@ -4,6 +4,7 @@ title: "Rotterdam (or Anywhere)"
 artist: "The Beautiful South"
 difficulty: Medium
 books: [main]
+added: 2026-12-30
 ---
 <span class="label">Intro:</span> **(C6/)** **(Fmaj7/)** **(Cmaj7/)** **(Fmaj7/)** **(Cmaj7/)** **(Fmaj7/)** <span class="label">[x2]</span>  
 

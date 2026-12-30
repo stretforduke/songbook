@@ -4,6 +4,7 @@ title: "Jingle Bells"
 artist: "Frank Sinatra"
 difficulty: Easy
 books: [christmas]
+added: 2024-12-08
 ---
 <span class="label">Intro:</span>  
 **(C)** **(G)** **(D/)** **(D7/)** **(G)** I love those  

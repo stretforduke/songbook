@@ -4,6 +4,7 @@ title: "Hit the Road Jack"
 artist: "Ray Charles"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(Am)** **(G)** **(F)** **(E7)** <span class="label">[x2]</span>  
 

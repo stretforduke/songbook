@@ -4,6 +4,7 @@ title: "Murder on the Dancefloor"
 artist: "Sophie Ellis-Bextor"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(A/)** **(E/)** **(Bm7/)** **(Dmaj7/)** <span class="label">[x2]</span>  
 

@@ -4,6 +4,7 @@ title: "You've Got To Hide Your Love Away"
 artist: "The Beatles"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">[1-2-3, 2-2-3]</span>  
 

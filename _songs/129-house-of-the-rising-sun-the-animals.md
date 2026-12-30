@@ -4,6 +4,7 @@ title: "House of the Rising Sun"
 artist: "The Animals"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(Em)** **(G)** **(A)** **(C)**<span class="em">,</span> **(Em)** **(B7)** **(Em)** **(B7)**  
 

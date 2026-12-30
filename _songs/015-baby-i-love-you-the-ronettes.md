@@ -4,6 +4,7 @@ title: "Baby I Love You"
 artist: "The Ronettes"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(G)** **(C/)** **(D/)** <span class="label">[x3]</span>  
 

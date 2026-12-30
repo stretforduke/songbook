@@ -4,6 +4,7 @@ title: "Valerie"
 artist: "The Zutons"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span>  
 <span class="struck">Well some-</span>**(C)**<span class="struck">-times I go out by myself</span>  

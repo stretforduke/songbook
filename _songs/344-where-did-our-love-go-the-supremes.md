@@ -4,6 +4,7 @@ title: "Where Did Our Love Go?"
 artist: "The Supremes"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(Z)** **(Z)**  
 

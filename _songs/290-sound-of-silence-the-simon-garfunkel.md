@@ -4,6 +4,7 @@ title: "Sound of Silence (The)"
 artist: "Simon & Garfunkel"
 difficulty: Easy
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(Em)**  
 

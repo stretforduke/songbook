@@ -4,6 +4,7 @@ title: "Spellbound"
 artist: "Siouxsie and the Banshees"
 difficulty: Medium
 books: [halloween]
+added: 2026-10-08
 ---
 <span class="label">Intro:</span> **(Dm7)** **(Csus4)** **(G7)** **(G7sus4)** <span class="label">[x2]</span>  
 

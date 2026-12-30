@@ -4,6 +4,7 @@ title: "(What's So Funny Bout) Peace, Love & Understanding"
 artist: "Nick Lowe"
 difficulty: Easy
 books: [main]
+added: 2026-12-30
 ---
 <span class="label">Intro:</span> **(G//)**<span class="em">-</span>**(<u>D</u>)** **(C)** <span class="label">[x2]</span>  
 

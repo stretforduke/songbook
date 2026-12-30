@@ -4,6 +4,7 @@ title: "Spooky"
 artist: "Classics IV"
 difficulty: Medium
 books: [halloween]
+added: 2026-10-08
 ---
 **(Em7)** **(F#m)** **(Em7)** **(F#m)**  
 

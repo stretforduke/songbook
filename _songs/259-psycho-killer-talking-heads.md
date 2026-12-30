@@ -4,6 +4,7 @@ title: "Psycho Killer"
 artist: "Talking Heads"
 difficulty: Medium
 books: [main, halloween]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(A7)** **(A7/)** **(G/)** <span class="label">[x4]</span>  
 

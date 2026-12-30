@@ -4,6 +4,7 @@ title: "Like a Prayer"
 artist: "Madonna"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro: [single strums]</span>  
 **(<u>Dm</u>)** Life is a **(<u>C</u>)** my-**(<u>Gm</u>)**-ste-**(<u>Dm</u>)**-ry  

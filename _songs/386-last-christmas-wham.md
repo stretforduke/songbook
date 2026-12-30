@@ -4,6 +4,7 @@ title: "Last Christmas"
 artist: "Wham!"
 difficulty: Easy
 books: [christmas]
+added: 2024-12-08
 ---
 <span class="label">[Join in on Kazoo]</span>  
 <span class="label">Intro:</span> **(A)** **(A)** **(F#m)** **(F#m)** **(Bm)** **(Bm)** **(E7)** **(E7)**  

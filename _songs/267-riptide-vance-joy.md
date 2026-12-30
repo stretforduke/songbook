@@ -4,6 +4,7 @@ title: "Riptide"
 artist: "Vance Joy"
 difficulty: Easy
 books: [main]
+added: 2026-02-23
 ---
 Intro: **(Am)** **(G)** **(C)** [x2]  
 

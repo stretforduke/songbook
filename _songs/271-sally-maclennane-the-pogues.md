@@ -4,6 +4,7 @@ title: "Sally MacLennane"
 artist: "The Pogues"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(G/)** **(D/)** **(A/)** **(D/)**  
 

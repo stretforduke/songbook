@@ -4,6 +4,7 @@ title: "Roll Away the Stone"
 artist: "Mott the Hoople"
 difficulty: Hard
 books: [main]
+added: 2026-12-30
 ---
 <span class="label">Intro:</span> **(Am)** **(Am7)** **(F)** **(E7)** <span class="label">[x2]</span>  
 

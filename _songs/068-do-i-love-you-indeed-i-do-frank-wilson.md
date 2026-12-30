@@ -4,6 +4,7 @@ title: "Do I Love You (Indeed I Do)"
 artist: "Frank Wilson"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro: Softly</span> **(G)** **(C)** <span class="label">[x4]   
 [Join in on Kazoo]</span> **(G)** **(C)** <span class="label">[x4]</span>  

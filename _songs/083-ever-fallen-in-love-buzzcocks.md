@@ -4,6 +4,7 @@ title: "Ever Fallen in Love"
 artist: "Buzzcocks"
 difficulty: Hard
 books: [main, madchester]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span>  
 <span class="struck">You</span> **(Dm)** <span class="struck">spurn my natural emotions</span> **(<u>C</u>)**  

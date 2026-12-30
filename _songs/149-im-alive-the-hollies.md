@@ -4,6 +4,7 @@ title: "I’m Alive"
 artist: "The Hollies"
 difficulty: Medium
 books: [main, madchester]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span>  
 **(C)** Di di di di **(F/)** di **(Bb/)** di di di di di  

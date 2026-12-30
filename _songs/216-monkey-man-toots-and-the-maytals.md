@@ -4,6 +4,7 @@ title: "Monkey Man"
 artist: "Toots and the Maytals"
 difficulty: Easy
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span>  
 **(<u>G</u>)** **(<u>G</u>)**<span class="em">,</span> **(<u>G</u>)** **(<u>G</u>)** **(<u>G</u>)**<span class="em">,</span> **(<u>C</u>)** **(<u>D</u>)**<span class="em">,</span> **(<u>G</u>)** **(<u>G</u>)** **(<u>G</u>)**  

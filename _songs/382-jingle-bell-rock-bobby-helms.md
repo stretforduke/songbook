@@ -4,6 +4,7 @@ title: "Jingle Bell Rock"
 artist: "Bobby Helms"
 difficulty: Medium
 books: [christmas]
+added: 2024-12-08
 ---
 **(D\*/)** Jingle bell, **(DM7/)** jingle bell, **(D6/)** jingle bell **(D/)** rock  
 **(D)** Jingle bells swing and **(Em/)** jingle bells **(A7/)** ring  

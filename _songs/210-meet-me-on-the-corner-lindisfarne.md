@@ -4,6 +4,7 @@ title: "Meet Me On The Corner"
 artist: "Lindisfarne"
 difficulty: Hard
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span>  
 **(G)** <span class="struck">Hey Mister</span> **(D)** <span class="struck">Dream-Seller,</span> **(Em)** <span class="struck">where have you</span> **(D)** <span class="struck">been</span>  

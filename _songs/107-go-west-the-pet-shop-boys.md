@@ -4,6 +4,7 @@ title: "Go West"
 artist: "The Pet Shop Boys"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(C)** **(G)** **(Am)** **(Em)**<span class="em">,</span> **(F)** **(C)** **(Dm7)** **(G)** <span class="label">[x2]</span>  
 

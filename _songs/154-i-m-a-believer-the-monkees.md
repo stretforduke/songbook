@@ -4,6 +4,7 @@ title: "I'm a Believer"
 artist: "The Monkees"
 difficulty: Easy
 books: [main, movie]
+added: 2026-02-23
 ---
 
 <span class="label">Intro:</span> **(G7/)**<span class="em">\*</span> **(C/)** **(D)** **(D)**  

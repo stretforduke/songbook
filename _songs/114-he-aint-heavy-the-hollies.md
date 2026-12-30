@@ -4,6 +4,7 @@ title: "He Ain’t Heavy"
 artist: "The Hollies"
 difficulty: Medium
 books: [main, madchester]
+added: 2026-02-23
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 **(G)** **(G)** **(D)** **(D)** **(Em)** **(Em)** **(<u>D</u>)**  

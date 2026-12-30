@@ -4,6 +4,7 @@ title: "Starman"
 artist: "David Bowie"
 difficulty: Hard
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span>  
 **(G)** **(Dmaj7)**<span class="em">,</span> **(G)** Hey now, now **(Dmaj7)** Oh, oh, oh  

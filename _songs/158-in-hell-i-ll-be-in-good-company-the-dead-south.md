@@ -4,6 +4,7 @@ title: "In Hell I'll Be In Good Company"
 artist: "The Dead South"
 difficulty: Hard
 books: [main, halloween]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span>  
 **(Gm)** **(Gm)** **(Gm)** **(Gm)**  

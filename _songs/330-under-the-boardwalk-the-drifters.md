@@ -4,6 +4,7 @@ title: "Under the Boardwalk"
 artist: "The Drifters"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span>  
 <span class="struck">On a</span> **(G)** <span class="struck">blanket with my ba-</span>**(D)**<span class="struck">-by is where I'll</span> **(G)** <span class="struck">be</span>  

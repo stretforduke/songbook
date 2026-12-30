@@ -4,6 +4,7 @@ title: "That Old Black Magic"
 artist: "Arlen & Mercer"
 difficulty: Hard
 books: [halloween]
+added: 2026-10-08
 ---
 <span class="label">Intro:</span> **(D)** **(Bm7)** **(D)** **(Bm7)**  
 

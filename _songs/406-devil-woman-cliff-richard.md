@@ -4,6 +4,7 @@ title: "Devil Woman"
 artist: "Cliff Richard"
 difficulty: Medium
 books: [halloween]
+added: 2026-10-08
 ---
 <span class="label">Intro:</span> **(D)** **(G)** **(F/)** **(C/)** **(D)** <span class="label">[x2]</span>  
 

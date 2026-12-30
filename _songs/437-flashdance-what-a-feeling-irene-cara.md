@@ -4,6 +4,7 @@ title: "Flashdance… What a Feeling"
 artist: "Irene Cara"
 difficulty: Hard
 books: [movie]
+added: 2020-03-14
 ---
 <span class="label">Intro:</span> **(A)** **(E)** **(Bm)** **(F#m)**  
 

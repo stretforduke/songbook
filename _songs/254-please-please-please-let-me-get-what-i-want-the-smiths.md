@@ -4,6 +4,7 @@ title: "Please Please Please Let Me Get What I Want"
 artist: "The Smiths"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 **(Dmaj7)** Good **(A)** times for a **(D)** change **(A)**  
 See the luck I've **(F#m)** had  

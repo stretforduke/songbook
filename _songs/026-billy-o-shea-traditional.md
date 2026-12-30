@@ -4,6 +4,7 @@ title: "Billy O'Shea"
 artist: "Traditional"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span>  
 **(D)** **(G)** **(D)** **(A)** <span class="em">,</span> **(D)** **(G)** **(D/)** **(A/)** **(D)**  

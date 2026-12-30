@@ -4,6 +4,7 @@ title: "Gary Gilmore’s Eyes"
 artist: "The Adverts"
 difficulty: Medium
 books: [halloween]
+added: 2026-10-08
 ---
 **(Em)** **(Em)** **(Em)** Gary Gilmore’s **(Em)** Eyes <span class="label">[2-3-4]</span>  
 

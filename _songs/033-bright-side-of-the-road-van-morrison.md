@@ -4,6 +4,7 @@ title: "Bright Side of the Road"
 artist: "Van Morrison"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(C)** **(Em)** **(F)** **(G)**<span class="em">,</span> **(C)** **(F)** **(C)** **(G)**  
 

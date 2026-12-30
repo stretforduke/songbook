@@ -4,6 +4,7 @@ title: "My Girl"
 artist: "The Temptations"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(C)**<span class="em">(2-3-4)</span> **(C)** <span class="em">(2-3-4)</span> **(C)** **(C)**  
 

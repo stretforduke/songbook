@@ -4,6 +4,7 @@ title: "Paint it Black"
 artist: "The Rolling Stones"
 difficulty: Medium
 books: [main, halloween]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(Em)** **(Em)** **(Em)** **(Em)**  
 

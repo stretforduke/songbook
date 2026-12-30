@@ -4,6 +4,7 @@ title: "Tears Of A Clown"
 artist: "Smokey Robinson and the Miracles"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(G/)** **(C/)** **(F/)** Oh, **(C/)** yeah, **(G/)** yeah, yeah **(C/)** **(F/)**  
 

@@ -4,6 +4,7 @@ title: "Jailhouse Rock"
 artist: "Elvis Presley"
 difficulty: Medium
 books: [main, movie]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(<u>Db</u>)**<span class="em">-</span>**(<u>D</u>)** **(<u>Z</u>)** **(<u>Z</u>)**<span class="em">,</span> **(<u>Db</u>)**<span class="em">-</span>**(<u>D</u>)** **(<u>Z</u>)** **(<u>Z</u>)**  
 

@@ -4,6 +4,7 @@ title: "Sweet Caroline"
 artist: "Neil Diamond"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 **(G7)** Doodle-oo doodle **(G7)** doodle-oo doodle-oo <span class="label">[x2]</span>  

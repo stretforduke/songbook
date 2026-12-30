@@ -4,6 +4,7 @@ title: "Rudolph the Red Nosed Reindeer"
 artist: "Johnny Marks"
 difficulty: Easy
 books: [christmas]
+added: 2024-12-08
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 **(C)** <span class="struck">Rudolph, the red-nosed reindeer, had a very shiny</span> **(G)** <span class="struck">nose</span>  

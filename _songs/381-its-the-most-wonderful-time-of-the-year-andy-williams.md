@@ -4,6 +4,7 @@ title: "It’s the Most Wonderful Time of the Year"
 artist: "Andy Williams"
 difficulty: Hard
 books: [christmas]
+added: 2024-12-08
 ---
 <span class="label">[1-2-3, 2-2-3]</span>  
 <span class="label">Intro:</span> **(C)** **(Am)** **(Dm)** **(G)** <span class="label">[x2]</span>  

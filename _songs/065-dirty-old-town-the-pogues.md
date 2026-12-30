@@ -4,6 +4,7 @@ title: "Dirty Old Town"
 artist: "The Pogues"
 difficulty: Easy
 books: [main, madchester]
+added: 2026-02-23
 ---
 <span class="label">Intro: [Join in on kazoo]</span>  
 **(N/C)** <span class="struck">I found my</span> **(G)** <span class="struck">love, by the</span> **(C/)** <span class="struck">gas works</span> **(G)** <span class="struck">croft</span>  

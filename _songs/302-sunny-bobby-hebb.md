@@ -4,6 +4,7 @@ title: "Sunny"
 artist: "Bobby Hebb"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(Em/)** **(C/)** **(Em6/)** **(C/)**<span class="em">,</span> **(Em/)** **(C/)** **(Em6/)** **(C/)**  
 

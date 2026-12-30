@@ -4,6 +4,7 @@ title: "Crash"
 artist: "The Primatives"
 difficulty: Easy
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(G)** **(C)** **(D)** **(C)**<span class="em">,</span> **(G)** **(C)** **(D)** **(<u>C</u>)**  
 

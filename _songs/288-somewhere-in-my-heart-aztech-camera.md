@@ -4,6 +4,7 @@ title: "Somewhere in My Heart"
 artist: "Aztech Camera"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(<u>A</u>)** **(<u>A</u>)** **(<u>G</u>)** <span class="label">[2 3 4],</span> **(<u>G</u>)** **(<u>G</u>)** **(<u>F</u>)** <span class="label">[2 3 4]</span>  
 

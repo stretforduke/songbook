@@ -4,6 +4,7 @@ title: "Blue Christmas"
 artist: "Elvis Presley"
 difficulty: Medium
 books: [christmas]
+added: 2024-12-08
 ---
 <span class="em">Count in: 2-3-4-1</span>  
 

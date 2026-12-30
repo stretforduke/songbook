@@ -4,6 +4,7 @@ title: "Love Will Tear Us Apart Again"
 artist: "Joy Division"
 difficulty: Medium
 books: [main, madchester]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(D7)** **(D7)** **(D7)** **(D7)**  
 

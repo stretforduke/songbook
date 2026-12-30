@@ -4,6 +4,7 @@ title: "Dedicated Follower of Fashion"
 artist: "The Kinks"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(<u>C</u>)** **(<u>C</u>)** **(<u>Csus4</u>)** **(<u>Csus4</u>)**<span class="em">,</span> **(<u>C</u>)** **(<u>C</u>)** **(<u>Csus4</u>)** **(<u>Csus4</u>)**<span class="em">,</span> **(<u>C</u>)**  
 

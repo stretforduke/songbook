@@ -4,6 +4,7 @@ title: "Jumpin’ Jack Flash"
 artist: "The Rolling Stones"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span>  
 **(B)** **(E7/)** **(A/)** <span class="label">[x3]</span>  

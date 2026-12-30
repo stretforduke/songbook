@@ -4,6 +4,7 @@ title: "True Faith"
 artist: "New Order"
 difficulty: Medium
 books: [main, madchester]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(Dm)** **(F)** **(C)** **(G)**<span class="em">,</span> **(Dm)** **(F)** **(C)** **(G)**<span class="em">,</span> **(Dm)** **(F)** **(C)** **(Bb)** **(Bb)**  
 

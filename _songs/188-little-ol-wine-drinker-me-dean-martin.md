@@ -4,6 +4,7 @@ title: "Little Ol’ Wine Drinker Me"
 artist: "Dean Martin"
 difficulty: Easy
 books: [main]
+added: 2026-02-23
 ---
 **(G)** **(D7)** **(G)** **(G)**  
 

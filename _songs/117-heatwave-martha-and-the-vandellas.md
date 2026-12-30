@@ -4,6 +4,7 @@ title: "Heatwave"
 artist: "Martha and the Vandellas"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span>  
 **(D)** **(D)** **(D)** **(D)**  

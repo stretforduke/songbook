@@ -4,6 +4,7 @@ title: "Teenage Kicks"
 artist: "The Undertones"
 difficulty: Easy
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(C)** **(<u>Cmaj7</u>)** **(Am)** **(<u>Cmaj7</u>)** <span class="label">[x2]</span>  
 

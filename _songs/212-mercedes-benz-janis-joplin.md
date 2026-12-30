@@ -4,6 +4,7 @@ title: "Mercedes Benz"
 artist: "Janis Joplin"
 difficulty: Easy
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(G)** **(Em)** **(D7)** **(G)**  
 

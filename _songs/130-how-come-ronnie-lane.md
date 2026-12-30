@@ -4,6 +4,7 @@ title: "How Come"
 artist: "Ronnie Lane"
 difficulty: Easy
 books: [main, halloween]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(C)** **(C)** **(C)** **(C)**  
 **(C)** How come when I cut the **(C)** ace of hearts  

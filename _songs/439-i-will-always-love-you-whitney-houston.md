@@ -4,6 +4,7 @@ title: "I Will Always Love You"
 artist: "Whitney Houston"
 difficulty: Medium
 books: [movie]
+added: 2020-03-14
 ---
 <span class="label">Intro:</span>  
 **(C/)** **(G)**  

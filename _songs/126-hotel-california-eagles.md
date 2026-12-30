@@ -4,6 +4,7 @@ title: "Hotel California"
 artist: "Eagles"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span>  
 **(Am)** <span class="struck">On a dark desert highway,</span> **(E7)** <span class="struck">cool wind in my hair</span>  

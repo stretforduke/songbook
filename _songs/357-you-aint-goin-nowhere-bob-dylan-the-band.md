@@ -4,6 +4,7 @@ title: "You Ain’t Goin’ Nowhere"
 artist: "Bob Dylan & The Band"
 difficulty: Easy
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(G)** **(G)** **(G)** **(G)**  
 

@@ -4,6 +4,7 @@ title: "With a Little Help from My Friends"
 artist: "The Beatles"
 difficulty: Easy
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(G)** **(G)**  
 

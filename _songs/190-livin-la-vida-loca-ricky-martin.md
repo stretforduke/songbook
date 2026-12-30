@@ -4,6 +4,7 @@ title: "Livin’ la Vida Loca"
 artist: "Ricky Martin"
 difficulty: Medium
 books: [main, halloween]
+added: 2026-02-23
 ---
 <span class="label">Intro: [join in on kazoo]</span> **(Bm)** **(Bm)** **(Bm)** **(Bm)**  
 

@@ -4,6 +4,7 @@ title: "Pretty Woman"
 artist: "Roy Orbison"
 difficulty: Hard
 books: [main, movie]
+added: 2026-02-23
 ---
 
 <span class="label">Intro:</span> **(Z)** **(Z)** **(Z)** **(Z)**<span class="em">,</span> **(E7)** **(E7)** **(E7)** **(E7)**  

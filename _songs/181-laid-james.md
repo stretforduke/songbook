@@ -4,6 +4,7 @@ title: "Laid"
 artist: "James"
 difficulty: Easy
 books: [main, madchester]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span>  
 **(C/)** **(<u>Csus4</u>)** **(<u>C</u>)** **(G)** <span class="label">[x3]</span>  

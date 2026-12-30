@@ -4,6 +4,7 @@ title: "You Never Can Tell"
 artist: "Chuck Berry"
 difficulty: Easy
 books: [main, movie]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(C)** **(C)**  
 

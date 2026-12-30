@@ -4,6 +4,7 @@ title: "Stand And Deliver"
 artist: "Adam And the Ants"
 difficulty: Hard
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span>  
 **(C)** <span class="struck">Stand and del-</span>**(G)**<span class="struck">-iver, your</span> **(F)** <span class="struck">money or your life!</span> **(C/)** **(G/)**  

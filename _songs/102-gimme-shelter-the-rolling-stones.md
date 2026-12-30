@@ -4,6 +4,7 @@ title: "Gimme Shelter"
 artist: "The Rolling Stones"
 difficulty: Medium
 books: [main, movie]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(C#)** **(B)** **(A)** **(B)** <span class="label">[x4]</span>  
 

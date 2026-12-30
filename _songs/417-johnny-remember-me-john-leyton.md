@@ -4,6 +4,7 @@ title: "Johnny Remember Me"
 artist: "John Leyton"
 difficulty: Medium
 books: [halloween]
+added: 2026-10-08
 ---
 <span class="label">Intro:</span>  
 **(<u>Dm</u>)** Ooooohhh… **(<u>C</u>)** ooohhh… **(Dm)** ooohhhh… **(Dm)** **(Dm)** **(Dm)**  

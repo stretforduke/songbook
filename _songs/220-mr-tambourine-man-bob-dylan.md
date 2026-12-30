@@ -4,6 +4,7 @@ title: "Mr Tambourine Man"
 artist: "Bob Dylan"
 difficulty: Easy
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(D)** **(Dsus2)** <span class="label">[x2]</span>  
 

@@ -4,6 +4,7 @@ title: "Panic"
 artist: "The Smiths"
 difficulty: Medium
 books: [main, madchester]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(C)** **(D/)** **(<u>Bb</u>)** **(<u>F</u>)**  
 

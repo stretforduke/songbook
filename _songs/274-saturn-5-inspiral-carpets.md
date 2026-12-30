@@ -4,6 +4,7 @@ title: "Saturn 5"
 artist: "Inspiral Carpets"
 difficulty: Medium
 books: [main, madchester]
+added: 2026-02-23
 ---
 **(G)** **(C/)** **(<u>Csus4</u>)** **(<u>C</u>)** <span class="label">[x4]</span>  
 

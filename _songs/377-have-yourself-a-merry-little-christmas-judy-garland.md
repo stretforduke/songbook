@@ -4,6 +4,7 @@ title: "Have Yourself A Merry Little Christmas"
 artist: "Judy Garland"
 difficulty: Medium
 books: [christmas]
+added: 2024-12-08
 ---
 <span class="label">Intro:</span>  
 **(C/)** <span class="struck">Have your</span><span class="em"><span class="struck">-</span></span>**(Am/)**<span class="struck">-self</span>  

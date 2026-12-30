@@ -4,6 +4,7 @@ title: "Born to be Wild"
 artist: "Steppenwolf"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(Em)** **(Em)**<span class="em">,</span> **(Em)** **(Em)**<span class="em">,</span> **(Em)** **(Em)**<span class="em">,</span> **(Em)** **(Em)**<span class="em">,</span>  
 

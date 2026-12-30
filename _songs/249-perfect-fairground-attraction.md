@@ -4,6 +4,7 @@ title: "Perfect"
 artist: "Fairground Attraction"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 I don't **(C)** want **(C)** half hearted love **(G)** affairs  
 **(G)** I need some-**(C)**-one **(C)** who really **(G)** cares  

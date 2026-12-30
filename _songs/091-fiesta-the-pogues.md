@@ -4,6 +4,7 @@ title: "Fiesta"
 artist: "The Pogues"
 difficulty: Easy
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro: [slow, join in on kazoo]</span>  
 Da-da, da-da, **(G)** da… **(G)** da-da, **(D7)** da…  

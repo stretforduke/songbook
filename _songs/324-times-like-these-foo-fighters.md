@@ -4,6 +4,7 @@ title: "Times Like These"
 artist: "Foo Fighters"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro: [riff x2]</span>  
 **(<u>Dadd4</u>)**<span class="em">-</span>**(<u>D</u>)**<span class="em">-</span>**(<u>D</u>)**<span class="em">-</span>**(<u>Dadd4</u>)**<span class="em">-</span>**(<u>D</u>)** **(<u>Dadd4</u>)**<span class="em">-</span>**(<u>D</u>)**  

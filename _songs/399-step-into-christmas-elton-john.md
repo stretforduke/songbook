@@ -4,6 +4,7 @@ title: "Step Into Christmas"
 artist: "Elton John"
 difficulty: Medium
 books: [christmas]
+added: 2024-12-08
 ---
 <span class="label">[count in 1 2 3 4, 1]</span>  
 

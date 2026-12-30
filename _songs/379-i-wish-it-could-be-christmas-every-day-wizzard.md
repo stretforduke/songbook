@@ -4,6 +4,7 @@ title: "I Wish It Could Be Christmas Every Day"
 artist: "Wizzard"
 difficulty: Medium
 books: [christmas]
+added: 2024-12-08
 ---
 <span class="label">Intro:</span> **(C/)** **(G/)** **(F/)** **(C/)** **(F/)** **(C/)**   
 **(G7)**  

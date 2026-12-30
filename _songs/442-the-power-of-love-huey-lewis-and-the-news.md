@@ -4,6 +4,7 @@ title: "The Power of Love"
 artist: "Huey Lewis and the News"
 difficulty: Hard
 books: [movie]
+added: 2020-03-14
 ---
 <span class="label">Intro:</span>  
 **(C)** **(F)**<span class="em">,</span> **(C)** **(F)**<span class="em">,</span> **(C)** **(F)** **(<u>F</u>)**  

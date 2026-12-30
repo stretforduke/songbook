@@ -4,6 +4,7 @@ title: "Believe"
 artist: "Cher"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span>  
 **(C)** <span class="struck">Do you bel-</span>**(G)**<span class="struck">-ieve in life after</span> **(Dm)**<span class="struck"> love?</span> **(F)**  

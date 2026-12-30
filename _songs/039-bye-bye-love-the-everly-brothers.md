@@ -4,6 +4,7 @@ title: "Bye Bye Love"
 artist: "The Everly Brothers"
 difficulty: Easy
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span>  
 **(A)** **(C/)** **(D/)**  

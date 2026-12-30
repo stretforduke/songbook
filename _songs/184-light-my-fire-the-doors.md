@@ -4,6 +4,7 @@ title: "Light My Fire"
 artist: "The Doors"
 difficulty: Hard
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(Am)** **(F#m)**<span class="em">,</span> **(Am)** **(F#m)**  
 

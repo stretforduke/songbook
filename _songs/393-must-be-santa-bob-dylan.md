@@ -4,6 +4,7 @@ title: "Must Be Santa"
 artist: "Bob Dylan"
 difficulty: Medium
 books: [christmas]
+added: 2024-12-08
 ---
 <span class="label">Intro:</span> **(G)** **(G)** **(G)** **(G)**  
 

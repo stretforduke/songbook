@@ -4,6 +4,7 @@ title: "La Bamba"
 artist: "Richie Valens"
 difficulty: Easy
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(C/)** **(F/)** **(G/)** **(F/)**<span class="em">,</span> **(C/)** **(F/)** **(<u>G</u>)**  
 

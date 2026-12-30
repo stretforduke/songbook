@@ -4,6 +4,7 @@ title: "Pink Pony Club"
 artist: "Chappell Roan"
 difficulty: Medium
 books: [main]
+added: 2026-12-30
 ---
 **(<u>A</u>)** **(<u>A</u>)** **(<u>A</u>)** **(<u>A</u>)**  
 **(<u>D</u>)** I know you **(<u>Em</u>)** wanted me to stay   

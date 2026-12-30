@@ -4,6 +4,7 @@ title: "Here Comes Your Man"
 artist: "Pixies"
 difficulty: Easy
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span>  
 **(<u>C7#9</u>)** <span class="label">[let ring] [2 3 4]</span>  

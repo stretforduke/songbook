@@ -4,6 +4,7 @@ title: "Where Do You Go to My Lovely"
 artist: "Peter Sarstedt"
 difficulty: Hard
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro: [join in on kazoo]</span> **(C)** **(Em)**<span class="em">,</span> **(F)** **(G/)** **(G7/)** **(G6/)** **(G/)**<span class="em">,</span> **(C)** **(C)**  
 

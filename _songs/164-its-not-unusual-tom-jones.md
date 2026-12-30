@@ -4,6 +4,7 @@ title: "It’s Not Unusual"
 artist: "Tom Jones"
 difficulty: Easy
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(C)** **(C)** **(Dm)** **(Dm)** <span class="label">[x2]</span>  
 

@@ -4,6 +4,7 @@ title: "(Sittin’ On The) Dock of the Bay"
 artist: "Otis Redding"
 difficulty: Easy
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro</span> **(G)** **(G)**  
 

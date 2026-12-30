@@ -4,6 +4,7 @@ title: "Fairtytale of New York"
 artist: "The Pogues"
 difficulty: Medium
 books: [christmas]
+added: 2024-12-08
 ---
 [In this song a Chord with a <span class="em">/</span> symbol lasts for 3 beats]  
 

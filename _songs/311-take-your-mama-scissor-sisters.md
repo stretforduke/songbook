@@ -4,6 +4,7 @@ title: "Take Your Mama"
 artist: "Scissor Sisters"
 difficulty: Medium
 books: [main]
+added: 2026-12-30
 ---
 <span class="label">Intro:</span> **(G)** **(F)** **(Am)** **(G)** <span class="label">[x2]</span>  
 

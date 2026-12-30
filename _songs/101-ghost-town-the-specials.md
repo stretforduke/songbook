@@ -4,6 +4,7 @@ title: "Ghost Town"
 artist: "The Specials"
 difficulty: Hard
 books: [main, halloween]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span>  
 **(<u>Cdim</u>)** **(<u>C#dim</u>)**<span class="em">,</span> **(<u>Ddim</u>)** **(<u>D#dim</u>)** **(<u>Edim</u>)** **(<u>Fdim</u>)**  

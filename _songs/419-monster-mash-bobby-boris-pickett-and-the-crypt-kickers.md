@@ -4,6 +4,7 @@ title: "Monster Mash"
 artist: "Bobby \"Boris\" Pickett and the Crypt-Kickers"
 difficulty: Easy
 books: [halloween]
+added: 2026-10-08
 ---
 <span class="label">Intro:</span> **(G)** **(G)** **(G)** **(G)**  
 

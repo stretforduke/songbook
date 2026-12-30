@@ -4,6 +4,7 @@ title: "Kids Are Alright, The"
 artist: "The Who"
 difficulty: Medium
 books: [main]
+added: 2026-12-30
 ---
 **(<u>D</u>)** I don't mind…  
 Other **(G/)** guys dancing **(A/)** with my **(D)** girl **(Gsus2/)** **(A/)**   

@@ -4,6 +4,7 @@ title: "If You Gotta Make a Fool of Somebody"
 artist: "Freddie and the Dreamers"
 difficulty: Medium
 books: [madchester]
+added: 2020-02-20
 ---
 <span class="label">Intro:</span> **(F)** **(Bb)** **(F)** **(Bb)** **(F)** **(Bb)** **(F)** **(F)**  
 

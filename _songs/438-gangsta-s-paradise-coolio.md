@@ -4,6 +4,7 @@ title: "Gangsta's Paradise"
 artist: "Coolio"
 difficulty: Medium
 books: [movie]
+added: 2020-03-14
 ---
 <span class="label">Intro:</span> **(G)** **(Em)** **(F#)** **(Bm)**  
 

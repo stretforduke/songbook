@@ -4,6 +4,7 @@ title: "Made Of Stone"
 artist: "The Stone Roses"
 difficulty: Medium
 books: [main, madchester]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span>  
 **(Em7)** **(Em6)** **(C)** **(Em)**<span class="em">,</span> **(Em7)** **(Em6)** **(C)** **(<u>Em</u>)**  

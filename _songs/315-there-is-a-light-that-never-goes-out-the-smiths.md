@@ -4,6 +4,7 @@ title: "There Is a Light That Never Goes Out"
 artist: "The Smiths"
 difficulty: Hard
 books: [main, madchester]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(<u>Gm</u>)** <span class="label">[2 3 4]</span> **(Bb)** **(C/)**  
 

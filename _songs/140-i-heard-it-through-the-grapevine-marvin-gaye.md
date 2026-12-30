@@ -4,6 +4,7 @@ title: "I Heard It Through the Grapevine"
 artist: "Marvin Gaye"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(Dm/)** **(<u>G7</u>)** **(<u>Dm</u>)**<span class="em">,</span> **(Dm/)** **(G7/)** <span class="label">[x5]</span>  
 

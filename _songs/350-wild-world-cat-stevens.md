@@ -4,6 +4,7 @@ title: "Wild World"
 artist: "Cat Stevens"
 difficulty: Medium
 books: [main]
+added: 2026-12-30
 ---
 <span class="label">Intro:</span>  
 **(Am/)** La la la la **(D7/)** la la la la lal   

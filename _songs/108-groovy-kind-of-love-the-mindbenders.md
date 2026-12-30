@@ -4,6 +4,7 @@ title: "Groovy Kind of Love"
 artist: "The Mindbenders"
 difficulty: Medium
 books: [main, madchester]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span>  
 <span class="struck">When I'm feeling</span> **(G)** <span class="struck">blue, all I have to</span> **(D)** <span class="struck">do</span>  

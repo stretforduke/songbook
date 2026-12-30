@@ -4,6 +4,7 @@ title: "It’s a Sin"
 artist: "The Pet Shop Boys"
 difficulty: Medium
 books: [main]
+added: 2026-12-30
 ---
 <span class="label">Intro:</span> **(Am)** **(Dm)** **(G)** **(C)** **(F)** **(Dm)** **(E7)** **(E7)**  
 **(Am)** When I look **(Dm)** back upon my **(G)** life  

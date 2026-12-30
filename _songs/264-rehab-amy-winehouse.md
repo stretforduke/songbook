@@ -4,6 +4,7 @@ title: "Rehab"
 artist: "Amy Winehouse"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(C7)**  
 

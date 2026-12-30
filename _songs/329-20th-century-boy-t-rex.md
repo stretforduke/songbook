@@ -4,6 +4,7 @@ title: "20th Century Boy"
 artist: "T.Rex"
 difficulty: Easy
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro: [join in kazoo]</span>  
 **(D)** **(D)** **(D)** **(D)**  

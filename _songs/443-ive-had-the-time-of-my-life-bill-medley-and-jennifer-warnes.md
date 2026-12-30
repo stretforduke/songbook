@@ -4,6 +4,7 @@ title: "(I’ve Had) The Time of My Life"
 artist: "Bill Medley and Jennifer Warnes"
 difficulty: Medium
 books: [movie]
+added: 2020-03-14
 ---
 Now **(<u>D</u>)** I've, **(<u>Bm</u>)** had, the time of my **(<u>C</u>)** life  
 No, I **(<u>C</u>)** never felt like this be-**(<u>D</u>)**-fore  

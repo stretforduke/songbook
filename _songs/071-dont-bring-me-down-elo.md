@@ -4,6 +4,7 @@ title: "Don’t Bring Me Down"
 artist: "ELO"
 difficulty: Hard
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">[2-3-4, 1-2-3]</span>  
 

@@ -4,6 +4,7 @@ title: "You’ve Got A Friend in Me"
 artist: "Randy Newman"
 difficulty: Hard
 books: [main, movie]
+added: 2026-02-23
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 **(C)** **(E7)** **(Am)**, **(Cdim)** **(C)** **(G7)** **(C)**  

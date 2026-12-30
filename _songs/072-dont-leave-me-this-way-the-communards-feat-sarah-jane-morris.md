@@ -4,6 +4,7 @@ title: "Don’t Leave Me This Way"
 artist: "The Communards feat. Sarah Jane Morris"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 **(Em)** Mmmm **(Em)** mm mmm mm mmm **(C)** mm mmmm **(C)**  
 Mmmm **(G/)** mmm **(D/)** mmm **(Em)** mmm, mm **(Am7)** mmmm mmmm **(D7)**  

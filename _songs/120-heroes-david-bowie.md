@@ -4,6 +4,7 @@ title: "Heroes"
 artist: "David Bowie"
 difficulty: Easy
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 **(D)** **(D)** **(G)** **(G)** <span class="label">[x2]</span>  

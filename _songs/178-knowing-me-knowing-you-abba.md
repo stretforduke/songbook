@@ -4,6 +4,7 @@ title: "Knowing Me, Knowing You"
 artist: "ABBA"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(<u>G</u>)** <span class="em">-</span> **(<u>Em</u>)**<span class="em">,</span> **(<u>Em</u>)** <span class="em">-</span> **(<u>Bm</u>)**<span class="em">,</span> **(<u>G</u>)** <span class="em">-</span> **(<u>A</u>)**  
 **(A)**  

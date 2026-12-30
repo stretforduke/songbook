@@ -4,6 +4,7 @@ title: "Wild Rover, The"
 artist: "Traditional"
 difficulty: Easy
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> <span class="label">[1-2-3, 2-2-3]</span>  
 **(G)** **(G)** **(G)** **(C)** **(C)**  

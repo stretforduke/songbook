@@ -4,6 +4,7 @@ title: "Santa Claus Is Comin’ To Town"
 artist: "Gillespie & Coots"
 difficulty: Medium
 books: [christmas]
+added: 2024-12-08
 ---
 <span class="label">Intro:</span> **(C)** **(F)** <span class="label">[x2]</span>  
 

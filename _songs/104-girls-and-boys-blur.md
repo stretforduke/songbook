@@ -4,6 +4,7 @@ title: "Girls And Boys"
 artist: "Blur"
 difficulty: Hard
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(Gm)** **(Gm)** **(Cm)** **(Cm)**<span class="em">,</span> **(F)** **(F)** **(Eb)** **(Eb/)** **(<u>F#</u>)** **(<u>F</u>)**  
 

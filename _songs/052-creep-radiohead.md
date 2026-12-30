@@ -4,6 +4,7 @@ title: "Creep"
 artist: "Radiohead"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span>  
 **(G)** **(G)** **(B)** **(B)** **(C)** **(C)** **(Cm)** **(Cm)**  

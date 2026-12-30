@@ -4,6 +4,7 @@ title: "Rock ‘n’ Roll Star"
 artist: "Oasis"
 difficulty: Medium
 books: [main, madchester]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span>  
 **(A)** **(A/)** **(D/)**<span class="em">,</span> **(A)** **(A/)** **(D/)**<span class="em">,</span> **(Bm)** **(G)**<span class="em">,</span> **(A)** **(A/)** **(D/)**  

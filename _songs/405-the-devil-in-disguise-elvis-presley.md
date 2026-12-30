@@ -4,6 +4,7 @@ title: "The Devil in Disguise"
 artist: "Elvis Presley"
 difficulty: Medium
 books: [halloween]
+added: 2026-10-08
 ---
 <span class="label">Intro:</span>  
 **(Bb/)** **(C7/)** **(<u>F</u>)**<span class="em">,</span> **(<u>C7</u>)** **(<u>C7</u>)** **(<u>C7</u>)** **(<u>C7</u>)** **(<u>C7</u>)** **(<u>C7</u>)**  

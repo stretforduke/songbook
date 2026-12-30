@@ -4,6 +4,7 @@ title: "Transmission"
 artist: "Joy Division"
 difficulty: Easy
 books: [main]
+added: 2026-02-23
 ---
 <span class="em">Bass intro: [ukuleles play Z chord]</span>  
 **(Z)** **(Z)** **(Z)** **(Z)** <span class="label">[x2]</span>  

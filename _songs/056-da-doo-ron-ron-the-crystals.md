@@ -4,6 +4,7 @@ title: "Da Doo Ron Ron"
 artist: "The Crystals"
 difficulty: Easy
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(D)** **(D)** **(D)** **(D)**  
 

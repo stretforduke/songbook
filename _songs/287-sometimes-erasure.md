@@ -4,6 +4,7 @@ title: "Sometimes"
 artist: "Erasure"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span>   
 **(<u>Ab</u>)** Woah-oh-oh-oh **(<u>Bb</u>)** ohh, ohh  

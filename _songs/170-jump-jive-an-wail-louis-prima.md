@@ -4,6 +4,7 @@ title: "Jump, Jive an' Wail"
 artist: "Louis Prima"
 difficulty: Easy
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 **(A)** **(A)** **(A)** **(A)**  

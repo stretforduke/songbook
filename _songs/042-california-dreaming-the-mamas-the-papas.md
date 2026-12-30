@@ -4,6 +4,7 @@ title: "California Dreaming"
 artist: "The Mamas & the Papas"
 difficulty: Hard
 books: [main]
+added: 2026-02-23
 ---
 
 <span class="label">Intro:</span> **(Am/)** **(G/)** **(F/)** **(G/)** **(E7sus4)** **(<u>E7sus4</u>)** <span class="label">[2-3-4-1-2]</span>  

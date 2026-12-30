@@ -4,6 +4,7 @@ title: "Don’t Stop Me Now"
 artist: "Queen"
 difficulty: Hard
 books: [main, movie]
+added: 2026-02-23
 ---
 Ton-**(F)**-ight I’m gonna have my-**(Am)**-self real **(Dm)** good time, I feel **(Gm)** alive **(C)**  
 And the **(F)** world turn-**(F7)**-ing inside **(Bb)** out yeah  

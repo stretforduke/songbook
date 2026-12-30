@@ -4,6 +4,7 @@ title: "Calendar Girl"
 artist: "Neil Sedaka"
 difficulty: Medium
 books: [main]
+added: 2026-12-30
 ---
 **(D)** I love, I love, I love my **(Bm)** calendar girl  
 **(D)** Yeah, sweet **(Bm)** calendar girl  

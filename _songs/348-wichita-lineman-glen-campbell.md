@@ -4,6 +4,7 @@ title: "Wichita Lineman"
 artist: "Glen Campbell"
 difficulty: Hard
 books: [main]
+added: 2026-12-30
 ---
 <span class="label">Intro:</span> **(Bbmaj7)** **(Am7)** **(Bbmaj7)** **(<u>Csus4</u>)**  
 

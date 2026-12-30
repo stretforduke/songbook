@@ -4,6 +4,7 @@ title: "How Do You Do It"
 artist: "Gerry & The Pacemakers"
 difficulty: Hard
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(G/)** **(Em/)** **(Am7/)** **(D/)**, **(<u>G</u>)**<span class="em">-</span>**(C/)** **(<u>F</u>)** **(<u>F#</u>)**  
 

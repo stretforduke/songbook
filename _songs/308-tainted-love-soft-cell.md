@@ -4,6 +4,7 @@ title: "Tainted Love"
 artist: "Soft Cell"
 difficulty: Medium
 books: [main, halloween]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(Am)** **(C)** **(F)** **(C)** <span class="label">[x4]</span>  
 

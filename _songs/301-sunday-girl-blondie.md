@@ -4,6 +4,7 @@ title: "Sunday Girl"
 artist: "Blondie"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(C//)** **(<u>G</u>)** <span class="label">[x4]</span>  
 

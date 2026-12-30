@@ -4,6 +4,7 @@ title: "I Can’t Get You Out of My Head"
 artist: "Kylie"
 difficulty: Easy
 books: [main]
+added: 2026-12-30
 ---
 <span class="label">Intro:</span> **(Dm)** **(Dm)** **(Am)** **(Am)**  
 

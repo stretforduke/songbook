@@ -4,6 +4,7 @@ title: "Africa"
 artist: "Toto"
 difficulty: Hard
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(Bb//)** **(<u>Am)</u>** **(Dm)** <span class="label">[x4]</span>  
 

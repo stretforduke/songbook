@@ -4,6 +4,7 @@ title: "Dracula"
 artist: "Tame Impala"
 difficulty: Medium
 books: [halloween]
+added: 2026-10-08
 ---
 **(Am)** Oh-oo oh-oo oh, **(Bb)** oh-oo oh-oo oh <span class="label">[x2]</span>  
 **(Am)** **(Bb)** **(Am)** **(Bb)**<span class="em">,</span> **(Am)** **(Bb)** **(A)** **(Bb)**  

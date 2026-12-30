@@ -4,6 +4,7 @@ title: "Big Yellow Taxi"
 artist: "Joni Mitchell"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(C)** **(C)**<span class="em">,</span> **(D)** **(D)**<span class="em">,</span>   
 **(G)** **(G)** **(G)** **(G)**  

@@ -4,6 +4,7 @@ title: "Mrs Robinson"
 artist: "Simon and Garfunkel"
 difficulty: Medium
 books: [main, movie]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span>  
 <span class="struck">We'd</span> **(E7)** <span class="struck">like to know a little bit about you for our files</span>  

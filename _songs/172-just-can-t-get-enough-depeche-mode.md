@@ -4,6 +4,7 @@ title: "Just Can't Get Enough"
 artist: "Depeche Mode"
 difficulty: Easy
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 **(G)** **(G)** **(G)** **(C)** <span class="label">[x2]</span>  

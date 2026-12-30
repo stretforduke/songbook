@@ -4,6 +4,7 @@ title: "Stagger Lee"
 artist: "Lloyd Price (Lopez. Price & Logan)"
 difficulty: Easy
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro: [slow]</span>  
 The **(<u>C</u>)** night was **(<u>Em</u>)** clear and the **(<u>F</u>)** moon was **(<u>C</u>)** yellow  

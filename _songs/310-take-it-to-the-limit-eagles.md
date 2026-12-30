@@ -4,6 +4,7 @@ title: "Take it to the Limit"
 artist: "Eagles"
 difficulty: Easy
 books: [main]
+added: 2026-12-30
 ---
 <span class="label">Intro:</span> **(G)** **(C)** **(G)**  **(D/)** **(C/)**  
 

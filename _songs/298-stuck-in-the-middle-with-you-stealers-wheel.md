@@ -4,6 +4,7 @@ title: "Stuck in the Middle with You"
 artist: "Stealers Wheel"
 difficulty: Medium
 books: [main, movie]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(D)** **(D)** **(D)** **(D)**  
 

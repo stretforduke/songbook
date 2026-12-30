@@ -4,6 +4,7 @@ title: "Get Back"
 artist: "The Beatles"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(A)** **(A)**<span class="em">,</span> **(A)** **(A/)** **(<u>G</u>)** **(<u>D</u>)**  
 

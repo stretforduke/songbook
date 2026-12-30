@@ -4,6 +4,7 @@ title: "Cruel To Be Kind"
 artist: "Nick Lowe"
 difficulty: Medium
 books: [main]
+added: 2026-12-30
 ---
 <span class="label">Intro:</span>  
 **(C)** **(G)** **(F)** **(G)**   

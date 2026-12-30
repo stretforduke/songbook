@@ -4,6 +4,7 @@ title: "Ring of Fire"
 artist: "Johnny Cash"
 difficulty: Easy
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 <span class="label">[2-3-4-1]</span> Da da da  

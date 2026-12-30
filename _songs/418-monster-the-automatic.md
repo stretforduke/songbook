@@ -4,6 +4,7 @@ title: "Monster"
 artist: "The Automatic"
 difficulty: Medium
 books: [halloween]
+added: 2026-10-08
 ---
 Intro: **(Em)** **(Em)** **(Em)** **(Em)**  
 

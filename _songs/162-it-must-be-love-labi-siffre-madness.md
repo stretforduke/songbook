@@ -4,6 +4,7 @@ title: "It Must be Love"
 artist: "Labi Siffre /Madness"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(Am)** **(Am9)** **(Am)** **(Am9)**  
 

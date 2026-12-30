@@ -4,6 +4,7 @@ title: "Baby One More Time"
 artist: "Britney Spears"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span>  
 <span class="label">[1-2-3]</span> **(<u>G</u>)** **(Am/)** **(Z//)** Oh, baby, baby **(Z//)**  

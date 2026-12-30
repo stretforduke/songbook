@@ -4,6 +4,7 @@ title: "Little Respect, A"
 artist: "Erasure"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(C)** **(Csus4)** **(C)** **(Csus4)**  
 

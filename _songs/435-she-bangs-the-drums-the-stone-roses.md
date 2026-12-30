@@ -4,6 +4,7 @@ title: "She Bangs the Drums"
 artist: "The Stone Roses"
 difficulty: Easy
 books: [madchester]
+added: 2020-02-20
 ---
 <span class="label">Intro:</span> **(G)** **(Gsus4/)** <span class="label">[x2]</span>  
 

@@ -4,6 +4,7 @@ title: "Ace of Spades"
 artist: "Motorhead"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 **(A)** **(A7\*/)** **(F#m/)** **(A)** **(A7\*/)** **(F#m/)**  
 **(A)** **(A7\*/)** **(F#m/)** **(A)** **(A)**  

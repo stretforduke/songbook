@@ -4,6 +4,7 @@ title: "Oops!…I Did It Again"
 artist: "Britney Spears"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span>  
 **(Em)** Yeah yeah yeah yeah yeah <span class="label">[x2]</span>  

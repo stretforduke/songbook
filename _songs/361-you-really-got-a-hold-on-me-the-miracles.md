@@ -4,6 +4,7 @@ title: "You Really Got A Hold On Me"
 artist: "The Miracles"
 difficulty: Easy
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(G)** **(Em)** **(G)** **(Em)**  
 

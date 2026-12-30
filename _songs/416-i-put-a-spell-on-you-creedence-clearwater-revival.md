@@ -4,6 +4,7 @@ title: "I Put a Spell on You"
 artist: "Creedence Clearwater Revival"
 difficulty: Medium
 books: [halloween]
+added: 2026-10-08
 ---
 <span class="label">Intro:</span> **(Em)** **(Em)** **(Em)** **(Em)**  
 

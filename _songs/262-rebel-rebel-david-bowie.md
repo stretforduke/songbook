@@ -4,6 +4,7 @@ title: "Rebel Rebel"
 artist: "David Bowie"
 difficulty: Easy
 books: [main]
+added: 2026-12-30
 ---
 <span class="label">Intro:</span> **(C)** **(D)** **(C)** **(D)**  
 **(C)** Doo doo doo **(D)** doo doo doo doo doo <span class="label">[x2]</span>  

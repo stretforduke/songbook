@@ -4,6 +4,7 @@ title: "White Christmas"
 artist: "Irving Berlin"
 difficulty: Medium
 books: [christmas]
+added: 2024-12-08
 ---
 <span class="label">Intro:</span> **(G)** **(G)** **(G)** **(G)**  
 

@@ -4,6 +4,7 @@ title: "Merry Christmas Everyone"
 artist: "Shakin Stevens"
 difficulty: Medium
 books: [christmas]
+added: 2024-12-08
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 **(G)** **(G/)** **(B7/)** **(Em)** **(C)**<span class="em">,</span> **(G)** **(D7)** **(G)** **(G)**  

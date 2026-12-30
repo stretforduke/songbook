@@ -4,6 +4,7 @@ title: "Only Way Is Up, The"
 artist: "Yazz"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span>  
 **(C)** **(C)** **(F)** **(F)** <span class="label">[x2]</span>  

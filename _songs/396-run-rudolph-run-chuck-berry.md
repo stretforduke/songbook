@@ -4,6 +4,7 @@ title: "Run Rudolph Run"
 artist: "Chuck Berry"
 difficulty: Easy
 books: [christmas]
+added: 2024-12-08
 ---
 **(C)** **(F)** **(C)** **(C7)**  
 **(F)** Out of all the reindeers you know you're the master-**(C)**-mind  

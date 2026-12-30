@@ -4,6 +4,7 @@ title: "Little Saint Nick"
 artist: "The Beach Boys"
 difficulty: Hard
 books: [christmas]
+added: 2024-12-08
 ---
 <span class="label">Intro:</span> **(F/)** **(Dm/)** **(F/)** **(Dm/)** <span class="label">[x2]</span>  
 

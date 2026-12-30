@@ -4,6 +4,7 @@ title: "Do You Believe in Magic?"
 artist: "The Lovin Spoonful"
 difficulty: Medium
 books: [halloween]
+added: 2026-10-08
 ---
 **(Dm/)****(Em/)**  **(F/)****(Em/)**  **(Dm/)****(Em/)**  
 

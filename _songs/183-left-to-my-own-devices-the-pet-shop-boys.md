@@ -4,6 +4,7 @@ title: "Left To My Own Devices"
 artist: "The Pet Shop Boys"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(Am)** **(Am)** **(Am)** **(Am)**<span class="em">,</span> **(Dm)** **(Dm)** **(Dm)** **(Dm)** <span class="label">[x2]</span>  
 

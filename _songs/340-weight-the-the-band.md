@@ -4,6 +4,7 @@ title: "Weight, The"
 artist: "The Band"
 difficulty: Hard
 books: [main]
+added: 2026-12-30
 ---
 **(F)**  
 **(F/)** I pulled into **(Am/)** Nazareth, was **(Bb/)** feelin' about half past **(F/)** dead  

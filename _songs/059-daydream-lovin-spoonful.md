@@ -4,6 +4,7 @@ title: "Daydream"
 artist: "Lovin’ Spoonful"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(C)** **(A7)** **(Dm)** **(G7)**  
 

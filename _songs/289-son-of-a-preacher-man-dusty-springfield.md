@@ -4,6 +4,7 @@ title: "Son of a Preacher Man"
 artist: "Dusty Springfield"
 difficulty: Medium
 books: [main, movie]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(D)** **(D)** **(D)** **(D)**  
 

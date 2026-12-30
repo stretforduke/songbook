@@ -4,6 +4,7 @@ title: "Ob-La-Di, Ob-La-Da"
 artist: "The Beatles"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(G)** **(G)** **(G)** **(G)**  
 

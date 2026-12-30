@@ -4,6 +4,7 @@ title: "There She Goes"
 artist: "The La’s"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span>  
 **(G/)** **(D/)** **(C)** <span class="label">[x3]</span>  

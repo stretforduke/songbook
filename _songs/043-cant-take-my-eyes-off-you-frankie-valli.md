@@ -4,6 +4,7 @@ title: "Can’t Take My Eyes Off You"
 artist: "Frankie Valli"
 difficulty: Hard
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(G)** **(G)** **(Gmaj7)** **(<u>Gmaj7</u>)**  
 

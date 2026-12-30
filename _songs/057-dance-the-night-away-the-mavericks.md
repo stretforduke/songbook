@@ -4,6 +4,7 @@ title: "Dance the Night Away"
 artist: "The Mavericks"
 difficulty: Easy
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 **(F)** **(C7)** <span class="label">[x4]</span>  

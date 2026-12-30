@@ -4,6 +4,7 @@ title: "This Charming Man"
 artist: "The Smiths"
 difficulty: Hard
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 **(G)** **(G)** **(G)** **(G/)** **(D/)**<span class="em">,</span> **(Am)** **(Am)** **(C)** **(D)**  

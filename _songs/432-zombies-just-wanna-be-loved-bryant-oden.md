@@ -4,6 +4,7 @@ title: "Zombies Just Wanna Be Loved"
 artist: "Bryant Oden"
 difficulty: Easy
 books: [halloween]
+added: 2026-10-08
 ---
 <span class="label">Intro:</span> **(A)** **(A)** **(D)** **(D)** **(A)**  
 

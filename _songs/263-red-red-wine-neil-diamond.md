@@ -4,6 +4,7 @@ title: "Red, Red Wine"
 artist: "Neil Diamond"
 difficulty: Easy
 books: [main]
+added: 2026-02-23
 ---
 
 <span class="label">Intro:</span> **(A)** **(D)** **(E7)** **(E7)**<span class="em">,</span> **(A)** **(D)** **(<u>E7</u>)** **(<u>E7</u>)**  

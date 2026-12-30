@@ -4,6 +4,7 @@ title: "Do You Love Me?"
 artist: "Brian Poole and The Tremeloes"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro: [single strums]</span>  
 **(<u>D</u>)** You broke my heart, **(<u>G</u>)** 'cos I couldn't dance  

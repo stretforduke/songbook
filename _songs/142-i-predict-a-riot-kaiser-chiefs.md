@@ -4,6 +4,7 @@ title: "I Predict A Riot"
 artist: "Kaiser Chiefs"
 difficulty: Hard
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 **(Am)** **(C/)** **(B/)**<span class="em">,</span> **(Am)** **(C/)** **(B/)**<span class="em">,</span> **(F)** **(E7)** **(D)** **(C/)** **(B/)** <span class="label">[x2]</span>  

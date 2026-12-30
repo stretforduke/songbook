@@ -4,6 +4,7 @@ title: "You Spin Me Round (Like A Record)"
 artist: "Dead or Alive"
 difficulty: Medium
 books: [main]
+added: 2026-12-30
 ---
 <span class="label">Intro:</span> **(Gm)** **(Gm)** **(C)** **(C)**  
 

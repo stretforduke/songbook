@@ -4,6 +4,7 @@ title: "I Can’t Help Myself (Sugar Pie, Honey Bunch)"
 artist: "The Four Tops"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(G)** **(G)** **(G)** **(G)** Oooo  
 

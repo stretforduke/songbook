@@ -4,6 +4,7 @@ title: "Merry Christmas (I Don't Want to Fight Tonight)"
 artist: "The Ramones"
 difficulty: Medium
 books: [christmas]
+added: 2024-12-08
 ---
 <span class="label">Intro: [slow]</span>  
 **(<u>C</u>)** Merry Christmas, I **(<u>F</u>)** don't want to **(<u>G</u>)** fight tonight with  

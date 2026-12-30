@@ -4,6 +4,7 @@ title: "Louie Louie"
 artist: "The Kingsmen"
 difficulty: Easy
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(A/)** **(D/)** **(Em/)** **(D/)** <span class="label">[x2]</span>  
 

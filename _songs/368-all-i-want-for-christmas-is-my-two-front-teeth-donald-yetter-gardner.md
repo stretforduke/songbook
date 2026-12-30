@@ -4,6 +4,7 @@ title: "All I Want for Christmas Is My Two Front Teeth"
 artist: "Donald Yetter Gardner"
 difficulty: Medium
 books: [christmas]
+added: 2024-12-08
 ---
 <span class="label">Intro:</span> **(C)** **(D7)** **(G7)** **(C/)** **(G7/)**  
 **(C)** All I want for Qwithmath   

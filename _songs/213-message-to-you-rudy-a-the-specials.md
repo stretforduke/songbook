@@ -4,6 +4,7 @@ title: "Message to You Rudy, A"
 artist: "The Specials"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro: [Join in on kazoo]</span>  
 **(C)** <span class="struck">Stop your messing</span> **(Am)** <span class="struck">around</span> **(F)** <span class="struck">(ah-</span>**(G)**<span class="struck">-ah-ah)</span>  

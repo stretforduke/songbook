@@ -4,6 +4,7 @@ title: "Killing Moon, The"
 artist: "Echo & the Bunnymen"
 difficulty: Medium
 books: [main, halloween]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span>  
 **(Bm)** **(Bm)** **(G)** **(G)** <span class="label">[x2]</span>  

@@ -4,6 +4,7 @@ title: "River Deep Mountain High"
 artist: "Ike & Tina Turner"
 difficulty: Easy
 books: [main]
+added: 2026-02-23
 ---
 Intro: **(<u>A</u>)** [bass run] **(<u>A</u>)** **(<u>A</u>)** **(<u>A</u>)**  
 

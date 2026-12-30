@@ -4,6 +4,7 @@ title: "Only the Lonely"
 artist: "Roy Orbison"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 (Dum-dum-dum-**(F)**-dumdy-doo-wah  
 **(F)** Ooh-yay-yay-yay-**(Gm)**-yeah  

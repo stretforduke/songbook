@@ -4,6 +4,7 @@ title: "Christmas (Baby Please Come Home)"
 artist: "Darlene Love"
 difficulty: Medium
 books: [christmas]
+added: 2024-12-08
 ---
 <span class="label">Intro:</span> **(F)** **(F)** **(Am)** **(Am)** **(Bb)** **(Bb)** **(C)** **(C)**  
 

@@ -4,6 +4,7 @@ title: "99 Red Ballons"
 artist: "Nena"
 difficulty: Easy
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">[slow, single strums]</span>  
 **(<u>G</u>)** You and I in a **(<u>Am</u>)** little toy shop  

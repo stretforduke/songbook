@@ -4,6 +4,7 @@ title: "Sympathy for the Devil"
 artist: "The Rolling Stones"
 difficulty: Easy
 books: [main, halloween]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(D)** **(D)** **(D)** **(D)**  
 

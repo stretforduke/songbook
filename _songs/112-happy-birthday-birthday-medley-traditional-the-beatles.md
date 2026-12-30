@@ -4,6 +4,7 @@ title: "Happy Birthday/Birthday Medley"
 artist: "Traditional/The Beatles"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">[slow]</span>  
 Happy **(A)** Birthday to **(E7)** you  

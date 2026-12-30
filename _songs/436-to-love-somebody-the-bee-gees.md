@@ -4,6 +4,7 @@ title: "To Love Somebody"
 artist: "The Bee Gees"
 difficulty: Medium
 books: [madchester]
+added: 2020-02-20
 ---
 <span class="label">Intro:</span>  
 **(G)** <span class="struck">There's a light,</span> **(Am)** <span class="struck">a certain kind of light</span> **(C)**  

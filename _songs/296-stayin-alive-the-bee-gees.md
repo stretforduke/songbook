@@ -4,6 +4,7 @@ title: "Stayin’ Alive"
 artist: "The Bee Gees"
 difficulty: Hard
 books: [main, movie]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(Em)**  
 

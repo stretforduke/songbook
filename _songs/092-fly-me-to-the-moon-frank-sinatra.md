@@ -4,6 +4,7 @@ title: "Fly Me to the Moon"
 artist: "Frank Sinatra"
 difficulty: Hard
 books: [main]
+added: 2026-02-23
 ---
 **(Am7)** Fly me to the **(Dm7)** moon  
 Let me **(G7)** play among the **(Cmaj7/)** stars **(C7/)**  

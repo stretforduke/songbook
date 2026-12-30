@@ -4,6 +4,7 @@ title: "Ashes to Ashes"
 artist: "David Bowie"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 **(Am)** **(G)** **(Dm)**<span class="em">,</span> **(Am)** **(G)** **(Dm)** <span class="label">[x2]</span> **(Am)**  

@@ -4,6 +4,7 @@ title: "Stand by Me"
 artist: "Ben E King"
 difficulty: Easy
 books: [main, movie]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span>  
 <span class="struck">When the</span> **(G)** <span class="struck">night has come,</span> **(Em)** <span class="struck">and the land is dark</span>  

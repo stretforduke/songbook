@@ -4,6 +4,7 @@ title: "Satellite of Love"
 artist: "Lou Reed"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 **(F)** Satellite's **(G7)** gone, up to the **(Bb)** skies **(C)**  
 **(F)** Things like that **(G7)** drive me, out of my **(Bb)** mind **(C)**  

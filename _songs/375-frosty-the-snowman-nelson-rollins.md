@@ -4,6 +4,7 @@ title: "Frosty the Snowman"
 artist: "Nelson & Rollins"
 difficulty: Medium
 books: [christmas]
+added: 2024-12-08
 ---
 <span class="label">Intro:</span>  
 <span class="struck">And the</span> **(F)** <span class="struck">children say he could</span> **(C)** <span class="struck">dance and play</span>  

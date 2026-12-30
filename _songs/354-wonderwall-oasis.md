@@ -4,6 +4,7 @@ title: "Wonderwall"
 artist: "Oasis"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span>  
 **(Am)** <span class="struck">Today is</span> **(C)** <span class="struck">gonna be the day</span>  

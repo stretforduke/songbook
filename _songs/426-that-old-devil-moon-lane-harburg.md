@@ -4,6 +4,7 @@ title: "That Old Devil Moon"
 artist: "Lane & Harburg"
 difficulty: Hard
 books: [halloween]
+added: 2026-10-08
 ---
 **(D)** **(Am7)** **(D)** **(Am7)**  
 

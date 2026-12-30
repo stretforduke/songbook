@@ -4,6 +4,7 @@ title: "Somebody Told Me"
 artist: "The Killers"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(Am)** **(Dm)** **(F)** **(Am)** <span class="label">[x2]</span>  
 

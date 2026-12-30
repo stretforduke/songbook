@@ -4,6 +4,7 @@ title: "I Am the Resurrection"
 artist: "The Stone Roses"
 difficulty: Medium
 books: [main, madchester]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(Z)** **(Z)** **(Z)** **(Z)**<span class="em">,</span> **(C)** **(C)** **(C)** **(C)**  
 

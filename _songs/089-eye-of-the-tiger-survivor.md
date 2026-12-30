@@ -4,6 +4,7 @@ title: "Eye of the Tiger"
 artist: "Survivor"
 difficulty: Hard
 books: [main, movie]
+added: 2026-02-23
 ---
 <span class="label">Intro: [some play Z chord over the top]</span>  
 **(<u>Am</u>)**<span class="em">,</span> **(<u>Am</u>)** **(<u>G</u>)** **(<u>Am</u>)**<span class="em">,</span> **(<u>Am</u>)** **(<u>G</u>)** **(<u>Am</u>)**<span class="em">,</span> **(<u>Am</u>)** **(<u>G</u>)** **(F)** <span class="label">[x2]</span>  

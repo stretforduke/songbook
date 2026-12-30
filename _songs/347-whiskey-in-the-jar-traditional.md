@@ -4,6 +4,7 @@ title: "Whiskey in the Jar"
 artist: "Traditional"
 difficulty: Easy
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro</span>: **(C)** **(C)** **(Am)** **(Am)**<span class="em">,</span> **(F)** **(F)** **(C)** **(C)**  
 

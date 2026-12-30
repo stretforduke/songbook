@@ -4,6 +4,7 @@ title: "The Addams Family Theme"
 artist: "Vic Mizzy"
 difficulty: Medium
 books: [halloween]
+added: 2026-10-08
 ---
 <span class="label">[count in] 1 2 3 4 / 1 2 3</span>  
 

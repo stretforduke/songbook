@@ -4,6 +4,7 @@ title: "Ooh La La"
 artist: "The Faces"
 difficulty: Easy
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(C)** **(C)** **(Dm7)** **(Dm7)** <span class="label">[x2]</span>  
 

@@ -4,6 +4,7 @@ title: "Heaven Is a Place on Earth"
 artist: "Belinda Carlisle"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <div class="chorus" markdown="1">
 <span class="label">Chorus:</span>  

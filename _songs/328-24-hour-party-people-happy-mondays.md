@@ -4,6 +4,7 @@ title: "24 Hour Party People"
 artist: "Happy Mondays"
 difficulty: Easy
 books: [main, madchester]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(Am)** **(D)** <span class="label">[x4]</span>  
 

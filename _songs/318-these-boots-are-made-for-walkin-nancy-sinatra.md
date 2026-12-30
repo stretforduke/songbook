@@ -4,6 +4,7 @@ title: "These Boots Are Made for Walkin'"
 artist: "Nancy Sinatra"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(E)** **(E)** **(E)** **(E)**  
 

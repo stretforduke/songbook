@@ -4,6 +4,7 @@ title: "‘In’ Crowd, The"
 artist: "Dobie Gray"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(G)** **(F)** **(G)** **(F)**  
 

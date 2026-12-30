@@ -4,6 +4,7 @@ title: "There’s a Ghost in My House"
 artist: "R. Dean Taylor"
 difficulty: Hard
 books: [main, halloween]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(B)**  
 

@@ -4,6 +4,7 @@ title: "Get Ready"
 artist: "The Temptations"
 difficulty: Hard
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(D)** **(D)**<span class="em">,</span> **(D)** **(D/)** **(<u>G</u>)** **(<u>F</u>)**  
 **(D)** **(D/)** **(<u>G</u>)** **(<u>F</u>)**  

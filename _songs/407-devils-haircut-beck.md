@@ -4,6 +4,7 @@ title: "Devils Haircut"
 artist: "Beck"
 difficulty: Medium
 books: [halloween]
+added: 2026-10-08
 ---
 <span class="label">Intro:</span> **(<u>E</u>)** **(<u>E</u>)** **(<u>D</u>)** **(<u>A</u>)** <span class="label">[x4]</span>  
 

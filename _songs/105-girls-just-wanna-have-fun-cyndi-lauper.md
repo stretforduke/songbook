@@ -4,6 +4,7 @@ title: "Girls Just Wanna Have Fun"
 artist: "Cyndi Lauper"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 **(F)** **(F)**<span class="em">,</span> **(Dm)** **(Dm/)** **(<u>Bb</u>)** **(<u>C</u>)** <span class="label">[x2]</span>  

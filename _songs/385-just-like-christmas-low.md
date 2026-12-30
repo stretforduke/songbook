@@ -4,6 +4,7 @@ title: "Just like Christmas"
 artist: "Low"
 difficulty: Medium
 books: [christmas]
+added: 2024-12-08
 ---
 <span class="label">Intro: [join in with jingle bells]</span>  
 **(A)** **(A)** **(Bm)** **(Bm)** **(D)** **(D)** **(Dm)** **(Dm)**  

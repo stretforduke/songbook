@@ -4,6 +4,7 @@ title: "Low Bridge (Erie Canal Song)"
 artist: "Pete Seeger/Bruce Springsteen"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(Dm/)** **(C/)** **(Bb/)** **(A/)** [<span class="em">x2]</span>  
 

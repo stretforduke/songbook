@@ -4,6 +4,7 @@ title: "Model, The"
 artist: "Kraftwerk"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 **(Am)** **(Em)** <span class="label">[x4]</span>  

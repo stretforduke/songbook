@@ -4,6 +4,7 @@ title: "Everlasting Love"
 artist: "Love Affair"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span>  
 **(D)** **(A)** **(G)**<span class="em">,</span> **(Em/)** **(<u>G</u>)** **(<u>A</u>)** <span class="label">[x2]</span>  

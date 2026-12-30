@@ -4,6 +4,7 @@ title: "Mamma Mia"
 artist: "ABBA"
 difficulty: Medium
 books: [main, movie]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(C)** **(Caug)** **(C)** **(Caug)**  
 

@@ -4,6 +4,7 @@ title: "From Me to You"
 artist: "The Beatles"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro: 1-2-3-4-1-2-3</span>  
 Da da **(C)** da da da dum dum **(Am)** da  

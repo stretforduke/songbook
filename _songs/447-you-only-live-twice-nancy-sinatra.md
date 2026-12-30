@@ -4,6 +4,7 @@ title: "You Only Live Twice"
 artist: "Nancy Sinatra"
 difficulty: Medium
 books: [movie]
+added: 2020-03-14
 ---
 <span class="label">Intro: [join in on kazoo]</span>   
 **(A)** **(Em)** **(A)** **(Em)** **(A)** **(A)**  

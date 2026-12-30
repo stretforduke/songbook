@@ -4,6 +4,7 @@ title: "Button Up Your Overcoat"
 artist: "Helen Kane"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 **(F)** **(F)** **(G7)** **(G7)** **(Gm7/)** **(C7/)** **(Gm7/)** **(C7/)** **(F)****(Gm7/)** **(C7+5/)**  
 **(F)** Button up your **(F)** overcoat **(G7)** when the wind is **(G7)** free  

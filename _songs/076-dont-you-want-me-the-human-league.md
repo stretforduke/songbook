@@ -4,6 +4,7 @@ title: "Don’t You Want Me"
 artist: "The Human League"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 **(Am)** **(F/)** **(Am/)** <span class="label">[x2]</span>  

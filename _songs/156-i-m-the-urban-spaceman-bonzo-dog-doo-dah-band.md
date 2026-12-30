@@ -4,6 +4,7 @@ title: "I'm the Urban Spaceman"
 artist: "Bonzo Dog Doo-Dah Band"
 difficulty: Easy
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 **(G)** <span class="struck">I'm the urban spaceman, baby,</span> **(A)** <span class="struck">I've got speed</span>  

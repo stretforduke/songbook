@@ -4,6 +4,7 @@ title: "Merry Xmas Everybody"
 artist: "Slade"
 difficulty: Medium
 books: [christmas]
+added: 2024-12-08
 ---
 <span class="label">Intro:</span>  
 <span class="struck">It's</span> **(Eb)** <span class="struck">only just be-</span>**(Eb)**<span class="struck">-gun</span> **(G)** **(G7)**  

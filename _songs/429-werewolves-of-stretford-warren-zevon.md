@@ -4,6 +4,7 @@ title: "Werewolves of Stretford"
 artist: "Warren Zevon"
 difficulty: Easy
 books: [halloween]
+added: 2026-10-08
 ---
 <span class="label">Intro:</span> **(D)** **(C)** **(G)** **(G)** <span class="label">[x4]</span>  
 

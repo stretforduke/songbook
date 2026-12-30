@@ -4,6 +4,7 @@ title: "Never Let Her Slip Away"
 artist: "Andrew Gold"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(F6/)** **(F/)**<span class="em">,</span> **(F6/)** **(F/)**<span class="em">,</span> **(BbM7/)** **(Bb/)**<span class="em">,</span> **(BbM7/)** **(Bb/)** <span class="label">[x2]</span>  
 

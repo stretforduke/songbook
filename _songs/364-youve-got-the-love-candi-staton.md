@@ -4,6 +4,7 @@ title: "You’ve Got the Love"
 artist: "Candi Staton"
 difficulty: Easy
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span>  
 **(Am)** <span class="struck">Sometimes I feel like </span>  

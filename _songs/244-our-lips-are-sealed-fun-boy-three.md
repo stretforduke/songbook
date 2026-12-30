@@ -4,6 +4,7 @@ title: "Our Lips Are Sealed"
 artist: "Fun Boy Three"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(A)** **(G)** **(D)** **(D)** <span class="label">[x2]</span>  
 

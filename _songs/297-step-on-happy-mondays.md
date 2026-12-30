@@ -4,6 +4,7 @@ title: "Step On"
 artist: "Happy Mondays"
 difficulty: Medium
 books: [main, madchester]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(D)** **(D)** **(D)** **(D)**  
 

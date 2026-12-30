@@ -4,6 +4,7 @@ title: "Black Magic Woman"
 artist: "Fleetwood Mac"
 difficulty: Medium
 books: [halloween]
+added: 2026-10-08
 ---
 <span class="label">Intro:  BASS RUN 1-2-3-4-1-2</span> **(<u>Dm</u>)**<span class="em">\* -4- TAP</span>  
 

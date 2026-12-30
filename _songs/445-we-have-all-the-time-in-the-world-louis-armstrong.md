@@ -4,6 +4,7 @@ title: "We Have All the Time in the World"
 artist: "Louis Armstrong"
 difficulty: Hard
 books: [movie]
+added: 2020-03-14
 ---
 <span class="label">Intro:</span> **(A)** **(F#m)**<span class="em">,</span> **(A)** **(F#m)**  
 

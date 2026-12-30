@@ -4,6 +4,7 @@ title: "No More Heroes"
 artist: "The Stranglers (in Am)"
 difficulty: Easy
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(Am/)** **(D/)**<span class="em">,</span> **(Am/)** **(G/)** <span class="label">[x4]</span>  
 

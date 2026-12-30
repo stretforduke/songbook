@@ -4,6 +4,7 @@ title: "Walkin' After Midnight"
 artist: "Patsy Cline"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(C)** **(Dm/)** **(G/)** **(C)** **(Ab/)** **(G/)**  
 

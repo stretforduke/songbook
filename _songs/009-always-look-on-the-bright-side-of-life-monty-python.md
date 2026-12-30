@@ -4,6 +4,7 @@ title: "Always Look on the Bright Side of Life"
 artist: "Monty Python"
 difficulty: Medium
 books: [main, movie]
+added: 2026-02-23
 ---
 Some **(<u>Am</u>)** things in life are **(<u>D7</u>)** bad  
 They can **(<u>G</u>)** really make you **(<u>Em</u>)** mad  

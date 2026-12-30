@@ -4,6 +4,7 @@ title: "Unchained Melody"
 artist: "The Righteous Brothers"
 difficulty: Medium
 books: [movie]
+added: 2020-03-14
 ---
 <span class="label">Intro:</span> **(C)** **(C)** **(C)** **(C)**  
 

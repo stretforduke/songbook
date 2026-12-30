@@ -4,6 +4,7 @@ title: "Ex's & Oh's"
 artist: "Elle King"
 difficulty: Hard
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span>  
 <span class="struck">Well,</span> **(Em/)** <span class="struck">I had me a</span> **(B/)** <span class="struck">boy, turned him</span> **(Em/)** <span class="struck">into a</span> **(B/)** <span class="struck">man</span>  

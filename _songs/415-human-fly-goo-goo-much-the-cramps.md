@@ -4,6 +4,7 @@ title: "Human Fly/Goo Goo Much"
 artist: "The Cramps"
 difficulty: Easy
 books: [halloween]
+added: 2026-10-08
 ---
 <span class="label">Intro:</span> **(<u>B7</u>)** -2-3-4-1-2-3-4 **(Em)** **(Em)**  
 

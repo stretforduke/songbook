@@ -4,6 +4,7 @@ title: "Half the World Away"
 artist: "Oasis"
 difficulty: Hard
 books: [main, madchester]
+added: 2026-02-23
 ---
 Intro: **(C)** **(F)** **(C)** **(F)**  
 

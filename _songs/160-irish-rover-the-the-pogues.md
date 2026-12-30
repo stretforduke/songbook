@@ -4,6 +4,7 @@ title: "Irish Rover, The"
 artist: "The Pogues"
 difficulty: Easy
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro: [join in on kazoo]</span> **(G)** **(C)** **(G/)** **(D/)** **(G)**  
 

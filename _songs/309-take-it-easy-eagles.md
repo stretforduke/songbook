@@ -4,6 +4,7 @@ title: "Take it Easy"
 artist: "Eagles"
 difficulty: Easy
 books: [main]
+added: 2026-12-30
 ---
 <span class="label">Intro:</span>  
 **(G)** **(G)** **(Am7)** **(D)**   

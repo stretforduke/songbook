@@ -4,6 +4,7 @@ title: "(Is this the Way to) Amarillo"
 artist: "Tony Christie"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span>  
 **(A)** Sha la la la **(D)** la la la la **(<u>D</u>)** **(A)**  

@@ -4,6 +4,7 @@ title: "That’s Entertainment"
 artist: "The Jam"
 difficulty: Easy
 books: [main]
+added: 2026-12-30
 ---
 <span class="label">Intro:</span> **(G)** **(Em)** **(G)** **(Em)**<span class="em">,</span> **(Am)** **(F)** **(G)** **(Em)**  
 

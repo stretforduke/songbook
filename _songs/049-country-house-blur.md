@@ -4,6 +4,7 @@ title: "Country House"
 artist: "Blur"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(G)** **(D)** **(Am)** **(Am)**<span class="em">,</span> **(C)** **(Bm)** **(B7)** **(B7)**  
 

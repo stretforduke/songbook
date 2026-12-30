@@ -4,6 +4,7 @@ title: "Friday I'm In Love"
 artist: "The Cure"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span>  
 **(D)** <span class="struck">I don't care if</span> **(G)** <span class="struck">Monday’s blue</span>  

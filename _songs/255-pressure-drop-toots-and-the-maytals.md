@@ -4,6 +4,7 @@ title: "Pressure Drop"
 artist: "Toots and the Maytals"
 difficulty: Easy
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(G)** **(G)** **(C)** **(C)**<span class="em">,</span> **(G)** **(G)** **(C)** **(C)**  
 

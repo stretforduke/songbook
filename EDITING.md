@@ -21,6 +21,7 @@ title: "Song Title"
 artist: "Artist Name"
 difficulty: Easy
 books: [main]
+added: 2026-12-30
 ---
 <span class="label">Intro:</span> **(C)** **(G)**
 
@@ -38,6 +39,7 @@ Second line of the **(F/)** first **(C/)** verse
 - **number** must not be used by another song, and must match the start of the file name. The files are listed in number order, so take the next one after the last. Never renumber existing songs.
 - **books** says which songbooks the song is in: `main`, `christmas`, `halloween`, `madchester`, `movie`. List more than one like this: `books: [main, movie]`.
 - Songs are shown in alphabetical order on the website, whatever their number.
+- **added** is the date you add the song, written year-month-day. Don't change it when you correct a song later.
 - **difficulty** is `Easy`, `Medium` or `Hard`.
 
 ## Writing the words and chords

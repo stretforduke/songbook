@@ -4,6 +4,7 @@ title: "All My Loving"
 artist: "The Beatles"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">[count in]</span> 1, 2, 3, 4, 5, 6  
 

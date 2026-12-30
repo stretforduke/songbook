@@ -4,6 +4,7 @@ title: "Wake Me Up Before You Go-Go"
 artist: "Wham!"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 **(A/)** “Jitterbug” **(Z/)** **(Z)** <span class="label">[x4]</span>  
 

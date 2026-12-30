@@ -4,6 +4,7 @@ title: "Blue Monday"
 artist: "New Order"
 difficulty: Medium
 books: [main, madchester]
+added: 2026-02-23
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 **(F)** **(C)** **(Dm)**<span class="em">,</span> **(F)** **(C)** **(Dm)**<span class="em">,</span> **(F)** **(C)** **(Dm)**<span class="em">,</span> **(G)** **(C)** **(Dm)**  

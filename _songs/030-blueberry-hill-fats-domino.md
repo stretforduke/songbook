@@ -4,6 +4,7 @@ title: "Blueberry Hill"
 artist: "Fats Domino"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro: Bass Run</span>  
 **(G)** **(G)** **(D)** **(D)**  

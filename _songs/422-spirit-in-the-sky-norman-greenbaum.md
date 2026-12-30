@@ -4,6 +4,7 @@ title: "Spirit in the Sky"
 artist: "Norman Greenbaum"
 difficulty: Easy
 books: [halloween]
+added: 2026-10-08
 ---
 <span class="label">Intro:</span> **(A)** **(A/)** **(<u>D</u>)** **(<u>C</u>)** <span class="label">[x4]</span>  
 

@@ -4,6 +4,7 @@ title: "Nothing’s Gonna Stop Us Now"
 artist: "Starship"
 difficulty: Medium
 books: [main, movie]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(F)** **(Dm)** **(Bb)** **(C)** <span class="label">[x2]</span>  
 

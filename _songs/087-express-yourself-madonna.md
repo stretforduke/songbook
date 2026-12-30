@@ -4,6 +4,7 @@ title: "Express Yourself"
 artist: "Madonna"
 difficulty: Easy
 books: [main]
+added: 2026-12-30
 ---
 <div class="chorus" markdown="1">
 <span class="label">Chorus:</span>  

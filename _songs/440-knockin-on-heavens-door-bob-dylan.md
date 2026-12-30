@@ -4,6 +4,7 @@ title: "Knockin’ on Heaven’s Door"
 artist: "Bob Dylan"
 difficulty: Easy
 books: [movie]
+added: 2020-03-14
 ---
 <span class="label">Intro:</span>  
 **(G)** **(D)** **(C)** **(C)**<span class="em">,</span> **(G)** **(D)** **(C)** **(C)**  

@@ -4,6 +4,7 @@ title: "Heat Is On, The"
 artist: "Glenn Frey"
 difficulty: Easy
 books: [main, movie]
+added: 2026-02-23
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 **(A)** **(A)** **(A)** **(A)** <span class="label">[x2]</span>  

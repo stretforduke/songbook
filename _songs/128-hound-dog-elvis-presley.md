@@ -4,6 +4,7 @@ title: "Hound Dog"
 artist: "Elvis Presley"
 difficulty: Easy
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro: [aggressive]</span> **(A)**  **(<u>A</u>)**  
 

@@ -4,6 +4,7 @@ title: "Livin’ On A Prayer"
 artist: "Bon Jovi"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(Em)** **(Em)** **(Em)** **(Em)**  
 

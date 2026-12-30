@@ -4,6 +4,7 @@ title: "Rockin' Around The Christmas Tree"
 artist: "Brenda Lee"
 difficulty: Medium
 books: [christmas]
+added: 2024-12-08
 ---
 <span class="label">Intro:</span> **(G)** **(Em)** **(C)** **(D7)**  
 

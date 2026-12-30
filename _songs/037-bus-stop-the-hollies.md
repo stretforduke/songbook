@@ -4,6 +4,7 @@ title: "Bus Stop"
 artist: "The Hollies"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(Am)** **(Gsus2/)** **(G/)** <span class="label">[x2]</span>  
 

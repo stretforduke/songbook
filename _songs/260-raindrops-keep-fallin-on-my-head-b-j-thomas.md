@@ -4,6 +4,7 @@ title: "Raindrops Keep Fallin’ on My Head"
 artist: "B.J. Thomas"
 difficulty: Medium
 books: [main, movie]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(F/)** **(C/)** **(Bb/)** **(C/)**  
 

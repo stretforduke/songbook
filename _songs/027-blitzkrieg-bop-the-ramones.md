@@ -4,6 +4,7 @@ title: "Blitzkrieg Bop"
 artist: "The Ramones"
 difficulty: Easy
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span>  
 **(G)** **(C/)** **(D/)**<span class="em">,</span> **(G)** **(C/)** **(D/)**<span class="em">,</span> **(G)** **(C/)** **(D/)**<span class="em">,</span> **(G/)** **(C/)** **(G)** <span class="label">[x2]</span>  

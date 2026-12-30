@@ -4,6 +4,7 @@ title: "Ghostbusters"
 artist: "Ray Parker Jr"
 difficulty: Medium
 books: [halloween]
+added: 2026-10-08
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 **(A)** **(G/)** **(D/)**<span class="em">,</span> **(A)** **(G/)** **(D/)**<span class="em">,</span> **(A)** **(G/)** **(D/)** (Ghost-**(A)**-busters) **(G/)** **(D/)**  

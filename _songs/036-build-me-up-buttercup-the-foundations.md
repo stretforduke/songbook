@@ -4,6 +4,7 @@ title: "Build Me Up Buttercup"
 artist: "The Foundations"
 difficulty: Hard
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro: [Join in on kazoo]</span>  
 **(N/C)** <span class="struck">Why do you</span> **(C)** <span class="struck">build me up</span> **(E7)** <span class="struck">Buttercup baby</span>  

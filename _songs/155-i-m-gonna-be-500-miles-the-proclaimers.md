@@ -4,6 +4,7 @@ title: "I'm Gonna Be (500 Miles)"
 artist: "The Proclaimers"
 difficulty: Easy
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(D)** **(D)** **(D)** **(D)**  
 

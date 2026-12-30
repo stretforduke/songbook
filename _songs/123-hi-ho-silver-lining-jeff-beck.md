@@ -4,6 +4,7 @@ title: "Hi Ho Silver Lining"
 artist: "Jeff Beck"
 difficulty: Easy
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(A)** **(A)** **(A)** **(A)**  
 

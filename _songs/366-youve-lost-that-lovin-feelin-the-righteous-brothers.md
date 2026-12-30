@@ -4,6 +4,7 @@ title: "You’ve Lost That Lovin’ Feelin’"
 artist: "The Righteous Brothers"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 You never **(Bb)** close your eyes anymore when I kiss your **(C)** lips  
 And there's **(Bb)** no tenderness like before in your finger-**(C)**-tips  

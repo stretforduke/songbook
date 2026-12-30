@@ -4,6 +4,7 @@ title: "Jimmy Mack"
 artist: "Martha and the Vandellas"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 **(Dm7)** Jimmy Mack, **(F\*)** Jimmy, oh, **(CM7)** Jimmy Mack  
 When are you **(F\*)** coming back?  

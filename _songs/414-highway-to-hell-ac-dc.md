@@ -4,6 +4,7 @@ title: "Highway to Hell"
 artist: "AC/DC"
 difficulty: Medium
 books: [halloween]
+added: 2026-10-08
 ---
 <span class="label">Intro:</span>  
 **(<u>A</u>)** **(<u>A</u>)** **(<u>A</u>)**<span class="em">,</span> **(<u>Z</u>)** **(<u>Z</u>)**  

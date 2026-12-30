@@ -4,6 +4,7 @@ title: "Islands in the Stream"
 artist: "Dolly Parton & Kenny Rogers"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(C)** **(<u>F</u>)** **(C//)** <span class="label">[x2]</span>  
 

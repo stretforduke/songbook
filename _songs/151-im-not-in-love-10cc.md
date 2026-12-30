@@ -4,6 +4,7 @@ title: "I’m Not in Love"
 artist: "10cc"
 difficulty: Medium
 books: [main, madchester]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(D)** **(D)** **(E7)** **(E7)**<span class="em">,</span> **(D)** **(D)** **(E7)** **(E7/)** **(C#7/)**  
 

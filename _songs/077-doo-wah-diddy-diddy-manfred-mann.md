@@ -4,6 +4,7 @@ title: "Doo Wah Diddy Diddy"
 artist: "Manfred Mann"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(D)**<span class="em">,</span> **(G/)** **(<u>D</u>)**  
 

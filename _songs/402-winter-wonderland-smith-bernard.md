@@ -4,6 +4,7 @@ title: "Winter Wonderland"
 artist: "Smith & Bernard"
 difficulty: Medium
 books: [christmas]
+added: 2024-12-08
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 **(C/)** <span class="struck">A beautiful</span> **(Gm7/)** <span class="struck">sight, we're</span> **(C/)** <span class="struck">happy to-</span>**(C7/)**<span class="struck">-night</span>   

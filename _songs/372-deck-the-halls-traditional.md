@@ -4,6 +4,7 @@ title: "Deck the Halls"
 artist: "Traditional"
 difficulty: Medium
 books: [christmas]
+added: 2024-12-08
 ---
 <span class="label">Intro:</span> **(F)** <span class="struck">Fa la la la</span> **(C)** <span class="struck">laa, la</span> **(G)** <span class="struck">la la</span> **(C)** <span class="struck">laa</span>  
 

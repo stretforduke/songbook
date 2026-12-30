@@ -4,6 +4,7 @@ title: "Don’t Stop Believin’"
 artist: "Journey"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span>  
 **(C)** <span class="struck">Just a</span> **(G)** <span class="struck">small town girl,</span> **(Am)** <span class="struck">livin' in a</span> **(F)** <span class="struck">lonely world</span>  

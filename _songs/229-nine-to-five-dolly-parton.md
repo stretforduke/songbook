@@ -4,6 +4,7 @@ title: "Nine to Five"
 artist: "Dolly Parton"
 difficulty: Easy
 books: [main, movie]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(C)** **(C)** **(C)** **(C)**  
 

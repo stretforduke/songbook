@@ -4,6 +4,7 @@ title: "We Wish You A Merry Christmas"
 artist: "Traditional"
 difficulty: Medium
 books: [christmas]
+added: 2024-12-08
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 <span class="struck">We</span> **(C)** <span class="struck">wish you a merry</span> **(F)** <span class="struck">Christmas</span>  

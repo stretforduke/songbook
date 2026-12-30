@@ -4,6 +4,7 @@ title: "Crazy"
 artist: "Gnarls Barkley"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(<u>Dm</u>)** **(<u>Dm</u>)** **(<u>Dm</u>)** **(<u>Dm</u>)**  
 

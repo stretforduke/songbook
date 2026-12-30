@@ -4,6 +4,7 @@ title: "Sit Down"
 artist: "James"
 difficulty: Medium
 books: [main, madchester]
+added: 2026-02-23
 ---
 <span class="label">Intro</span> **(F)** **(F)** **(Bb)** **(C)** <span class="label">[x2]</span>  
 I **(F)** sing myself to **(F)** sleep,   

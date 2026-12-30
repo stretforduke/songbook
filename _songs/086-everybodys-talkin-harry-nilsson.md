@@ -4,6 +4,7 @@ title: "Everybody’s Talkin’"
 artist: "Harry Nilsson"
 difficulty: Medium
 books: [main, movie]
+added: 2026-02-23
 ---
 
 <span class="label">Intro:</span> **(F/)** **(Am/)** <span class="label">[x4]</span>  

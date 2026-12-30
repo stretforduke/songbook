@@ -4,6 +4,7 @@ title: "When I’m Dead & Gone"
 artist: "McGuiness Flint"
 difficulty: Easy
 books: [halloween]
+added: 2026-10-08
 ---
 <span class="label">Intro:</span> **(C)** **(F)** **(C)** **(F)**  
 

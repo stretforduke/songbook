@@ -4,6 +4,7 @@ title: "I’m Yours"
 artist: "Jason Mraz"
 difficulty: Easy
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(C)** **(C)** **(G)** **(G)** **(Am)** **(Am)** **(F)** **(F)**  
 

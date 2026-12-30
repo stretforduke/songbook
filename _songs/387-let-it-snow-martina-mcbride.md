@@ -4,6 +4,7 @@ title: "Let It Snow"
 artist: "Martina McBride"
 difficulty: Easy
 books: [christmas]
+added: 2024-12-08
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 <span class="struck">Oh, the</span> **(D/)** <span class="struck">weather out-</span>**(A/)**<span class="struck">-side is</span> **(D)** <span class="struck">frightful</span>  

@@ -4,6 +4,7 @@ title: "Pencil Full of Lead"
 artist: "Paolo Nutini"
 difficulty: Easy
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 **(D)** **(D)** **(D)** **(D7)**<span class="em">,</span> **(G)** **(G7)** **(D)** **(D7)**<span class="em">,</span> **(A)** **(G7)**<span class="em">,</span> **(D)** **(D)**  

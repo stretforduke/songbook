@@ -4,6 +4,7 @@ title: "Memories Are Made of This"
 artist: "Dean Martin"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 **(A)** (Sweet sweet, **(E7)** the memories you gave-a me)  
 **(A)** (You can’t beat, **(E7)** the memories you've gave-a me)  

@@ -4,6 +4,7 @@ title: "Just One Look"
 artist: "The Hollies"
 difficulty: Easy
 books: [main]
+added: 2026-02-23
 ---
 **(A)** Just one look, **(D/)** that's all it **(E7/)** took yeah  
 **(A)** Just one look, **(D/)** that's all it **(E7/)** took yeah  

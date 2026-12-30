@@ -4,6 +4,7 @@ title: "I’m into Something Good"
 artist: "Herman’s Hermits"
 difficulty: Easy
 books: [main, madchester]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(C/)** **(F/)** **(C/)** **(F/)**<span class="em">,</span> **(C/)** **(F/)** **(C/)** **(F/)**  
 

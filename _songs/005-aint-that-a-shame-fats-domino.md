@@ -4,6 +4,7 @@ title: "Ain’t That a Shame"
 artist: "Fats Domino"
 difficulty: Easy
 books: [main]
+added: 2026-02-23
 ---
 You made, **(<u>C</u>)** **(<u>C</u>)** me cry **(<u>C</u>)** **(<u>C</u>)**  
 When you, said **(<u>C</u>)** **(<u>C</u>)** goodbye  

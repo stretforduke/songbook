@@ -4,6 +4,7 @@ title: "Please Mr. Postman"
 artist: "The Beatles"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 **(G)** Wait, oh yes, wait a minute, Mister Postman  
 **(Em)** Wait, wait, hey, hey, hey, Mister Postman  

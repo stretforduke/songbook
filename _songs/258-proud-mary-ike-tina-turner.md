@@ -4,6 +4,7 @@ title: "Proud Mary"
 artist: "Ike & Tina Turner"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro [slow]:</span> **(C/)**<span class="em">-</span>**(<u>A</u>)**<span class="em">,</span> **(C/)**<span class="em">-</span>**(<u>A</u>)**<span class="em">,</span> **(C/)**<span class="em">-</span>**(<u>A</u>)**<span class="em">-</span>**(<u>G</u>)** **(F)**<span class="em">,</span> **(D)** **(D)** **(D)** **(D)**  
 

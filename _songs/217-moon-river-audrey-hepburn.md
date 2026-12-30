@@ -4,6 +4,7 @@ title: "Moon River"
 artist: "Audrey Hepburn"
 difficulty: Medium
 books: [main, movie]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(G)** **(C)** **(G)** **(C)**  
 

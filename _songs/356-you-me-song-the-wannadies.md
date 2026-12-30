@@ -4,6 +4,7 @@ title: "You & Me Song"
 artist: "The Wannadies"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">[play quiet/jazzy – bossa nova]</span>  
 **(Cmaj7)** Always will we **(Dm7)** find  

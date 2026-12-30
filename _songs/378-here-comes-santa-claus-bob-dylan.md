@@ -4,6 +4,7 @@ title: "Here Comes Santa Claus"
 artist: "Bob Dylan"
 difficulty: Hard
 books: [christmas]
+added: 2024-12-08
 ---
 <span class="label">Intro:</span> **(F/)** **(D7/)**<span class="em">,</span> **(C/)** **(A7/)**<span class="em">,</span> **(Dm7/)** **(G7/)**<span class="em">,</span> **(C)**  
 

@@ -4,6 +4,7 @@ title: "Sun Ain’t Gonna Shine Any More, The"
 artist: "The Walker Brothers"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 **(C)** **(C)** **(Dm)** **(G7)** <span class="label">[x2]</span>, **(C)** **(C)**  

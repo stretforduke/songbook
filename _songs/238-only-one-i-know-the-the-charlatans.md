@@ -4,6 +4,7 @@ title: "Only One I Know, The"
 artist: "The Charlatans"
 difficulty: Medium
 books: [main, madchester]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(C)** **(C)** **(C)** **(C)**  
 

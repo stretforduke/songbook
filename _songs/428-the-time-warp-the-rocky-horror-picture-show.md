@@ -4,6 +4,7 @@ title: "The Time Warp"
 artist: "The Rocky Horror Picture Show"
 difficulty: Medium
 books: [halloween]
+added: 2026-10-08
 ---
 <span class="label">Intro:</span> **(D)** **(D)** **(D)** **(D)**  
 

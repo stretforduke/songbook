@@ -4,6 +4,7 @@ title: "Bad Moon Rising"
 artist: "Creedence Clearwater Revival"
 difficulty: Easy
 books: [main, halloween]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(C)** **(G/)** **(F/)** **(C)** **(C)** <span class="label">[x2]</span>  
 

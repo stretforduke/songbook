@@ -4,6 +4,7 @@ title: "In The Jailhouse Now"
 artist: "The Jimmie Rogers"
 difficulty: Easy
 books: [main]
+added: 2026-02-23
 ---
 
 **(C)** **(F)** **(G7)** **(C)**  

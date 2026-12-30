@@ -4,6 +4,7 @@ title: "Crocodile Rock"
 artist: "Elton John"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span>  
 **(G)** <span class="struck">I remember when rock was</span> **(G)** <span class="struck">young</span>  

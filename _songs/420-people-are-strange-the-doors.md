@@ -4,6 +4,7 @@ title: "People Are Strange"
 artist: "The Doors"
 difficulty: Medium
 books: [halloween]
+added: 2026-10-08
 ---
 **(Em)** People are strange **(Am/)** when you're a **(Em/)** stranger  
 **(Am/)** Faces look **(Em/)** ugly **(B7/)** when you're a-**(Em/)**-lone  

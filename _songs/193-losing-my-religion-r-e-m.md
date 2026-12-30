@@ -4,6 +4,7 @@ title: "Losing My Religion"
 artist: "R.E.M."
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(F)** **(F)** **(Am)** **(Am)**<span class="em">,</span> **(F)** **(F)** **(Am)** **(G)**  
 

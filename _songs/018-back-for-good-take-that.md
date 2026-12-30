@@ -4,6 +4,7 @@ title: "Back for Good"
 artist: "Take That"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 **(F/)** I guess **(Gm/)** now it's **(Bb/)** time  
 **(C/)** For me to give **(F/)** up, **(Gm/)** I feel it's **(Bb/)** time **(C/)**  

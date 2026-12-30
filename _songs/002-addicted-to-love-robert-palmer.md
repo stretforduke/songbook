@@ -4,6 +4,7 @@ title: "Addicted to Love"
 artist: "Robert Palmer"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro: 2-3-4-1-2</span>  
 **(<u>A</u>)** <span class="struck">The</span> **(<u>A</u>)** <span class="struck">lights are</span> **(A)** <span class="struck">on, but you’re not</span> **(A)** <span class="struck">home</span>  

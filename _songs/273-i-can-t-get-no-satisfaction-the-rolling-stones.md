@@ -4,6 +4,7 @@ title: "(I Can't Get No) Satisfaction"
 artist: "The Rolling Stones"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 **(D)** **(C/)** **(G/)**<span class="em">,</span> **(D)** **(C/)** **(G)** <span class="label">[x2]</span>  

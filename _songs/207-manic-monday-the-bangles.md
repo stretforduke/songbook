@@ -4,6 +4,7 @@ title: "Manic Monday"
 artist: "The Bangles"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro: [join in on kazoo]</span>  
 **(G)** **(C/)** **(Am7/)**<span class="em">,</span> **(G)** **(C/)** **(Am7/)** <span class="label">[x2]</span>  

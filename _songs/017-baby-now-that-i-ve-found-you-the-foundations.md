@@ -4,6 +4,7 @@ title: "Baby, Now That I've Found You"
 artist: "The Foundations"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(C)** **(C/)** **(F/)**<span class="em">,</span> **(C)** **(C/)** **(<u>F</u>)** **(<u>C</u>)**  
 

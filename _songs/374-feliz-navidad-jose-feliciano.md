@@ -4,6 +4,7 @@ title: "Feliz Navidad"
 artist: "Jose Feliciano"
 difficulty: Easy
 books: [christmas]
+added: 2024-12-08
 ---
 <span class="label">Intro:</span>  
 <span class="struck">Feliz Navi-</span>**(G)**<span class="struck">-dad</span> **(A7)**  

@@ -4,6 +4,7 @@ title: "Waterfall"
 artist: "The Stone Roses"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(F)** <span class="label">[x4]</span>  
 

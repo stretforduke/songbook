@@ -4,6 +4,7 @@ title: "Faith"
 artist: "George Michael"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(C)** **(C)**  
 

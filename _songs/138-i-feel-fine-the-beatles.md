@@ -4,6 +4,7 @@ title: "I Feel Fine"
 artist: "The Beatles"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span>  
 **(D)** **(D)** **(C)** **(C)**<span class="em">,</span> **(G)** **(G)** **(G)** **(G)**  

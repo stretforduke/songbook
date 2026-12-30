@@ -4,6 +4,7 @@ title: "I Like Bananas (Because They Have No Bones)"
 artist: "Hoosier Hot Shots"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro: [moderate]</span>    
 **(C)** **(G)** **(C)** **(G7)**  

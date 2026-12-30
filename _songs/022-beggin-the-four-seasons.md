@@ -4,6 +4,7 @@ title: "Beggin’"
 artist: "The Four Seasons"
 difficulty: Hard
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro: [slow]</span>  
 **(Bm)**<span class="em">,</span> **(G)**<span class="em">,</span> **(Em)** Put your lovin'  **(F#)** hand out, baby  

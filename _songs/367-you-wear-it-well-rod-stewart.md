@@ -4,6 +4,7 @@ title: "You Wear it Well"
 artist: "Rod Stewart"
 difficulty: Hard
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro</span>  
 **(C)** **(C/)** **(Dm)** **(Dm)** **(Dm/)** **(Em7/)** **(F/)** **(G)** **(G)**   

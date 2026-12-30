@@ -4,6 +4,7 @@ title: "Daydream Believer"
 artist: "The Monkees"
 difficulty: Hard
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(G)** **(Gsus4)** **(G)** **(<u>Gsus4</u>)**  
 

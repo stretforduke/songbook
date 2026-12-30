@@ -4,6 +4,7 @@ title: "This Is How It Feels"
 artist: "Inspiral Carpets"
 difficulty: Medium
 books: [main, madchester]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(A)** **(F#m)** <span class="label">[x2]</span>  
 

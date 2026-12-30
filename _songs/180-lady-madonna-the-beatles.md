@@ -4,6 +4,7 @@ title: "Lady Madonna"
 artist: "The Beatles"
 difficulty: Hard
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span>  
 **(A)** <span class="struck">Lady Ma-</span>**(D)**<span class="struck">-donna,</span> **(A)** <span class="struck">children at your</span> **(D)** <span class="struck">feet</span>  

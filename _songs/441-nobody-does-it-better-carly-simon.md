@@ -4,6 +4,7 @@ title: "Nobody Does It Better"
 artist: "Carly Simon"
 difficulty: Medium
 books: [movie]
+added: 2020-03-14
 ---
 <span class="label">Intro:</span> **(G)** **(Gm)** **(D)** **(D7)** <span class="em">(x2)</span>  
 

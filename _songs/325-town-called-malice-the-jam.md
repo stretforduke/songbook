@@ -4,6 +4,7 @@ title: "Town Called Malice"
 artist: "The Jam"
 difficulty: Hard
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(D)** **(D/)** **(Dsus4/)** <span class="label">[x4]</span>  
 

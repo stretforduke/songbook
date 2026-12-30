@@ -4,6 +4,7 @@ title: "One Day Like This"
 artist: "Elbow"
 difficulty: Easy
 books: [main, madchester]
+added: 2026-02-23
 ---
 stretford  
 <span class="label">Intro: [join in on kazoo]</span>  

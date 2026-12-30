@@ -4,6 +4,7 @@ title: "My Guy"
 artist: "Mary Wells"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(G)** **(G)** **(G)** **(<u>G</u>)** **(<u>Am</u>)** **(Bm/)**  
 

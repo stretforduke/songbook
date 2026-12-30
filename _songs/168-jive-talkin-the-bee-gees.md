@@ -4,6 +4,7 @@ title: "Jive Talkin’"
 artist: "The Bee Gees"
 difficulty: Medium
 books: [main, madchester]
+added: 2026-02-23
 ---
 stretford  
 <span class="label">Intro:</span> **(Z)** **(Z)** **(Z)** **(Z)**<span class="em">,</span> **(C)** **(C)** **(C)** **(C)**  

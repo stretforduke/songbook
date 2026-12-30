@@ -4,6 +4,7 @@ title: "How Sweet It Is (To Be Loved By You)"
 artist: "Marvin Gaye"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(G)** <span class="label">[shuffle x2]</span>  
 

@@ -4,6 +4,7 @@ title: "That Old Devil Medley"
 artist: "Medley"
 difficulty: Hard
 books: [halloween]
+added: 2026-10-08
 ---
 **(D)** **(Am7)** **(D)** **(Am7)**   
 **(D)** I…**(Am7)** look at you and sudden**(D)**-ly **(Am7)** something in your eyes I **(D)** see  

@@ -4,6 +4,7 @@ title: "Mis-Shapes"
 artist: "Pulp"
 difficulty: Hard
 books: [main]
+added: 2026-02-23
 ---
 **(<u>A</u>)** Mis-shapes, Mistakes, Misfits, **(<u>E</u>)** raised on a diet of broken biscuits, oh  
 **(F#m)** We don't look look the **(F#m)** same as you  

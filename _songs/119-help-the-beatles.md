@@ -4,6 +4,7 @@ title: "Help!"
 artist: "The Beatles"
 difficulty: Medium
 books: [main, movie]
+added: 2026-02-23
 ---
 **(Am)** Help I need somebody **(F)** help not just anybody  
 **(D7)** Help you know I need someone **(G)** help  

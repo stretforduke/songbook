@@ -4,6 +4,7 @@ title: "Summer In the City"
 artist: "Lovin’ Spoonful"
 difficulty: Hard
 books: [main]
+added: 2026-02-23
 ---
 <span class="label">Intro:</span> **(Dm/)** **(F/)** **(G/)** **(<u>Bb</u>)** **(<u>A</u>)** <span class="label">[x2]</span>  
 

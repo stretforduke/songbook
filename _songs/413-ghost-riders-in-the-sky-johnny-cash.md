@@ -4,6 +4,7 @@ title: "Ghost Riders in the Sky"
 artist: "Johnny Cash"
 difficulty: Medium
 books: [halloween]
+added: 2026-10-08
 ---
 <span class="label">Intro:</span> **(Em)** **(Em)** **(Em)** **(Em)**  
 

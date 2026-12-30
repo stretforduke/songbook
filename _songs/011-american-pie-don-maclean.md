@@ -4,6 +4,7 @@ title: "American Pie"
 artist: "Don MacLean"
 difficulty: Medium
 books: [main]
+added: 2026-02-23
 ---
 A **(<u>G</u>)** long, **(<u>D</u>)** long **(<u>Em</u>)** time ago, **(<u>Am</u>)** I can still re-**(<u>C</u>)**-member how  
 That **(<u>Em</u>)** music used to **(<u>D)</u>** make me smile **(<u>D7</u>)**  
