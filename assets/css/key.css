@@ -119,3 +119,16 @@
   .lead-bar .lead-title{margin:0 2px 0 14px}
   .lead-title .l1{font-size:.9rem}
 }
+
+/* Black song header, to match the rest of the site. Controls stay white so they stand out. */
+.song-view .song-bar{background:#000;border-bottom-color:#000;color:#fff}
+.song-bar .by,.song-bar .key-badge{color:#ccc}
+.song-bar .columns[aria-pressed="true"]{background:#000;border-color:#fff;color:#fff}
+@media (min-width:700px) and (min-height:500px){
+  .song-bar .help,.song-bar .turn a,.song-bar .jump input,.song-bar .jump button{background:#fff;color:#000}
+}
+@media (max-width:699px),(max-height:499px){
+  .song-bar .key-badge{color:#fff}
+  .song-bar.open .more{background:#000;border-color:#fff;color:#fff}
+  .song-menu{color:#000}
+}
