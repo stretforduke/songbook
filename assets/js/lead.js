@@ -14,6 +14,34 @@ const TONIGHT = 12 * 60 * 60 * 1000;
 let now = null, nowAt = null, shift = 0, user = null, picking = true, plays = null, stopPlays = null, stopInbox = null, choice = null;
 
 function note(text) { $('note').textContent = text || ''; }
+// Songs added in the last three months are marked as new, as on the song list
+const day = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+const since = new Date();
+since.setMonth(since.getMonth() - 3);
+for (const li of items) {
+  if (!li.dataset.added || li.dataset.added < day(since)) continue;
+  const tag = document.createElement('span');
+  tag.className = 'tag-new';
+  tag.textContent = 'New';
+  li.querySelector('strong').after(tag);
+}
+// "Newest" is listed under the date each batch was added
+function headings() {
+  list.querySelectorAll('.head').forEach(h => h.remove());
+  if ($('sort').value !== 'newest') return;
+  let last = null;
+  for (const li of [...list.children]) {
+    const added = li.dataset.added;
+    if (li.hidden || added === last) continue;
+    last = added;
+    const h = document.createElement('li');
+    h.className = 'head';
+    h.textContent = added
+      ? `Added ${new Date(`${added}T12:00`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })}`
+      : 'Date not known';
+    li.before(h);
+  }
+}
 // Remembered on this device so the song list can offer a way here. Only a convenience:
 // who may lead is still decided by the database rules.
 function rememberLeader(yes) {
@@ -69,6 +97,7 @@ function filter() {
   items.forEach(li => {
     li.hidden = /^\d+$/.test(t) ? li.dataset.n !== String(Number(t)) : !(inBook(li) && li.dataset.text.includes(t));
   });
+  headings();
 }
 function neighbour(step) {          // the previous or next song, A to Z
   const all = items.filter(inBook);
@@ -142,7 +171,10 @@ function arrange() {
   const sorted = [...items];
   if (by === 'most') sorted.sort((a, b) => n(b) - n(a));
   if (by === 'least') sorted.sort((a, b) => n(a) - n(b));
+  if (by === 'number') sorted.sort((a, b) => a.dataset.n - b.dataset.n);
+  if (by === 'newest') sorted.sort((a, b) => b.dataset.added.localeCompare(a.dataset.added));
   list.append(...sorted);
+  headings();
 }
 $('sort').addEventListener('change', arrange);
 
@@ -207,7 +239,7 @@ filter();
 $('q').addEventListener('keydown', e => {          // number, then Enter, shows it
   if (e.key !== 'Enter') return;
   e.preventDefault();
-  const first = [...list.children].find(li => !li.hidden);
+  const first = [...list.children].find(li => li.dataset.slug && !li.hidden);
   if ($('q').value.trim() && first) { send(first.dataset.slug); $('q').select(); }
 });
 

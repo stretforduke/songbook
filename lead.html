@@ -41,11 +41,13 @@ permalink: /lead/
         </select></label>
         <label>Order <select id="sort">
           <option value="title">A to Z</option>
+          <option value="number">Number</option>
+          <option value="newest">Newest</option>
           <option value="most">Most played</option>
           <option value="least">Least played</option>
         </select></label>
         <ul class="song-list lead-list" id="list">
-        {% for s in site.data.ordered %}<li data-slug="{{ s.key }}" data-books="{{ s.books | join: ' ' }}" data-level="{{ s.difficulty }}" data-n="{{ s.number }}" data-text="{{ s.title | downcase | escape }} {{ s.artist | downcase | escape }}" data-label="{{ s.number }}. {{ s.title | escape }} – {{ s.artist | escape }}"><button><span class="num">{{ s.number }}</span> <strong>{{ s.title }}</strong> <span class="artist">{{ s.artist }}</span> <span class="count"></span></button></li>
+        {% for s in site.data.ordered %}<li data-slug="{{ s.key }}" data-books="{{ s.books | join: ' ' }}" data-level="{{ s.difficulty }}" data-n="{{ s.number }}" data-added="{{ s.added | date: '%Y-%m-%d' }}" data-text="{{ s.title | downcase | escape }} {{ s.artist | downcase | escape }}" data-label="{{ s.number }}. {{ s.title | escape }} – {{ s.artist | escape }}"><button><span class="num">{{ s.number }}</span> <strong>{{ s.title }}</strong> <span class="artist">{{ s.artist }}</span> <span class="count"></span></button></li>
         {% endfor %}</ul>
       </div>
       <details class="join">
