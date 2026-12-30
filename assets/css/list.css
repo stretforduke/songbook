@@ -24,6 +24,14 @@
   background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23333' stroke-width='2'/%3E%3C/svg%3E") no-repeat right .85rem center}
 .filters select+select{margin-left:.5rem}
 
+/* sort order, and songs added recently */
+.sortbar{text-align:right;margin:.1rem 0 -.1rem}
+.sortbar select{height:2.5rem;font:inherit;font-size:1rem;color:#222;border:0;border-radius:6px;padding:0 1.4rem 0 .5rem;cursor:pointer;
+  -webkit-appearance:none;-moz-appearance:none;appearance:none;
+  background:transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23333' stroke-width='2'/%3E%3C/svg%3E") no-repeat right .2rem center}
+.tag-new{display:inline-block;font:700 .65rem Helvetica,Arial,sans-serif;text-transform:uppercase;background:#d6141b;color:#fff;border-radius:4px;padding:.1rem .3rem;margin-left:.4rem;vertical-align:.15em}
+.song-list li.head{display:block;font-size:.85rem;font-weight:700;color:#555;padding:1rem 0 .2rem;border-bottom:2px solid #000}
+
 /* the Downloads table on phones */
 @media (max-width:600px){
   table.key{width:100%;font-size:.9rem}

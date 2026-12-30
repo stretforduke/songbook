@@ -21,9 +21,14 @@ title: Songs
     </select>
   </div>
 </div>
+<div class="sortbar">
+  <select id="sort" aria-label="Sort the songs">
+    <option value="title">Sort: A to Z</option><option value="number">Sort: Number</option><option value="newest">Sort: Newest</option>
+  </select>
+</div>
 <ul class="song-list" id="list">
 {% for s in site.data.ordered %}
-  <li data-n="{{ s.number }}" data-b="{{ s.books | join: ' ' }}" data-text="{{ s.title | downcase | escape }} {{ s.artist | downcase | escape }}" data-d="{{ s.difficulty | downcase }}">
+  <li data-n="{{ s.number }}" data-b="{{ s.books | join: ' ' }}" data-text="{{ s.title | downcase | escape }} {{ s.artist | downcase | escape }}" data-d="{{ s.difficulty | downcase }}" data-added="{{ s.added | date: '%Y-%m-%d' }}">
     <a href="{{ s.url | relative_url }}"><span class="num">{{ s.number }}</span> <strong>{{ s.title }}</strong> <span class="artist">{{ s.artist }}</span></a>
     <span class="badge {{ s.difficulty | downcase }}">{{ s.difficulty }}</span>
   </li>

@@ -15,6 +15,7 @@ permalink: /instructions/
 <h2>Finding a song</h2>
 <p>Every song has a number. Type it in the search box, or in the <em>No.</em> box on any song, to go straight there.</p>
 <p>You can also search by title or artist, and use the two menus to choose a songbook or a level. A song number finds that song whatever the menus say.</p>
+<p>The <em>Sort</em> menu lists songs A to Z, by number or newest first. Songs added in the last three months are marked <strong>New</strong>.</p>
 
 <h2>On a song page</h2>
 <table class="key">
