@@ -25,7 +25,7 @@
         ".write": "(!data.exists() && newData.exists()) || (auth != null && auth.token.email_verified === true && (auth.token.email === 'FIRST@gmail.com' || auth.token.email === 'SECOND@gmail.com'))",
         ".validate": "newData.hasChildren(['type', 'at', 'title'])",
         "type": {
-          ".validate": "newData.val() === 'request' || newData.val() === 'report'"
+          ".validate": "newData.val() === 'request' || newData.val() === 'report' || newData.val() === 'contact'"
         },
         "at": {
           ".validate": "newData.val() === now || newData.val() === data.val()"
@@ -38,6 +38,12 @@
         },
         "name": {
           ".validate": "newData.isString() && newData.val().length <= 60"
+        },
+        "email": {
+          ".validate": "newData.isString() && newData.val().length <= 100"
+        },
+        "message": {
+          ".validate": "newData.isString() && newData.val().length <= 2000"
         },
         "song": {
           ".validate": "newData.isString() && newData.val().length <= 200"

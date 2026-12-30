@@ -52,6 +52,7 @@
 .inbox .sub{display:block;font-size:.85rem;color:#555;white-space:pre-line}
 .inbox .tag{font-size:.7rem;font-weight:700;border-radius:10px;padding:.1rem .45rem;margin-right:.4rem;background:#fff0c9}
 .inbox .tag.report{background:#ffd9d9}
+.inbox .tag.contact{background:#d9e8ff}
 .inbox li.finished .what{opacity:.55}
 .inbox button{margin-left:.6rem;min-height:2.5rem}
 
