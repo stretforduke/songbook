@@ -22,6 +22,10 @@ Songs are edited here on GitHub. See [EDITING.md](EDITING.md), which also explai
 - A song is logged as played once it has been up for a minute with a leader page open. Order the leader's list by **Most played** or **Least played**.
 - The current song is held in a Firebase Realtime Database (project `stretford-uke-songbook`). Who can lead is set by the email addresses in its **Rules** tab, not in this repository; `tools/database.rules.json` is a copy of the rules without them. The play log is under `plays`, where entries can be deleted.
 
+## Requests and reports
+- Anyone can ask for a song (**Request** in the top menu, or after a search finds nothing) or report a problem in one (**?** on a song page, or **⋯** on a phone, then tap the lines that are wrong).
+- Leaders read them at `/inbox/` (linked from the leader page) and mark them **Done**. They are kept under `feedback` in the database: anyone can add one, only leaders can read or change them. The database rules must include `feedback`.
+
 ## How publishing works
 - Every change to `main` rebuilds the website (`.github/workflows/site.yml`). Pages is set to deploy from GitHub Actions.
 - **Actions → Publish songbook PDFs → Run workflow** rebuilds the PDFs of the songbooks that changed (or one, or all), publishes them as a [release](https://github.com/stretforduke/songbook/releases) and updates the Downloads page (`.github/workflows/pdf.yml`).

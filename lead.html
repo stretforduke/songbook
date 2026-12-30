@@ -34,6 +34,7 @@ permalink: /lead/
       <p><button id="signin" class="btn">Sign in with Google</button>
         <span id="who"></span> <button id="signout" class="btn" hidden>Sign out</button></p>
       <div id="controls" hidden>
+        <p><a id="inbox" href="{{ '/inbox/' | relative_url }}">Requests and reports</a></p>
         <input id="q" type="search" placeholder="Song number, title or artist…" aria-label="Search songs">
         <label>Songbook <select id="book">
           {% for b in site.data.books %}<option value="{{ b.id }}">{{ b.name }}</option>{% endfor %}<option value="all">All</option>

@@ -29,5 +29,8 @@ title: Songs
   </li>
 {% endfor %}
 </ul>
-<p id="none" hidden>No songs match.</p>
+<div id="none" hidden>
+  <p>No songs match.</p>
+  <a class="req-link" id="req-link" href="{{ '/request/' | relative_url }}">Request this song ›</a>
+</div>
 <script src="{{ '/assets/js/search.js' | relative_url }}"></script>

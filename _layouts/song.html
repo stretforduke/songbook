@@ -25,6 +25,7 @@
     {% if page.next_song %}<a href="{{ '/songs/' | append: page.next_song.key | append: '/' | relative_url }}" aria-label="Next: {{ page.next_song.title | escape }}"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>{% endif %}
   </nav>
   <a class="all" href="{{ '/' | relative_url }}">All songs</a>
+  <button type="button" class="report" data-song="{{ page.key }}">Report an issue</button>
   </div>
 </header>
 {% capture boxes %}{% for c in site.data.songchords[page.key] %}{% assign f = c | replace: "#", "sharp" | replace: "*", "star" | replace: "+", "plus" %}<img src="{{ '/assets/chords/' | append: f | append: '.svg' | relative_url }}" alt="{{ c | split: "~" | first }}" width="64" height="92">{% endfor %}{% endcapture %}
@@ -37,6 +38,8 @@
 </main>
 <script src="{{ '/assets/js/fit.js' | relative_url }}"></script>
 <script src="{{ '/assets/js/transpose.js' | relative_url }}"></script>
+<script src="{{ '/assets/js/send.js' | relative_url }}"></script>
+<script src="{{ '/assets/js/report.js' | relative_url }}"></script>
 <script src="{{ '/assets/js/jam.js' | relative_url }}" data-live="{{ '/live/' | relative_url }}"></script>
 </body>
 </html>

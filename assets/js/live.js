@@ -46,6 +46,10 @@
   }
 
   function render() {
+    if (window.reporting) {                          // someone is reporting an issue: hold this song
+      if (want !== shown) window.jamMoved();
+      return;
+    }
     if (!want) { loading = null; if (shown) waiting(); return; }
     if (want === shown) {
       if (shownKey !== wantKey) window.setKey(shownKey = wantKey);
@@ -56,7 +60,7 @@
     request('GET', base + '/songs/' + slug + '/', function (x) {
       if (loading !== slug) return;                  // the leader has moved on
       loading = null;
-      if (x && want === slug) place(slug, x.responseText);
+      if (x && want === slug && !window.reporting) place(slug, x.responseText);
     });
   }
 

@@ -1,0 +1,28 @@
+---
+title: Request a song
+layout: default
+permalink: /request/
+---
+<div class="req">
+  <h1>Request a song</h1>
+  <form id="ask">
+    <p>Tell us what you'd like to play.</p>
+    <label for="r-title">Song title</label>
+    <input id="r-title" maxlength="100" autocomplete="off" required>
+    <label for="r-artist">Artist</label>
+    <input id="r-artist" maxlength="100" autocomplete="off" required>
+    <div id="have" aria-live="polite"></div>
+    <label for="r-name">Your name <small>(optional)</small></label>
+    <input id="r-name" maxlength="60" placeholder="So we can let you know">
+    <button class="send" id="r-send">Send request</button>
+    <p class="status" id="r-status" role="alert"></p>
+  </form>
+  <div class="done" id="sent" hidden>
+    <p><strong>Thanks, request sent.</strong></p>
+    <p id="r-what"></p>
+    <p><a href="{{ '/' | relative_url }}">Back to the songs</a> · <a href="{{ '/request/' | relative_url }}">Request another</a></p>
+  </div>
+</div>
+<script>window.SONGS=[{% for s in site.data.ordered %}[{{ s.number }},{{ s.title | jsonify }},{{ s.artist | jsonify }},{{ s.url | relative_url | jsonify }}]{% unless forloop.last %},{% endunless %}{% endfor %}];</script>
+<script src="{{ '/assets/js/send.js' | relative_url }}"></script>
+<script src="{{ '/assets/js/request.js' | relative_url }}"></script>

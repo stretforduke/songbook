@@ -1,0 +1,60 @@
+/* Song requests and issue reports. Kept out of style.css so the PDFs do not count as changed.
+   Old iPads: no flexbox "gap", and -webkit- prefixes. */
+
+/* "Report an issue": in the ⋯ menu on phones, behind "?" on tablets */
+.song-menu .report{display:none;font:inherit;min-height:44px;border:1px solid #777;border-radius:8px;background:#fff;color:#000;cursor:pointer}
+@media (max-width:699px),(max-height:499px){
+  .song-menu .report{display:block;-webkit-order:4;order:4;margin-top:.4rem}
+}
+.help-pop{position:absolute;z-index:20;width:220px;background:#fff;border:2px solid #000;border-radius:10px;box-shadow:0 10px 24px rgba(0,0,0,.25)}
+.help-pop a,.help-pop button{display:block;box-sizing:border-box;width:100%;text-align:left;font:inherit;padding:.75rem 1rem;border:0;background:none;color:#000;text-decoration:none;cursor:pointer}
+.help-pop button{border-top:1px solid #ddd;font-weight:700}
+
+/* picking lines. The pointer is also what makes old iOS send taps on them */
+.picking .song .ln{cursor:pointer;box-shadow:0 0 0 1px #ccc;border-radius:2px}
+.reporting .song .ln.on{background:#ffd970;box-shadow:0 0 0 3px #ffd970;border-radius:2px}
+.reporting .back-to-jam,.reporting .live-tools{display:none}
+
+.report-bar{position:fixed;left:0;right:0;top:0;z-index:30;display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;box-sizing:border-box;min-height:50px;padding:5px 10px;background:#222;color:#fff;font-weight:700}
+.report-bar span{-webkit-flex:1;flex:1;min-width:0;line-height:1.2}
+.report-bar button{-webkit-flex:none;flex:none;font:inherit;min-height:40px;margin-left:8px;padding:0 .7rem;border:1px solid #fff;border-radius:8px;background:#222;color:#fff;cursor:pointer}
+.report-bar button.go{background:#d6141b;border-color:#d6141b}
+
+.report-panel{position:fixed;left:0;right:0;bottom:0;z-index:30;box-sizing:border-box;max-height:100%;overflow:auto;-webkit-overflow-scrolling:touch;padding:.8rem 1rem 1rem;background:#fff;border-top:3px solid #000;box-shadow:0 -10px 30px rgba(0,0,0,.25)}
+.report-panel h2{font-size:1.15rem;margin:0 0 .3rem}
+.report-panel .quote{white-space:pre-line;max-height:5.6em;overflow:auto;background:#fff0c9;border-radius:6px;padding:.3rem .5rem;margin:0 0 .6rem;font-size:.9rem;line-height:1.35}
+.report-panel .chips button{font:inherit;min-height:40px;margin:0 .35rem .5rem 0;padding:0 .9rem;border:1px solid #777;border-radius:20px;background:#fff;color:#000;cursor:pointer}
+.report-panel .chips button.on{background:#222;border-color:#222;color:#fff}
+.report-panel textarea,.report-panel input,.req input{display:block;box-sizing:border-box;width:100%;font:inherit;font-size:1rem;color:#222;background:#fff;border:1px solid #bbb;border-radius:6px;padding:.5rem .7rem}
+.report-panel textarea,.report-panel input{margin:0 0 .5rem}
+.report-panel .status{min-height:1.2em;margin:0 0 .4rem;font-size:.9rem;color:#a00}
+.acts{display:-webkit-flex;display:flex}
+.acts button{-webkit-flex:1;flex:1;font:inherit;font-weight:700;min-height:46px;border:1px solid #777;border-radius:10px;background:#fff;color:#000;cursor:pointer}
+.acts button+button{margin-left:.6rem;-webkit-flex:2;flex:2}
+.acts button.send{background:#d6141b;border-color:#d6141b;color:#fff}
+.report-panel button:disabled,.req button:disabled{opacity:.45}
+
+/* the request page */
+.req{max-width:40rem;margin:0 auto}
+.req label{display:block;font-weight:700;margin:.8rem 0 .25rem}
+.req label small{font-weight:400;color:#666}
+.req input{height:2.75rem}
+.req .send{display:block;width:100%;min-height:3rem;margin-top:1.1rem;background:#d6141b;color:#fff;border:0;border-radius:10px;font:inherit;font-weight:700;font-size:1.05rem;cursor:pointer}
+.req .have{display:block;background:#fff0c9;border:1px solid #000;border-radius:8px;padding:.55rem .7rem;margin:.6rem 0 0;color:#000;text-decoration:none}
+.req .status{color:#a00}
+.req .done{border:2px solid #000;border-radius:10px;padding:1rem;text-align:center}
+.req-link{display:block;text-align:center;border:1px solid #000;border-radius:10px;padding:.7rem;color:#000;text-decoration:none;font-weight:700;margin:.6rem 0}
+
+/* the leaders' list */
+.inbox{list-style:none;margin:0;padding:0}
+.inbox li{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;border-bottom:1px solid #ddd;padding:.55rem 0}
+.inbox .what{-webkit-flex:1;flex:1;min-width:0;overflow-wrap:break-word}
+.inbox .sub{display:block;font-size:.85rem;color:#555;white-space:pre-line}
+.inbox .tag{font-size:.7rem;font-weight:700;border-radius:10px;padding:.1rem .45rem;margin-right:.4rem;background:#fff0c9}
+.inbox .tag.report{background:#ffd9d9}
+.inbox li.finished .what{opacity:.55}
+.inbox button{margin-left:.6rem;min-height:2.5rem}
+
+/* five links in the menu */
+@media (max-width:600px){ .site-header nav .long{display:none} }
+@media (max-width:340px){ .site-header nav{font-size:.83rem} }

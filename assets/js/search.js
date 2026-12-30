@@ -1,6 +1,7 @@
 (function(){
   var q=document.getElementById('q'),items=[].slice.call(document.querySelectorAll('#list li')),
-      none=document.getElementById('none'),d='all',b='main';
+      none=document.getElementById('none'),d='all',b='main',
+      ask=document.getElementById('req-link'),page=ask.getAttribute('href');
   try{b=sessionStorage.getItem('book')||b;}catch(e){}
   function isNumber(t){return /^\d+$/.test(t);}
   function exact(t){return items.filter(function(li){return li.dataset.n===String(Number(t));})[0];}
@@ -13,6 +14,8 @@
       li.hidden=!ok; if(ok)shown++;
     });
     none.hidden=shown>0;
+    ask.hidden=!t||isNumber(t);      // only a title or artist can be requested
+    ask.href=page+'?title='+encodeURIComponent(q.value.trim());
   }
   function open(){
     var t=q.value.trim(),li=isNumber(t)?exact(t):items.filter(function(i){return !i.hidden;})[0];

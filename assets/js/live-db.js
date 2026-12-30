@@ -1,7 +1,7 @@
 // The only file that talks to Firebase. These settings are public by design:
 // who may change the song is controlled by the database rules in the Firebase console.
 import { initializeApp } from 'https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js';
-import { getDatabase, ref, onValue, set, serverTimestamp, goOffline, goOnline } from 'https://www.gstatic.com/firebasejs/13.5.1/firebase-database.js';
+import { getDatabase, ref, onValue, set, update, serverTimestamp, goOffline, goOnline } from 'https://www.gstatic.com/firebasejs/13.5.1/firebase-database.js';
 
 const DB_URL = 'https://stretford-uke-songbook-default-rtdb.europe-west1.firebasedatabase.app';
 const app = initializeApp({
@@ -105,6 +105,14 @@ export function watchPlays(done, fail) {
 }
 export function recordPlay(song, at) {
   return set(ref(db, `plays/${at}`), { song, at });
+}
+
+// Song requests and issue reports, sent by anyone (send.js) and read only by leaders
+export function watchFeedback(done, fail) {
+  return onValue(ref(db, 'feedback'), snap => done(snap.val() || {}), fail);
+}
+export function markDone(id, done) {
+  return update(ref(db, `feedback/${id}`), { done });
 }
 
 // Sign-in code is only downloaded on the leader page

@@ -75,6 +75,8 @@
     box.classList.toggle('shifted', !!shift);
   }
 
+  window.keyShift = function () { return shift; };
+
   // by: semitones from the song as written, from -5 to 6
   window.setKey = function (by) {
     shift = ((by % 12) + 12) % 12;
