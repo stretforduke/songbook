@@ -7,6 +7,9 @@ title: Songs
   <span class="text"><strong>Join the jam</strong><span>Follow the leader on your own screen</span></span>
   <span class="go" aria-hidden="true">›</span>
 </a>
+<a class="lead-link" id="lead-link" href="{{ '/lead/' | relative_url }}" hidden>
+  <strong>Lead the jam</strong><span aria-hidden="true">›</span>
+</a>
 <div class="finder">
   <input id="q" type="search" placeholder="Song number, title or artist…" aria-label="Search songs" autofocus>
   <div class="filters">

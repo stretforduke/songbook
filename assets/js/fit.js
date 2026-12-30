@@ -8,13 +8,35 @@
     var r=el.getBoundingClientRect();
     return r.right<=box.right+1&&r.bottom<=box.bottom+1;
   }
+  // One column upright and two sideways, unless the button has been used on this device
+  function way(){return window.innerWidth>window.innerHeight?'wide':'tall';}
+  function columns(){
+    var kept;
+    try{kept=localStorage.getItem('columns-'+way());}catch(e){}
+    return +(kept||chosen[way()]||(way()==='wide'?2:1));
+  }
+  var chosen={};                 // used if the browser will not store anything
+  window.toggleColumns=function(){
+    var next=columns()===2?1:2;
+    chosen[way()]=next;
+    try{localStorage.setItem('columns-'+way(),next);}catch(e){}
+    fit();
+  };
+  function show(){
+    var two=columns()===2,buttons=document.querySelectorAll('.columns'),i;
+    for(i=0;i<buttons.length;i++)buttons[i].setAttribute('aria-pressed',two?'true':'false');
+    if(window.onfit)window.onfit(two);
+  }
   function fit(){
     var flow=document.getElementById('flow');
     root.classList.remove('fit');
+    root.classList.remove('one');
+    root.classList.remove('two');
     root.style.height='';
     if(!flow)return;
     var main=flow.parentNode,song=flow.querySelector('.song');
     flow.style.fontSize=flow.style.height=main.style.height='';
+    show();
     if(!big.matches)return;
     root.classList.add('fit');
     root.style.height=window.innerHeight+'px';
@@ -28,6 +50,7 @@
       return flow.scrollWidth<=flow.clientWidth+1&&flow.scrollHeight<=flow.clientHeight+1
         &&inside(song.lastElementChild,box)&&inside(flow.querySelector('.chords-end'),box);
     }
+    root.classList.add(columns()===2?'two':'one');
     if(!fits(MIN)){ // too long: scroll instead
       root.classList.remove('fit');
       root.style.height=flow.style.fontSize=flow.style.height=main.style.height='';
@@ -40,6 +63,9 @@
   }
   function later(){clearTimeout(timer);timer=setTimeout(fit,100);}
   window.fitSong=fit;
+  document.addEventListener('click',function(e){
+    if(e.target.closest&&e.target.closest('button.columns'))window.toggleColumns();
+  });
   fit();
   window.addEventListener('load',fit);
   window.addEventListener('resize',later);

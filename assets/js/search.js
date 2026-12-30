@@ -35,4 +35,12 @@
   from=from&&decodeURIComponent(from[1].replace(/\+/g,' '));
   if(from){q.value=from;run();if(isNumber(from.trim())&&exact(from.trim())){
     history.replaceState(null,'',location.pathname);open();}}
+  // leaders who have signed in on this device get a link to the leader page
+  function leading(){
+    var link=document.getElementById('lead-link'),yes=false;
+    try{yes=localStorage.getItem('leader')==='1';}catch(e){}
+    link.hidden=!yes;
+  }
+  leading();
+  window.addEventListener('pageshow',leading);   // coming back with the Back button
 })();

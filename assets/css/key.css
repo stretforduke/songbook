@@ -1,15 +1,75 @@
 /* Changing key. Kept apart from style.css so that it does not alter the printed songbooks. */
 .key-change{display:-webkit-flex;display:flex}
-.key-change button{font:inherit;min-width:44px;min-height:44px;border:1px solid #999;border-radius:6px;background:#fff;color:#000;cursor:pointer}
-.key-change button+button{margin-left:.2rem}
+.key-change button{font:inherit;min-width:44px;min-height:44px;border:1px solid #777;border-left-width:0;border-radius:0;background:#fff;color:#000;cursor:pointer}
+.key-change button:first-child{border-left-width:1px;border-radius:8px 0 0 8px}
+.key-change button:last-child{border-radius:0 8px 8px 0}
 .shifted .key-now{background:#fff0c9;font-weight:700}
 /* players follow the leader's key: only show it, when it has been changed */
 .live .key-change button{display:none}
-.live .key-change.shifted .key-now{display:block;pointer-events:none}
+.live .key-change.shifted .key-now{display:block;pointer-events:none;border-left-width:1px;border-radius:8px}
 /* the leader changes key from the bar above the song */
 .led .key-change{display:none}
-.lead-bar .key-change button{border-color:#000}
-@media(max-width:1000px){.lead-bar{flex-wrap:wrap}.lead-bar p{order:9;flex-basis:100%}}
+
+/* Previous and next, joined */
+.song-bar .turn a{border-color:#777;border-radius:0;margin:0;color:#000}
+.song-bar .turn a:first-child{border-radius:8px 0 0 8px}
+.song-bar .turn a:last-child{border-radius:0 8px 8px 0}
+.song-bar .turn a:only-child{border-radius:8px}
+.song-bar .turn a+a{border-left-width:0}
+.song-bar .jump input,.song-bar .jump button{border-color:#777;border-radius:8px}
+.help .short{display:none}
+
+/* Title on two lines: number and name, then artist and level */
+.song-view .song-bar h1{font-size:1rem;line-height:1.2}
+.song-bar .line{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.song-bar .by,.song-bar .key-badge{font:.8rem Calibri,"Segoe UI",Helvetica,Arial,sans-serif;color:#555;margin-right:.4rem}
+.song-bar .dash{display:none}
+.song-bar .badge{font:700 .7rem Calibri,"Segoe UI",Helvetica,Arial,sans-serif;padding:0 .45rem}
+
+/* less space around the song, so the text can be bigger */
+.song-view main{padding:.4rem .8rem 2rem}
+.fit main.sheet{padding:.4rem .8rem}
+/* one or two columns, chosen with the button (fit.js) */
+.fit.one .flow{-webkit-column-count:1;column-count:1;-webkit-column-rule:0;column-rule:0}
+.fit.one .chords-side{display:-webkit-flex;display:flex}
+.fit.one .chords-end{display:none}
+.fit.two .flow{-webkit-column-count:2;column-count:2;-webkit-column-rule:1px solid var(--line);column-rule:1px solid var(--line)}
+.fit.two .chords-side{display:none}
+.fit.two .chords-end{display:-webkit-flex;display:flex;-webkit-flex-wrap:wrap;flex-wrap:wrap}
+
+/* the columns button, for tablets and up */
+.song-bar .columns{display:none;-webkit-align-items:center;align-items:center;-webkit-justify-content:center;justify-content:center;-webkit-flex:none;flex:none;padding:0;border:1px solid #777;border-radius:8px;background:#fff;color:#000;cursor:pointer}
+.song-bar .columns[aria-pressed="true"],.lead-bar #cols[aria-pressed="true"]{background:#222;border-color:#222;color:#fff}
+
+/* Leader's bar: everything on one line */
+.led .song-bar{display:none}
+.lead-bar{padding:4px 10px;min-height:50px}
+.lead-bar>*+*{margin-left:10px}
+.lead-bar .btn,.lead-bar .key-change button{display:-webkit-inline-flex;display:inline-flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:center;justify-content:center;-webkit-flex:none;flex:none;min-width:40px;min-height:40px;border-color:#777}
+.lead-bar .btn{padding:0 .6rem;border-radius:8px}
+.lead-bar .pair{display:-webkit-flex;display:flex;-webkit-flex:none;flex:none}
+.lead-bar .pair .btn{border-radius:0}
+.lead-bar .pair .btn:first-child{border-radius:8px 0 0 8px}
+.lead-bar .pair .btn+.btn{border-left-width:0;border-radius:0 8px 8px 0}
+.lead-bar .key-change{-webkit-flex:none;flex:none}
+.lead-bar .key-change .key-now{min-width:52px}
+.lead-bar .shifted .key-now{background:#ffd970}
+.lead-bar #songs.open{background:#222;border-color:#222;color:#fff}
+.lead-bar #clear{color:#a00;border-color:#a00}
+.lead-bar .lead-title{margin:0 4px 0 18px;line-height:1.2}
+.lead-title span{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lead-title .l1{font-family:var(--head);font-weight:900;font-size:1rem}
+.lead-title .l1 i{font-style:normal;color:var(--accent);margin-right:.4em}
+.lead-title .l2{font-size:.8rem;color:#555}
+.lead-title .l2 b{margin-left:.6em;color:#000}
+@media (max-width:699px),(max-height:499px){
+  .lead-bar #cols{display:none}
+}
+@media (max-width:699px){
+  .lead-bar{-webkit-flex-wrap:wrap;flex-wrap:wrap}
+  .lead-bar>*+*{margin-left:6px}
+  .lead-bar .lead-title{-webkit-order:9;order:9;-webkit-flex-basis:100%;flex-basis:100%;margin:4px 0 0}
+}
 
 /* Song header. On tablets and up the controls sit in the bar; on phones they are behind "⋯". */
 .song-menu{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center}
@@ -19,12 +79,7 @@
 @media (max-width:699px),(max-height:499px){
   .song-view .song-bar{position:relative;-webkit-flex-wrap:nowrap;flex-wrap:nowrap;padding:.3rem .6rem}
   .song-bar .home img{width:34px;height:34px}
-  .song-view .song-bar h1{-webkit-flex:1;flex:1;-webkit-flex-basis:0;flex-basis:0;min-width:0;font-size:1rem;line-height:1.25}
-  .song-bar .line{display:block}
-  .song-bar .first{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .song-bar .by,.song-bar .key-badge{font:.85rem Calibri,"Segoe UI",Helvetica,Arial,sans-serif;color:#666;margin-right:.4rem}
-  .song-bar .dash{display:none}
-  .song-bar .badge{font:.7rem Calibri,"Segoe UI",Helvetica,Arial,sans-serif}
+  .song-view .song-bar h1{-webkit-flex:1;flex:1;-webkit-flex-basis:0;flex-basis:0;min-width:0}
   .song-bar .key-badge{display:inline;margin-left:.4rem;color:#000;font-weight:700}
   .more{display:block;-webkit-flex:none;flex:none;font:22px/1 Helvetica,Arial,sans-serif;min-width:44px;min-height:44px;border:1px solid #999;border-radius:8px;background:#fff;color:#000;cursor:pointer}
   .song-bar.open .more{background:#222;border-color:#222;color:#fff}
@@ -42,4 +97,25 @@
   .song-menu .all{-webkit-order:3;order:3;display:block;width:50%;text-align:right;padding:.4rem 0}
   /* in a jam the leader changes the key, for everyone */
   .live .song-menu .key-change{display:none}
+}
+
+@media (min-width:700px) and (min-height:500px){
+  .song-view .song-bar{padding:4px 10px}
+  .song-bar .home img{width:30px;height:30px}
+  .song-bar .key-change button,.song-bar .jump input,.song-bar .jump button,.song-bar .turn a{min-width:40px;min-height:40px}
+  .song-bar .help{min-height:40px;min-width:40px;-webkit-justify-content:center;justify-content:center;border:1px solid #777;border-radius:8px;color:#000;text-decoration:none}
+  .song-bar .columns{display:-webkit-flex;display:flex;min-width:40px;min-height:40px}
+  .help .long{display:none}
+  .help .short{display:inline}
+  .song-bar .jump input{width:3.6em}
+  /* Go appears once a number is typed; the keyboard's own Go key works too */
+  .song-bar .jump input:placeholder-shown+button{display:none}
+}
+
+/* upright iPads: a little tighter, so that longer titles fit */
+@media (min-width:700px) and (max-width:900px){
+  .lead-bar>*+*{margin-left:8px}
+  .lead-bar .btn{padding:0 .45rem}
+  .lead-bar .lead-title{margin:0 2px 0 14px}
+  .lead-title .l1{font-size:.9rem}
 }

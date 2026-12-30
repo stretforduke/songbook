@@ -14,12 +14,17 @@ const TONIGHT = 12 * 60 * 60 * 1000;
 let now = null, nowAt = null, shift = 0, user = null, picking = true, plays = null, stopPlays = null, choice = null;
 
 function note(text) { $('note').textContent = text || ''; }
+// Remembered on this device so the song list can offer a way here. Only a convenience:
+// who may lead is still decided by the database rules.
+function rememberLeader(yes) {
+  try { if (yes) localStorage.setItem('leader', '1'); else localStorage.removeItem('leader'); } catch (e) {}
+}
 
 // The song list covers the leader's own view of the song; it is open whenever there is no song
 function layout() {
   const open = picking || !now || !user;
   picker.hidden = !open;
-  $('songs').textContent = open && now && user ? 'Back to song' : 'Songs';
+  $('songs').classList.toggle('open', !!(open && now && user));   // tap again to go back to the song
   $('songs').disabled = !now || !user;
 }
 
@@ -27,6 +32,7 @@ function layout() {
 function loading(on) { stage.classList.toggle('loading', on); }
 const loader = songFrame(frame, doc => {
   doc.body.classList.add('led');     // the song's own arrows would move only this screen
+  frame.contentWindow.onfit = two => $('cols').setAttribute('aria-pressed', two);
   frame.contentWindow.setKey(shift);
   setTimeout(() => loading(false), 150);
 });
@@ -79,7 +85,7 @@ function arrows() {
 function keyLabel() {
   $('keynow').textContent = shift ? `Key ${shift > 0 ? '+' : '−'}${Math.abs(shift)}` : 'Key';
   $('key').classList.toggle('shifted', !!shift);
-  for (const id of ['keydown', 'keynow', 'keyup']) $(id).disabled = !now;
+  for (const id of ['keydown', 'keynow', 'keyup', 'cols']) $(id).disabled = !now;
 }
 function changeKey(to) {
   if (!user || !now || to === shift) return;
@@ -156,13 +162,28 @@ $('again').addEventListener('click', suggest);
 $('take').addEventListener('click', () => send(choice.dataset.slug));
 $('nope').addEventListener('click', () => { $('dice').hidden = true; });
 
+// Number and name of the song on everyone's screen, with the artist and level underneath
+function title(li) {
+  const el = (tag, text, cls) => {
+    const e = document.createElement(tag);
+    e.textContent = text;
+    if (cls) e.className = cls;
+    return e;
+  };
+  const top = el('span', li ? li.querySelector('strong').textContent : 'Nothing on screen', 'l1');
+  const under = el('span', li ? li.querySelector('.artist').textContent : 'Players see the waiting screen', 'l2');
+  if (li) { top.prepend(el('i', li.dataset.n)); under.append(el('b', li.dataset.level)); }
+  $('now').textContent = '';
+  $('now').append(top, under);
+}
+
 watchSong((slug, at, key) => {
   if (slug !== now) picking = !slug;
   now = slug; nowAt = at; shift = key;
   mirror(); layout(); track(slug, at); keyLabel();
   const current = bySlug.get(slug);
   items.forEach(li => li.classList.toggle('on', li === current));
-  $('now').textContent = current ? current.dataset.label : 'Nothing: players see the waiting screen';
+  title(current);
   arrows();
 }, () => note('Cannot read the current song. Check the database rules.'));
 watchConnection(ok => { $('offline').hidden = ok; });
@@ -172,6 +193,8 @@ items.forEach(li => li.querySelector('button').addEventListener('click', () => s
 $('prev').addEventListener('click', () => send(neighbour(-1).dataset.slug));
 $('next').addEventListener('click', () => send(neighbour(1).dataset.slug));
 $('clear').addEventListener('click', () => send(null));
+// only this screen: players choose their own
+$('cols').addEventListener('click', () => { if (frame.contentWindow.toggleColumns) frame.contentWindow.toggleColumns(); });
 
 $('q').addEventListener('input', filter);
 try { $('book').value = sessionStorage.getItem('leadBook') || 'main'; } catch (e) {}
@@ -193,12 +216,13 @@ leaderAuth().then(auth => {
     user = u;
     $('who').textContent = u ? `Signed in as ${u.email}` : '';
     $('signin').hidden = !!u; $('signout').hidden = !u; $('controls').hidden = !u;
-    for (const id of ['prev', 'next', 'random', 'key', 'clear']) $(id).hidden = !u;
+    for (const id of ['prev', 'next', 'random', 'key', 'cols', 'clear']) $(id).hidden = !u;
     if (stopPlays) { stopPlays(); stopPlays = null; }
     plays = null;
-    if (u) stopPlays = watchPlays(p => { plays = p; arrange(); schedule(); },
-      () => note(`No play log: check ${u.email} is a leader and the database rules include "plays".`));
-    else { $('dice').hidden = true; arrange(); }
+    // only leaders may read the play log, so reading it shows this account is one
+    if (u) stopPlays = watchPlays(p => { rememberLeader(true); plays = p; arrange(); schedule(); },
+      () => { rememberLeader(false); note(`No play log: check ${u.email} is a leader and the database rules include "plays".`); });
+    else { rememberLeader(false); $('dice').hidden = true; arrange(); }
     layout();
   });
   $('signin').addEventListener('click', () => auth.signIn().catch(e => note('Sign-in failed: ' + e.code)));
