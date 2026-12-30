@@ -2,6 +2,9 @@
    Old iPads: no flexbox "gap", and -webkit- prefixes. */
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
+/* black, to match stretforduke.co.uk */
+.site-header{background:#000}
+.site-header a{color:#fff}
 .site-header a.brand~nav a:first-child{margin-left:0}
 @media (max-width:600px){
   .site-header nav{display:-webkit-flex;display:flex;-webkit-justify-content:space-between;justify-content:space-between;width:100%;font-size:.95rem}

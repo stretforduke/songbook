@@ -3,7 +3,7 @@
 {% include head.html %}
 <body>
 <header class="site-header">
-  <a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/assets/brand/favicon-64.png' | relative_url }}" alt="" width="40" height="40">{{ site.title }}</a>
+  <a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/assets/brand/mark-white.png' | relative_url }}" alt="" width="40" height="40">{{ site.title }}</a>
   <nav>
     <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Songs</a>
     <a href="{{ '/chords/' | relative_url }}"{% if page.url == '/chords/' %} aria-current="page"{% endif %}>Chords</a>
@@ -13,7 +13,7 @@
   </nav>
 </header>
 <main>{{ content }}</main>
-<footer class="site-footer">Stretford Uke · free weekly ukulele jam · <a href="https://stretforduke.wordpress.com">stretforduke.wordpress.com</a></footer>
+<footer class="site-footer">Stretford Uke · free weekly ukulele jam · <a href="https://stretforduke.co.uk">stretforduke.co.uk</a></footer>
 <script src="{{ '/assets/js/jam.js' | relative_url }}" data-live="{{ '/live/' | relative_url }}"></script>
 </body>
 </html>
