@@ -2,31 +2,31 @@
   "books": {
     "main": {
       "edition": "31 December 2026",
-      "fingerprint": "57cc9b36ddcc6567",
+      "fingerprint": "fce8aaf4bc330150",
       "landscape": "https://github.com/stretforduke/songbook/releases/download/2026-12-31/stretford-uke-songbook-2026-12-31-landscape.pdf",
       "portrait": "https://github.com/stretforduke/songbook/releases/download/2026-12-31/stretford-uke-songbook-2026-12-31-portrait.pdf"
     },
     "christmas": {
       "edition": "31 December 2026",
-      "fingerprint": "0b55e6c4bc294c65",
+      "fingerprint": "6caa2a9d70625b22",
       "landscape": "https://github.com/stretforduke/songbook/releases/download/2026-12-31/stretford-uke-christmas-songbook-2026-12-31-landscape.pdf",
       "portrait": "https://github.com/stretforduke/songbook/releases/download/2026-12-31/stretford-uke-christmas-songbook-2026-12-31-portrait.pdf"
     },
     "halloween": {
       "edition": "31 December 2026",
-      "fingerprint": "6ce1ea9d725fb7ee",
+      "fingerprint": "3deac52e2ca3a07b",
       "landscape": "https://github.com/stretforduke/songbook/releases/download/2026-12-31/stretford-uke-halloween-songbook-2026-12-31-landscape.pdf",
       "portrait": "https://github.com/stretforduke/songbook/releases/download/2026-12-31/stretford-uke-halloween-songbook-2026-12-31-portrait.pdf"
     },
     "madchester": {
       "edition": "31 December 2026",
-      "fingerprint": "56dbb8b74d2a6bba",
+      "fingerprint": "23d16170d87a35b7",
       "landscape": "https://github.com/stretforduke/songbook/releases/download/2026-12-31/stretford-uke-madchester-songbook-2026-12-31-landscape.pdf",
       "portrait": "https://github.com/stretforduke/songbook/releases/download/2026-12-31/stretford-uke-madchester-songbook-2026-12-31-portrait.pdf"
     },
     "movie": {
       "edition": "31 December 2026",
-      "fingerprint": "c5a770a1ddd72960",
+      "fingerprint": "639958bb492f3010",
       "landscape": "https://github.com/stretforduke/songbook/releases/download/2026-12-31/stretford-uke-movie-songbook-2026-12-31-landscape.pdf",
       "portrait": "https://github.com/stretforduke/songbook/releases/download/2026-12-31/stretford-uke-movie-songbook-2026-12-31-portrait.pdf"
     }
