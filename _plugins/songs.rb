@@ -1,3 +1,5 @@
+require 'date'
+
 # Song files are named "012-title-artist.md". This keeps the number out of the web address,
 # puts the songs in alphabetical order and works out each song's previous and next.
 module Songbook
@@ -10,7 +12,9 @@ end
 
 Jekyll::Hooks.register :site, :post_read do |site|
   songs = site.collections['songs'].docs
+  since = Date.today << 3   # the printed books mark songs added in the last three months, as the website does
   songs.each do |song|
+    song.data['is_new'] = !song.data['added'].nil? && song.data['added'].to_s[0, 10] >= since.iso8601
     song.data['key'] = song.basename_without_ext.sub(/\A\d+-/, '')
     song.data['permalink'] = "/songs/#{song.data['key']}/"
   end

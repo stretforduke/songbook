@@ -19,6 +19,10 @@
 .contents a{display:flex;gap:2mm;color:#000;text-decoration:none;white-space:nowrap}
 .contents b{width:7mm;text-align:right;flex:none}
 .contents span{overflow:hidden;text-overflow:ellipsis}
+.tag-new{display:inline-block;flex:none;font:normal 700 .62em/1.5 Helvetica,Arial,sans-serif;text-transform:uppercase;background:#d6141b;color:#fff;border-radius:3px;padding:0 .35em;vertical-align:.2em}
+.contents .tag-new{align-self:center;font-size:8px;line-height:12px}
+.page h1 .no{color:var(--accent);margin-right:.35em}
+.page h1 .tag-new{margin-left:.5em}
 .key td,.key th{font-size:15px}
 /* portrait, like the portrait book: chord boxes down the right-hand side */
 .portrait .page{width:210mm;height:296.5mm;padding:9mm 10mm 6mm}
@@ -52,13 +56,13 @@
 {% for s in sorted %}
   {% assign r = forloop.index0 | modulo: rows %}
   {% if r == 0 %}<section class="page" id="contents-{{ forloop.index0 | divided_by: rows }}"><h1>Contents</h1><div class="contents">{% endif %}
-  <a href="#song-{{ s.number }}"><b>{{ s.number }}</b><span>{{ s.title }} – {{ s.artist }}</span></a>
+  <a href="#song-{{ s.number }}"><b>{{ s.number }}</b><span>{{ s.title }} – {{ s.artist }}</span>{% if s.is_new %}<em class="tag-new">New</em>{% endif %}</a>
   {% assign last = rows | minus: 1 %}
   {% if r == last or forloop.last %}</div></section>{% endif %}
 {% endfor %}
 {% for s in sorted %}
 <section class="page song-sheet" id="song-{{ s.number }}">
-  <h1>{{ s.title }} – {{ s.artist }} ({{ s.difficulty }})</h1>
+  <h1><span class="no">{{ s.number }}</span>{{ s.title }} – {{ s.artist }} ({{ s.difficulty }}){% if s.is_new %}<span class="tag-new">New</span>{% endif %}</h1>
   {% capture boxes %}{% for c in site.data.songchords[s.key] %}{% assign f = c | replace: "#", "sharp" | replace: "*", "star" | replace: "+", "plus" %}<img src="{{ '/assets/chords/' | append: f | append: '.svg' | relative_url }}" alt="" width="64" height="92">{% endfor %}{% endcapture %}
   <div class="body">
     <div class="flow" style="flex:1">
