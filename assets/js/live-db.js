@@ -1,7 +1,7 @@
 // The only file that talks to Firebase. These settings are public by design:
 // who may change the song is controlled by the database rules in the Firebase console.
 import { initializeApp } from 'https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js';
-import { getDatabase, ref, onValue, set, update, serverTimestamp, goOffline, goOnline } from 'https://www.gstatic.com/firebasejs/13.5.1/firebase-database.js';
+import { getDatabase, ref, onValue, get, set, update, serverTimestamp, goOffline, goOnline } from 'https://www.gstatic.com/firebasejs/13.5.1/firebase-database.js';
 
 const DB_URL = 'https://stretford-uke-songbook-default-rtdb.europe-west1.firebasedatabase.app';
 const app = initializeApp({
@@ -135,4 +135,9 @@ export function saveGig(id, gig) {
 }
 export function deleteGig(id) {
   return set(ref(db, `gigs/${id}`), null);
+}
+
+// The token that starts the publish actions. It is typed into the Firebase console and only leaders can read it.
+export async function githubToken() {
+  return (await get(ref(db, 'secrets/github'))).val();
 }

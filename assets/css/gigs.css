@@ -18,7 +18,10 @@
 .gigs .b{font:inherit;color:#000;background:#fff;min-width:2.5rem;height:2.5rem;border:1px solid #000;border-radius:6px;margin-left:.35rem;padding:0 .7rem;cursor:pointer}
 .gigs .b:disabled{opacity:.3;cursor:default}
 .gigs .b.main{background:#000;color:#fff;font-weight:700;margin-left:0;padding:0 1.4rem}
-.gigs #addpart{margin-left:0}
+.gigs #addpart,.gigs #save,.gigs #books{margin-left:0}
+.gigs .save #publish{margin-left:.5rem}
+.gigs .books{margin-top:2rem;border-top:2px solid #000}
+.gigs .books h2{font-size:1.2rem}
 .gigs .found .b{display:block;width:100%;height:auto;min-height:2.75rem;margin:.25rem 0 0;text-align:left;border-color:#bbb}
 .gigs .save{display:flex;align-items:center;justify-content:space-between;margin-top:1.4rem;border-top:1px solid #ddd;padding-top:.8rem}
 .gigs .note{background:#fff0c9;border:1px solid #000;border-radius:10px;padding:.6rem .9rem}

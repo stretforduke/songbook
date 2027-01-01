@@ -13,8 +13,14 @@ permalink: /gigs/
     <div class="two top"><div><label for="name">Name</label><input id="name" maxlength="60"></div><div><label for="date">Date</label><input id="date" type="date"></div></div>
     <div id="parts"></div>
     <p><button type="button" id="addpart" class="b">+ Add a section</button></p>
-    <div class="save"><button type="button" id="save" class="b main">Save</button><button type="button" id="delete" class="b">Delete gig</button></div>
+    <div class="save"><span><button type="button" id="save" class="b main">Save</button><button type="button" id="publish" class="b main">Publish</button></span><button type="button" id="delete" class="b">Delete gig</button></div>
     <p id="saved" class="note" role="status" hidden></p>
+    <section class="books">
+      <h2>Songbook PDFs</h2>
+      <p>Rebuild the downloads for any songbook that has changed.</p>
+      <p><button type="button" id="books" class="b">Publish songbooks</button></p>
+      <p id="books-note" class="note" role="status" hidden></p>
+    </section>
   </div>
 </div>
 <script type="application/json" id="songdata">[{% for s in site.data.ordered %}[{{ s.number }},{{ s.title | jsonify }},{{ s.artist | jsonify }}]{% unless forloop.last %},{% endunless %}{% endfor %}]</script>

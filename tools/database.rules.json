@@ -19,6 +19,9 @@
         "$other": { ".validate": false }
       }
     },
+    "secrets": {
+      "github": { ".read": "auth != null && auth.token.email_verified === true && (auth.token.email === 'FIRST@gmail.com' || auth.token.email === 'SECOND@gmail.com')" }
+    },
     "gigs": {
       ".read": true,
       "$gig": {

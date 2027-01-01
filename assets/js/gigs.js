@@ -1,10 +1,10 @@
 // Leaders build the set list for a gig here. The "Publish gig songbooks" action turns it into PDFs.
 import { leaderAuth, watchGigs, saveGig, deleteGig } from './live-db.js';
+import publish from './publish.js';
 
 const $ = id => document.getElementById(id);
 const songs = JSON.parse($('songdata').textContent).map(([n, title, artist]) => ({ n, title, artist, text: `${title} ${artist}`.toLowerCase() }));
 const byNumber = new Map(songs.map(s => [s.n, s]));
-const ACTION = 'https://github.com/stretforduke/songbook/actions/workflows/gigs.yml';
 let gigs = {}, id = null, draft = null, changed = false, stop = null;
 
 function el(tag, text, cls) {
@@ -26,14 +26,14 @@ const blank = () => ({ name: '', date: '', parts: [{ title: 'Set 1', songs: [] }
 // the database drops empty lists, so put them back
 const copyOf = g => ({ name: g.name || '', date: g.date || '', parts: Object.values(g.parts || {}).map(p => ({ title: p.title || '', songs: Object.values(p.songs || {}) })) });
 
-function dirty() { changed = true; $('saved').hidden = true; }
+function dirty() { changed = true; if (!publishing) $('saved').hidden = true; }
 const leave = () => !changed || confirm('Lose the changes you have not saved?');
 
 function open(which, from) {
   id = which;
   draft = from ? copyOf(from) : gigs[which] ? copyOf(gigs[which]) : blank();
   changed = false;
-  $('saved').hidden = true;
+  if (!publishing) $('saved').hidden = true;
   drawAll();
 }
 function drawList() {
@@ -117,15 +117,38 @@ function drawParts() {
     holder.append(section);
   });
 }
-function say(text, link) {
-  const p = $('saved');
+function say(text, url, id = 'saved') {
+  const p = $(id);
   p.textContent = text;
-  if (link) {
-    const a = el('a', 'Publish gig songbooks');
-    a.href = ACTION;
-    p.append(a, ' on GitHub.');
+  if (url) {
+    const a = el('a', 'See it on GitHub');
+    a.href = url;
+    a.target = '_blank';
+    p.append(' ', a);
   }
   p.hidden = false;
+}
+// one publish at a time, from either button
+let publishing = false;
+async function run(workflow, inputs, note) {
+  publishing = true;
+  $('publish').disabled = $('books').disabled = true;
+  await publish(workflow, inputs, (text, url) => say(text, url, note));
+  publishing = false;
+  $('publish').disabled = $('books').disabled = false;
+}
+// true once what is on the screen is in the database
+async function store() {
+  const gig = { ...draft, name: draft.name.trim() };
+  if (!gig.name || !/^\d{4}-\d{2}-\d{2}$/.test(gig.date)) { say('Give the gig a name and a date first.'); return false; }
+  if (!gig.parts.some(p => p.songs.length)) { say('Add at least one song first.'); return false; }
+  id = id || 'g' + Date.now().toString(36);
+  say('Saving…');
+  try { await saveGig(id, gig); } catch (e) { say('Not saved: ' + e.message); return false; }
+  changed = false;
+  drawList();
+  say('Saved. Press Publish to make the PDFs.');
+  return true;
 }
 
 $('gig').addEventListener('change', () => { const to = $('gig').value; if (leave()) open(to || null); else drawList(); });
@@ -138,19 +161,18 @@ $('copy').addEventListener('click', () => {
 $('name').addEventListener('input', () => { draft.name = $('name').value; dirty(); });
 $('date').addEventListener('input', () => { draft.date = $('date').value; dirty(); });
 $('addpart').addEventListener('click', () => { draft.parts.push({ title: '', songs: [] }); dirty(); drawParts(); });
-$('save').addEventListener('click', () => {
-  const gig = { ...draft, name: draft.name.trim() };
-  if (!gig.name || !/^\d{4}-\d{2}-\d{2}$/.test(gig.date)) return say('Give the gig a name and a date first.');
-  if (!gig.parts.some(p => p.songs.length)) return say('Add at least one song first.');
-  id = id || 'g' + Date.now().toString(36);
-  say('Saving…');
-  saveGig(id, gig).then(() => { changed = false; drawList(); say('Saved. To make the PDFs, run ', true); })
-    .catch(e => say('Not saved: ' + e.message));
+$('save').addEventListener('click', store);
+$('publish').addEventListener('click', async () => {
+  if (publishing) return;
+  // nothing new typed: publish what is saved (which also takes a deleted gig off the page)
+  if (changed && !await store()) return;
+  run('gigs.yml', {}, 'saved');
 });
+$('books').addEventListener('click', () => { if (!publishing) run('pdf.yml', { books: 'changed' }, 'books-note'); });
 $('delete').addEventListener('click', () => {
   const g = gigs[id];
   if (!g || !confirm(`Delete “${g.name}”? Its download goes at the next publish.`)) return;
-  deleteGig(id).then(() => { changed = false; open(null); say('Deleted. To take it off the Downloads page, run ', true); })
+  deleteGig(id).then(() => { changed = false; open(null); say('Deleted. Press Publish to take it off the Downloads page.'); })
     .catch(e => say('Not deleted: ' + e.message));
 });
 window.addEventListener('beforeunload', e => { if (changed) e.preventDefault(); });
