@@ -1,12 +1,10 @@
 ---
 title: Requests and reports
-layout: default
+layout: leader
 permalink: /inbox/
 ---
 <div class="req">
-  <p><a href="{{ '/lead/' | relative_url }}">← Lead the jam</a></p>
-  <h1>Requests and reports</h1>
-  <p><button id="signin" class="btn" hidden>Sign in with Google</button> <span id="who"></span></p>
+  <p><button id="signin" class="btn" hidden>Sign in with Google</button></p>
   <p id="note" class="status" role="alert">Loading…</p>
   <ul class="inbox" id="items" data-base="{{ site.baseurl }}"></ul>
   <p><button id="older" class="btn" hidden></button></p>

@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en">
+{% include head.html %}
+<body>
+<link rel="stylesheet" href="{{ '/assets/css/leader.css' | relative_url }}">
+<header class="leader-header">
+  <h1>{{ page.title }}</h1>
+  {% include leader-menu.html %}
+</header>
+<main>{{ content }}</main>
+<footer class="site-footer">Stretford Uke · free weekly ukulele jam · <a href="https://stretforduke.co.uk">stretforduke.co.uk</a></footer>
+</body>
+</html>

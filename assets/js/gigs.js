@@ -160,7 +160,6 @@ leaderAuth().then(auth => {
     if (stop) { stop(); stop = null; }
     $('editor').hidden = true;
     $('signin').hidden = !!user;
-    $('who').textContent = user ? `Signed in as ${user.email}` : '';
     $('note').textContent = user ? 'Loading…' : 'Only leaders can build gig songbooks.';
     if (user) stop = watchGigs(v => {
       gigs = v;

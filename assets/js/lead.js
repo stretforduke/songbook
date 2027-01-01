@@ -1,5 +1,5 @@
 // Leader screen: sign in, then tap a song to put it on everyone's screen.
-import { watchSong, watchConnection, showSong, showKey, sending, serverNow, watchPlays, recordPlay, watchFeedback, leaderAuth } from './live-db.js';
+import { watchSong, watchConnection, showSong, showKey, sending, serverNow, watchPlays, recordPlay, leaderAuth } from './live-db.js';
 import songFrame from './frame.js';
 import keepAwake from './awake.js';
 
@@ -11,7 +11,7 @@ const bySlug = new Map(items.map(li => [li.dataset.slug, li]));
 const frame = $('frame'), picker = $('picker'), stage = $('stage'), base = document.body.dataset.base;
 const PLAYED_AFTER = 60000;       // a song counts once it has been up this long, so skipping past does not
 const TONIGHT = 12 * 60 * 60 * 1000;
-let now = null, nowAt = null, shift = 0, user = null, picking = true, plays = null, stopPlays = null, stopInbox = null, choice = null;
+let now = null, nowAt = null, shift = 0, user = null, picking = true, plays = null, stopPlays = null, choice = null;
 
 function note(text) { $('note').textContent = text || ''; }
 // Songs added in the last three months are marked as new, as on the song list
@@ -246,17 +246,11 @@ $('q').addEventListener('keydown', e => {          // number, then Enter, shows 
 leaderAuth().then(auth => {
   auth.watch(u => {
     user = u;
-    $('who').textContent = u ? `Signed in as ${u.email}` : '';
-    $('signin').hidden = !!u; $('signout').hidden = !u; $('controls').hidden = !u;
+    $('signin').hidden = !!u; $('controls').hidden = !u;
+    $('heading').hidden = !!u;
     for (const id of ['prev', 'next', 'random', 'key', 'cols', 'clear']) $(id).hidden = !u;
     if (stopPlays) { stopPlays(); stopPlays = null; }
     plays = null;
-    if (stopInbox) { stopInbox(); stopInbox = null; }
-    $('inbox').textContent = 'Requests and reports';
-    if (u) stopInbox = watchFeedback(v => {
-      const waiting = Object.values(v).filter(it => !it.done).length;
-      $('inbox').textContent = 'Requests and reports' + (waiting ? ` (${waiting})` : '');
-    }, () => {});
     // only leaders may read the play log, so reading it shows this account is one
     if (u) stopPlays = watchPlays(p => { rememberLeader(true); plays = p; arrange(); schedule(); },
       () => { rememberLeader(false); note(`No play log: check ${u.email} is a leader and the database rules include "plays".`); });
@@ -264,5 +258,4 @@ leaderAuth().then(auth => {
     layout();
   });
   $('signin').addEventListener('click', () => auth.signIn().catch(e => note('Sign-in failed: ' + e.code)));
-  $('signout').addEventListener('click', auth.signOut);
 }).catch(() => note('Could not load sign-in. Check your connection and reload.'));

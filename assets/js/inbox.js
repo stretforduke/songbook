@@ -63,7 +63,6 @@ leaderAuth().then(auth => {
     list.textContent = '';
     $('older').hidden = true;
     $('signin').hidden = !!user;
-    $('who').textContent = user ? `Signed in as ${user.email}` : '';
     $('note').textContent = user ? 'Loading…' : 'Only leaders can see this list.';
     if (user) stop = watchFeedback(v => { items = v; draw(); },
       () => { $('note').textContent = `Cannot read the list: check ${user.email} is a leader and the database rules include "feedback".`; });

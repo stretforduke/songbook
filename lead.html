@@ -7,7 +7,9 @@ permalink: /lead/
 {% include head.html %}
 <body class="lead-view" data-base="{{ site.baseurl }}">
   <link rel="stylesheet" href="{{ '/assets/css/key.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/leader.css' | relative_url }}">
   <header class="lead-bar">
+    {% include leader-menu.html %}
     <button id="songs" class="btn" disabled aria-label="Song list" title="Song list"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg></button>
     <span class="pair">
       <button id="prev" class="btn" hidden disabled aria-label="Previous song"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
@@ -29,13 +31,9 @@ permalink: /lead/
   <div class="stage" id="stage">
     <iframe id="frame" title="Current song" src="about:blank"></iframe>
     <div id="picker">
-      <p><a href="{{ '/' | relative_url }}">← Songbook</a></p>
-      <h1>Lead the jam</h1>
-      <p><button id="signin" class="btn">Sign in with Google</button>
-        <span id="who"></span> <button id="signout" class="btn" hidden>Sign out</button></p>
+      <h1 id="heading">Lead the jam</h1>
+      <p><button id="signin" class="btn">Sign in with Google</button></p>
       <div id="controls" hidden>
-        <p><a id="inbox" href="{{ '/inbox/' | relative_url }}">Requests and reports</a></p>
-        <p><a href="{{ '/gigs/' | relative_url }}">Gig songbooks</a></p>
         <input id="q" type="search" placeholder="Song number, title or artist…" aria-label="Search songs">
         <label>Songbook <select id="book">
           {% for b in site.data.books %}<option value="{{ b.id }}">{{ b.name }}</option>{% endfor %}<option value="all">All</option>
