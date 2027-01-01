@@ -1,0 +1,45 @@
+name: Publish gig songbooks
+
+on:
+  workflow_dispatch:       # the "Run workflow" button on the Actions tab; builds what was saved on /gigs/
+
+concurrency:
+  group: pdf
+  cancel-in-progress: false
+
+jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.3'
+          bundler-cache: true
+      - name: Build and release the gig PDFs
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PUBLISH: '1'
+        run: CHROME=$(command -v google-chrome) python3 tools/make_pdf.py gigs
+      - name: Point the downloads page at them
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add _data/gigpdf.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Gig songbooks"
+            git pull --rebase
+            git push
+          fi
+
+  website:
+    needs: pdf
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/site.yml

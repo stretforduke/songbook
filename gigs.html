@@ -1,0 +1,23 @@
+---
+title: Gig songbooks
+layout: default
+permalink: /gigs/
+---
+<link rel="stylesheet" href="{{ '/assets/css/gigs.css' | relative_url }}">
+<div class="gigs">
+  <p><a href="{{ '/lead/' | relative_url }}">← Lead the jam</a></p>
+  <h1>Gig songbooks</h1>
+  <p><button id="signin" class="btn" hidden>Sign in with Google</button> <span id="who"></span></p>
+  <p id="note" class="status" role="alert">Loading…</p>
+  <div id="editor" hidden>
+    <label for="gig">Gig</label>
+    <div class="two"><div><select id="gig"></select></div><div class="tools"><button type="button" id="new" class="b">New</button><button type="button" id="copy" class="b">Copy</button></div></div>
+    <div class="two top"><div><label for="name">Name</label><input id="name" maxlength="60"></div><div><label for="date">Date</label><input id="date" type="date"></div></div>
+    <div id="parts"></div>
+    <p><button type="button" id="addpart" class="b">+ Add a section</button></p>
+    <div class="save"><button type="button" id="save" class="b main">Save</button><button type="button" id="delete" class="b">Delete gig</button></div>
+    <p id="saved" class="note" role="status" hidden></p>
+  </div>
+</div>
+<script type="application/json" id="songdata">[{% for s in site.data.ordered %}[{{ s.number }},{{ s.title | jsonify }},{{ s.artist | jsonify }}]{% unless forloop.last %},{% endunless %}{% endfor %}]</script>
+<script type="module" src="{{ '/assets/js/gigs.js' | relative_url }}"></script>

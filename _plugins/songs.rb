@@ -38,11 +38,27 @@ end
 module Songbook
   class PrintPages < Jekyll::Generator
     def generate(site)
+      gig_pages(site)
       site.data['books'].each do |book|
         %w[landscape portrait].each do |orientation|
           page = Jekyll::PageWithoutAFile.new(site, site.source, "print/#{book['id']}-#{orientation}", 'index.html')
           page.data.merge!('layout' => 'print', 'title' => "Printable #{book['name']} songbook (#{orientation})",
                            'orientation' => orientation, 'book' => book['id'], 'book_name' => book['name'])
+          site.pages << page
+        end
+      end
+    end
+
+    # _data/gigs_build.json only exists while tools/make_pdf.py is building the gig songbooks
+    def gig_pages(site)
+      by_number = site.collections['songs'].docs.map { |s| [s.data['number'].to_i, s] }.to_h
+      (site.data.dig('gigs_build', 'gigs') || []).each do |gig|
+        parts = gig['parts'].map { |p| { 'title' => p['title'], 'songs' => p['songs'].map { |n| by_number.fetch(n) } } }
+        %w[landscape portrait].each do |orientation|
+          page = Jekyll::PageWithoutAFile.new(site, site.source, "print/gig-#{gig['id']}-#{orientation}", 'index.html')
+          page.data.merge!('layout' => 'print', 'title' => "#{gig['name']} (#{orientation})", 'orientation' => orientation,
+                           'gig' => true, 'gig_name' => gig['name'], 'gig_date' => gig['date'],
+                           'parts' => parts, 'songs' => parts.flat_map { |p| p['songs'] })
           site.pages << page
         end
       end

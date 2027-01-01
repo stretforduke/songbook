@@ -125,3 +125,14 @@ export async function leaderAuth() {
     signOut: () => a.signOut(auth)
   };
 }
+
+// Gig set lists: anyone may read them (the PDF action does), only leaders may change them
+export function watchGigs(done, fail) {
+  return onValue(ref(db, 'gigs'), snap => done(snap.val() || {}), fail);
+}
+export function saveGig(id, gig) {
+  return set(ref(db, `gigs/${id}`), { ...gig, at: serverTimestamp() });
+}
+export function deleteGig(id) {
+  return set(ref(db, `gigs/${id}`), null);
+}

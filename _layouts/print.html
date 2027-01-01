@@ -33,15 +33,24 @@
 .side{display:grid;grid-template-columns:15mm;gap:2mm;align-content:start}
 .side.many{grid-template-columns:15mm 15mm}
 .side img{width:15mm;height:auto}
-</style>
-{% assign sorted = site.data.ordered | where_exp: "s", "s.books contains page.book" %}
+</style>{% if page.gig %}<style>
+.contents.gig{columns:1;font-size:18px;line-height:1.9em}
+.landscape .contents.gig{columns:2}
+.contents.gig h2{font-size:1em;margin:.7em 0 .1em;border-bottom:1px solid #000;break-after:avoid}
+.contents.gig h2:first-child{margin-top:0}
+.contents.gig b{width:2.4em}
+.contents.gig .tag-new{font-size:.6em;line-height:1.6}
+</style>{% endif %}
+{% assign sorted = site.data.ordered | where_exp: "s", "s.books contains page.book" %}{% if page.gig %}{% assign sorted = page.songs %}{% endif %}
 <section class="page cover">
   <img src="{{ '/assets/brand/logo.png' | relative_url }}" alt="Stretford Uke">
-  <h1>{% if page.book != "main" %}{{ page.book_name }} {% endif %}Songbook</h1>
+  {% if page.gig %}<h1>{{ page.gig_name | escape }}</h1>
+  <p style="font-size:22px">{{ page.gig_date | date: "%-d %B %Y" }}</p>
+  <p>{{ sorted.size }} songs · stretforduke.co.uk</p>{% else %}<h1>{% if page.book != "main" %}{{ page.book_name }} {% endif %}Songbook</h1>
   <p>{{ sorted.size }} songs · free weekly ukulele jam · stretforduke.co.uk</p>
-  <p id="edition"></p>
+  <p id="edition"></p>{% endif %}
 </section>
-<section class="page">
+{% unless page.gig %}<section class="page">
   <h1>Instructions</h1>
   <p>Chords appear in <strong class="chord">bold red brackets</strong> just before the word they land on.</p>
   <table class="key">
@@ -51,14 +60,14 @@
   </table>
   <p>Song numbers match the website. Tap the logo at the foot of a song to go back to the contents.</p>
   <footer style="margin-top:auto"><a href="#contents-0"><img src="{{ '/assets/brand/favicon-64.png' | relative_url }}" alt="Contents"></a></footer>
-</section>
-{% if page.orientation == "portrait" %}{% assign rows = 100 %}{% else %}{% assign rows = 102 %}{% endif %}
-{% for s in sorted %}
+</section>{% endunless %}
+{% if page.orientation == "portrait" %}{% assign rows = 100 %}{% else %}{% assign rows = 102 %}{% endif %}{% if page.gig %}{% assign rows = 100000 %}<section class="page" id="contents-0"><h1>Set list</h1><div class="contents gig">{% for p in page.parts %}{% if p.title != "" %}<h2>{{ p.title | escape }}</h2>{% endif %}{% for s in p.songs %}<a href="#song-{{ s.number }}"><b>{{ s.number }}</b><span>{{ s.title }} – {{ s.artist }}</span>{% if s.is_new %}<em class="tag-new">New</em>{% endif %}</a>{% endfor %}{% endfor %}</div></section>{% endif %}
+{% for s in sorted %}{% unless page.gig %}
   {% assign r = forloop.index0 | modulo: rows %}
   {% if r == 0 %}<section class="page" id="contents-{{ forloop.index0 | divided_by: rows }}"><h1>Contents</h1><div class="contents">{% endif %}
   <a href="#song-{{ s.number }}"><b>{{ s.number }}</b><span>{{ s.title }} – {{ s.artist }}</span>{% if s.is_new %}<em class="tag-new">New</em>{% endif %}</a>
   {% assign last = rows | minus: 1 %}
-  {% if r == last or forloop.last %}</div></section>{% endif %}
+  {% if r == last or forloop.last %}</div></section>{% endif %}{% endunless %}
 {% endfor %}
 {% for s in sorted %}
 <section class="page song-sheet" id="song-{{ s.number }}">
@@ -74,7 +83,16 @@
   <footer>{{ s.number }}<a href="#contents-{{ forloop.index0 | divided_by: rows }}" title="Back to contents"><img src="{{ '/assets/brand/favicon-64.png' | relative_url }}" alt="Back to contents"></a></footer>
 </section>
 {% endfor %}
-<script>
+{% if page.gig %}<script>
+// a long set list gets smaller text, and two columns on a portrait page
+window.addEventListener('load',function(){
+  var list=document.querySelector('.contents.gig'),px=18;
+  function over(){return list.scrollWidth>list.clientWidth+1||list.scrollHeight>list.clientHeight+1;}
+  while(over()&&px>8){px-=0.5;list.style.fontSize=px+'px';
+    if(px<14&&document.body.classList.contains('portrait'))list.style.columns=2;}
+});
+</script>
+{% endif %}<script>
 // Give each song the largest text that keeps it on its one page.
 window.addEventListener('load',function(){
   var edition=new URLSearchParams(location.search).get('edition');

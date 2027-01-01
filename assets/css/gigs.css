@@ -1,0 +1,29 @@
+/* The gig builder. Kept out of style.css so the PDFs do not count as changed. */
+.gigs label{display:block;font-weight:700;font-size:.9rem;margin:0 0 .2rem}
+.gigs input,.gigs select{box-sizing:border-box;width:100%;height:2.75rem;font:inherit;font-size:1rem;border:1px solid #bbb;border-radius:6px;padding:0 .7rem;background:#fff;color:#000}
+.gigs .two{display:flex;flex-wrap:wrap;align-items:flex-end}
+.gigs .two>div{flex:2;min-width:12rem;margin-right:.6rem}
+.gigs .two>div+div{flex:1;min-width:10rem;margin-right:0}
+.gigs .two.top{margin-top:.8rem}
+.gigs .tools{display:flex}
+.gigs .tools .b:first-child{margin-left:0}
+.gigs section{margin-top:1.4rem}
+.gigs .sh{display:flex;align-items:center;border-bottom:2px solid #000;padding-bottom:.3rem}
+.gigs .sh input{flex:1;min-width:0;border:0;padding:0;font-weight:900;font-size:1.2rem}
+.gigs .sh>span{color:#666;font-size:.9rem;white-space:nowrap}
+.gigs ol{list-style:none;margin:0 0 .5rem;padding:0}
+.gigs li{display:flex;align-items:center;border-bottom:1px solid #ddd;padding:.3rem 0}
+.gigs .t{flex:1;min-width:0}
+.gigs .artist{color:#666;margin-left:.4rem}
+.gigs .b{font:inherit;color:#000;background:#fff;min-width:2.5rem;height:2.5rem;border:1px solid #000;border-radius:6px;margin-left:.35rem;padding:0 .7rem;cursor:pointer}
+.gigs .b:disabled{opacity:.3;cursor:default}
+.gigs .b.main{background:#000;color:#fff;font-weight:700;margin-left:0;padding:0 1.4rem}
+.gigs #addpart{margin-left:0}
+.gigs .found .b{display:block;width:100%;height:auto;min-height:2.75rem;margin:.25rem 0 0;text-align:left;border-color:#bbb}
+.gigs .save{display:flex;align-items:center;justify-content:space-between;margin-top:1.4rem;border-top:1px solid #ddd;padding-top:.8rem}
+.gigs .note{background:#fff0c9;border:1px solid #000;border-radius:10px;padding:.6rem .9rem}
+.gigs [hidden]{display:none}
+@media (max-width:480px){
+  .gigs .two>div,.gigs .two>div+div{flex-basis:100%;margin:0}
+  .gigs .two>div+div{margin-top:.6rem}
+}

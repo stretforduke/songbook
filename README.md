@@ -22,6 +22,15 @@ Songs are edited here on GitHub. See [EDITING.md](EDITING.md), which also explai
 - A song is logged as played once it has been up for a minute with a leader page open. Order the leader's list by **Most played** or **Least played**.
 - The current song is held in a Firebase Realtime Database (project `stretford-uke-songbook`). Who can lead is set by the email addresses in its **Rules** tab, not in this repository; `tools/database.rules.json` is a copy of the rules without them. The play log is under `plays`, where entries can be deleted.
 
+## Gig songbooks
+
+1. Sign in on `/gigs/` (linked from the leader page), give the gig a name and date, add the songs in playing order under headings such as "Set 1" and "Encore", and press Save.
+2. On GitHub, run **Actions → Publish gig songbooks**. It builds every upcoming gig that is new or has changed, and lists it under Gigs on the Downloads page until the end of the gig date.
+
+To update a book, change the list, save and run the action again. Saved set lists can be read by anyone, and the names and dates are published, so keep private bookings vague. The database needs the `gigs` rules from `tools/database.rules.json`.
+
+To try the build on your own computer: `python3 tools/make_pdf.py gigs` (it does not publish).
+
 ## Requests and reports
 - Anyone can ask for a song (**Request** in the top menu, or after a search finds nothing) or report a problem in one (**?** on a song page, or **⋯** on a phone, then tap the lines that are wrong).
 - Leaders read them at `/inbox/` (linked from the leader page) and mark them **Done**. They are kept under `feedback` in the database: anyone can add one, only leaders can read or change them. The database rules must include `feedback`.
