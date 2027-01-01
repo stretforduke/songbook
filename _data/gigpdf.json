@@ -1,3 +1,12 @@
 {
-  "gigs": []
+  "gigs": [
+    {
+      "id": "gmyd9qx6o",
+      "name": "Test",
+      "date": "2027-01-03",
+      "fingerprint": "4eaa9717fda8351d",
+      "landscape": "https://github.com/stretforduke/songbook/releases/download/gig-gmyd9qx6o/stretford-uke-2027-01-03-test-landscape.pdf",
+      "portrait": "https://github.com/stretforduke/songbook/releases/download/gig-gmyd9qx6o/stretford-uke-2027-01-03-test-portrait.pdf"
+    }
+  ]
 }
