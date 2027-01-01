@@ -1,3 +1,12 @@
 {
-  "gigs": []
+  "gigs": [
+    {
+      "id": "gmydiq1a9",
+      "name": "Sale WI",
+      "date": "2027-01-15",
+      "fingerprint": "2a75ea73e74613c7",
+      "landscape": "https://github.com/stretforduke/songbook/releases/download/gig-gmydiq1a9/stretford-uke-2027-01-15-sale-wi-landscape.pdf",
+      "portrait": "https://github.com/stretforduke/songbook/releases/download/gig-gmydiq1a9/stretford-uke-2027-01-15-sale-wi-portrait.pdf"
+    }
+  ]
 }
